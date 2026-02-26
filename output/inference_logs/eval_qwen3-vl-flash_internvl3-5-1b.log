@@ -1,0 +1,18 @@
+Loaded 12 RAG results from /Users/aehus/Downloads/pipline/output/aipqa/AIPQA_results200_qwen3-vl-flash_internvl3-5-1b.jsonl
+Judging with model: gemini-2.5-flash-lite (provider: gemini), concurrency: 3
+Evaluating:   0%|          | 0/12 [00:00<?, ?it/s]Evaluating:  25%|██▌       | 3/12 [00:04<00:12,  1.35s/it]Evaluating:  50%|█████     | 6/12 [00:09<00:10,  1.70s/it]Evaluating:  75%|███████▌  | 9/12 [00:15<00:05,  1.77s/it]Evaluating: 100%|██████████| 12/12 [00:21<00:00,  1.83s/it]Evaluating: 100%|██████████| 12/12 [00:21<00:00,  1.76s/it]
+Detailed results saved to /Users/aehus/Downloads/pipline/output/eval/qwen3-vl-flash_internvl3-5-1b.jsonl
+
+============================================================
+EVALUATION RESULTS
+============================================================
+Total samples:  12
+
+Average Scores (0-5 scale):
+  Fluency                   2.67
+  Citation Quality          0.42
+  Text-Image Coherence      0.00
+  Reasoning Logic           1.17
+  Factuality                0.50
+  ───────────────────────────────────
+  OVERALL                   0.95

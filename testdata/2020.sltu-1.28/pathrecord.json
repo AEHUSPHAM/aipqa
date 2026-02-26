@@ -1,0 +1,42 @@
+[
+    {
+        "img_path": "testdata/2020.sltu-1.28/images/733c65a50afe4129ced4afe3e25a763870fdd6d69e87a4e8d8bd719f34cbf2dd.jpg",
+        "path2": "testdata/2020.sltu-1.28/new_images/2020.sltu-1.28_image0.jpg",
+        "layout": 22
+    },
+    {
+        "img_path": "testdata/2020.sltu-1.28/images/05fe43e2c7294ad0ffe1b3ae57ff2d1e7effe011bdd12d0e2d2cf533bfc9a253.jpg",
+        "path2": "testdata/2020.sltu-1.28/new_images/2020.sltu-1.28_image1.jpg",
+        "layout": 23
+    },
+    {
+        "img_path": "testdata/2020.sltu-1.28/images/79adaae1b1245f25ab29a7db3097de36447b4420ad0d2b3e70ce8a6907ebb5b7.jpg",
+        "path2": "testdata/2020.sltu-1.28/new_images/2020.sltu-1.28_image2.jpg",
+        "layout": 30
+    },
+    {
+        "img_path": "testdata/2020.sltu-1.28/images/bb3b4bbef93e7b138791885a3476252fe210c8d31c4bd8069b95c5de130277a2.jpg",
+        "path2": "testdata/2020.sltu-1.28/new_images/2020.sltu-1.28_image3.jpg",
+        "layout": 37
+    },
+    {
+        "img_path": "testdata/2020.sltu-1.28/images/7a7af0c65d540f1204d7d0c5f46c60cf1b4a68f28d9011233b36cba45f5c7a0e.jpg",
+        "path2": "testdata/2020.sltu-1.28/new_images/2020.sltu-1.28_image4.jpg",
+        "layout": 38
+    },
+    {
+        "img_path": "testdata/2020.sltu-1.28/images/482a8b91d47a65e0f50a51ff62308d9c04b49d2ee05f742c506b3378e9660f72.jpg",
+        "path2": "testdata/2020.sltu-1.28/new_images/2020.sltu-1.28_image5.jpg",
+        "layout": 61
+    },
+    {
+        "img_path": "testdata/2020.sltu-1.28/images/29737a5e8abfbc0f76de1ae7cd6184735f05e63e2d6e9e5c8b56355428a36429.jpg",
+        "path2": "testdata/2020.sltu-1.28/new_images/2020.sltu-1.28_image6.jpg",
+        "layout": 62
+    },
+    {
+        "img_path": "testdata/2020.sltu-1.28/images/02ff766ebd1268d03a6685befc1bdf321a099ab213d8c35fd0bd26c1e2e739b0.jpg",
+        "path2": "testdata/2020.sltu-1.28/new_images/2020.sltu-1.28_image7.jpg",
+        "layout": 63
+    }
+]

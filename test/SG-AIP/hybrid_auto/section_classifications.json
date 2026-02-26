@@ -1,0 +1,777 @@
+{
+  "total_sections": 125,
+  "distribution": {
+    "Administrative": 38,
+    "Aerodrome": 8,
+    "Regulatory": 35,
+    "Procedures": 10,
+    "Communication": 3,
+    "Navigation": 31
+  },
+  "classifications": [
+    {
+      "section": "AD 0 TABLE OF CONTENTS TO PART 3",
+      "class": "Administrative",
+      "reason": "Provides a table of contents, which is administrative."
+    },
+    {
+      "section": "AD 0.2 [NIL] RECORD OF AIP AMENDMENTS",
+      "class": "Administrative",
+      "reason": "Keeps a record of AIP amendments, which is administrative."
+    },
+    {
+      "section": "AD 0.3 [NIL] RECORD OF AIP SUPPLEMENTS",
+      "class": "Administrative",
+      "reason": "Keeps a record of AIP supplements, which is administrative."
+    },
+    {
+      "section": "AD 0.4 [NIL] CHECKLIST OF AIP PAGES",
+      "class": "Administrative",
+      "reason": "Provides a checklist of AIP pages, which is administrative."
+    },
+    {
+      "section": "AD 0.5 [NIL] LIST OF HAND AMENDMENTS TO THE AIP",
+      "class": "Administrative",
+      "reason": "Lists hand amendments, which is administrative."
+    },
+    {
+      "section": "AD 1 AERODROMES/HELIPORTS - INTRODUCTION",
+      "class": "Aerodrome",
+      "reason": "Introduces aerodrome and heliport information."
+    },
+    {
+      "section": "AD 1.1 AERODROME AVAILABILITY",
+      "class": "Aerodrome",
+      "reason": "Details the availability of aerodromes."
+    },
+    {
+      "section": "AD 1.2 RESCUE AND FIRE FIGHTING SERVICES, RUNWAY SURFACE CONDITION ASSESSMENT AND REPORTING AND SNOW PLAN",
+      "class": "Aerodrome",
+      "reason": "Describes rescue and firefighting services and runway conditions at aerodromes."
+    },
+    {
+      "section": "AD 1.3 INDEX TO AERODROMES",
+      "class": "Aerodrome",
+      "reason": "Provides an index to aerodromes."
+    },
+    {
+      "section": "AD 1.4 GROUPING OF AERODROMES",
+      "class": "Aerodrome",
+      "reason": "Details how aerodromes are grouped."
+    },
+    {
+      "section": "AD 1.5 STATUS OF CERTIFICATION OF AERODROMES",
+      "class": "Aerodrome",
+      "reason": "Details the certification status of aerodromes."
+    },
+    {
+      "section": "AD 2 AERODROMES",
+      "class": "Aerodrome",
+      "reason": "Provides detailed information about specific aerodromes."
+    },
+    {
+      "section": "ENR 0 - Table of Contents to Part 2.",
+      "class": "Administrative",
+      "reason": "Provides a table of contents, which is administrative."
+    },
+    {
+      "section": "ENR 0 TABLE OF CONTENTS TO PART 2",
+      "class": "Administrative",
+      "reason": "Provides a table of contents, which is administrative."
+    },
+    {
+      "section": "ENR 0.2 RECORD OF AIP AMENDMENTS",
+      "class": "Administrative",
+      "reason": "Keeps a record of AIP amendments, which is administrative."
+    },
+    {
+      "section": "ENR 0.3 RECORD OF AIP SUPPLEMENTS",
+      "class": "Administrative",
+      "reason": "Keeps a record of AIP supplements, which is administrative."
+    },
+    {
+      "section": "ENR 0.4 CHECKLIST OF AIP PAGES",
+      "class": "Administrative",
+      "reason": "Provides a checklist of AIP pages, which is administrative."
+    },
+    {
+      "section": "ENR 0.5 LIST OF HAND AMENDMENTS TO THE AIP",
+      "class": "Administrative",
+      "reason": "Lists hand amendments, which is administrative."
+    },
+    {
+      "section": "ENR 1 GENERAL RULES AND PROCEDURES",
+      "class": "Regulatory",
+      "reason": "Contains general aviation rules and procedures."
+    },
+    {
+      "section": "ENR 1.1 GENERAL RULES",
+      "class": "Regulatory",
+      "reason": "Contains general aviation rules."
+    },
+    {
+      "section": "ENR 1.10 FLIGHT PLANNING",
+      "class": "Procedures",
+      "reason": "Describes procedures for flight planning."
+    },
+    {
+      "section": "ENR 1.11 ADDRESSING OF FLIGHT PLAN MESSAGES",
+      "class": "Communication",
+      "reason": "Details how flight plan messages should be addressed."
+    },
+    {
+      "section": "ENR 1.12 INTERCEPTION OF CIVIL AIRCRAFT",
+      "class": "Regulatory",
+      "reason": "Describes procedures and rules regarding interception of civil aircraft."
+    },
+    {
+      "section": "ENR 1.13 UNLAWFUL INTERFERENCE",
+      "class": "Regulatory",
+      "reason": "Deals with rules and procedures related to unlawful interference."
+    },
+    {
+      "section": "ENR 1.14 AIR TRAFFIC INCIDENTS",
+      "class": "Procedures",
+      "reason": "Describes procedures for handling air traffic incidents."
+    },
+    {
+      "section": "ENR 1.2 VISUAL FLIGHT RULES",
+      "class": "Regulatory",
+      "reason": "Contains rules for visual flight operations."
+    },
+    {
+      "section": "ENR 1.3 INSTRUMENT FLIGHT RULES",
+      "class": "Regulatory",
+      "reason": "Contains rules for instrument flight operations."
+    },
+    {
+      "section": "ENR 1.4 ATS AIRSPACE CLASSIFICATION",
+      "class": "Regulatory",
+      "reason": "Defines the classification of airspaces used by air traffic services."
+    },
+    {
+      "section": "ENR 1.5 HOLDING, APPROACH AND DEPARTURE PROCEDURES",
+      "class": "Procedures",
+      "reason": "Describes procedures for holding, approach, and departure."
+    },
+    {
+      "section": "ENR 1.6 ATS SURVEILLANCE SERVICES AND PROCEDURES",
+      "class": "Procedures",
+      "reason": "Describes air traffic services surveillance procedures."
+    },
+    {
+      "section": "ENR 1.7 ALTIMETER SETTING PROCEDURES",
+      "class": "Procedures",
+      "reason": "Details procedures for setting altimeters."
+    },
+    {
+      "section": "ENR 1.8 REGIONAL SUPPLEMENTARY PROCEDURES",
+      "class": "Procedures",
+      "reason": "Describes supplementary procedures specific to a region."
+    },
+    {
+      "section": "ENR 1.9 AIR TRAFFIC FLOW MANAGEMENT (ATFM)",
+      "class": "Procedures",
+      "reason": "Describes procedures for managing air traffic flow."
+    },
+    {
+      "section": "ENR 2 Air traffic services airspace",
+      "class": "Navigation",
+      "reason": "Details information about air traffic services airspace."
+    },
+    {
+      "section": "ENR 2.2 OTHER REGULATED AIRSPACE",
+      "class": "Navigation",
+      "reason": "Details information about other regulated airspace."
+    },
+    {
+      "section": "ENR 3 - Note - Other types of routes which are specified in connection with procedures for traffic to and from aerodromes are described in the relevant sections and subsections of Part 3 - Aerodromes.",
+      "class": "Navigation",
+      "reason": "Describes routes related to aerodromes."
+    },
+    {
+      "section": "ENR 3 ATS ROUTES",
+      "class": "Navigation",
+      "reason": "Details information about ATS routes."
+    },
+    {
+      "section": "ENR 3 ATS routes",
+      "class": "Navigation",
+      "reason": "Details information about ATS routes."
+    },
+    {
+      "section": "ENR 3.3 NIL",
+      "class": "Navigation",
+      "reason": "Details information about ATS routes."
+    },
+    {
+      "section": "ENR 3.4 NIL",
+      "class": "Navigation",
+      "reason": "Details information about ATS routes."
+    },
+    {
+      "section": "ENR 3.5 OTHER ROUTES",
+      "class": "Navigation",
+      "reason": "Details information about other routes."
+    },
+    {
+      "section": "ENR 4 RADIO NAVIGATION AIDS/SYSTEMS",
+      "class": "Navigation",
+      "reason": "Details information about radio navigation aids and systems."
+    },
+    {
+      "section": "ENR 4 Radio navigation aids/systems",
+      "class": "Navigation",
+      "reason": "Details information about radio navigation aids and systems."
+    },
+    {
+      "section": "ENR 4.1 RADIO NAVIGATION AIDS - EN-ROUTE",
+      "class": "Navigation",
+      "reason": "Details information about en-route radio navigation aids."
+    },
+    {
+      "section": "ENR 4.1 Radio navigation aids - en-route ENR 4.1-1",
+      "class": "Navigation",
+      "reason": "Details information about en-route radio navigation aids."
+    },
+    {
+      "section": "ENR 4.2 SPECIAL NAVIGATION SYSTEM",
+      "class": "Navigation",
+      "reason": "Details information about special navigation systems."
+    },
+    {
+      "section": "ENR 4.2 SPECIAL NAVIGATION SYSTEM ENR 4.2-1",
+      "class": "Navigation",
+      "reason": "Details information about special navigation systems."
+    },
+    {
+      "section": "ENR 4.3 GLOBAL NAVIGATION SATELLITE SYSTEM (GNSS) ENR 4.3-1",
+      "class": "Navigation",
+      "reason": "Details information about GNSS."
+    },
+    {
+      "section": "ENR 4.5 AERONAUTICAL GROUND LIGHTS - ENROUTE",
+      "class": "Navigation",
+      "reason": "Details information about aeronautical ground lights for enroute navigation."
+    },
+    {
+      "section": "ENR 5 NAVIGATION WARNINGS",
+      "class": "Navigation",
+      "reason": "Provides information about navigation warnings."
+    },
+    {
+      "section": "ENR 5 Navigation warnings",
+      "class": "Navigation",
+      "reason": "Warnings related to navigation hazards fall under navigation."
+    },
+    {
+      "section": "ENR 5.1 PROHIBITED, RESTRICTED AND DANGER AREAS",
+      "class": "Regulatory",
+      "reason": "These areas define airspace restrictions, which are regulatory in nature."
+    },
+    {
+      "section": "ENR 5.2 MILITARY EXERCISE AND TRAINING AREAS",
+      "class": "Regulatory",
+      "reason": "Military areas impose airspace restrictions, thus regulatory."
+    },
+    {
+      "section": "ENR 5.3 OTHER ACTIVITIES OF A DANGEROUS NATURE AND OTHER POTENTIAL",
+      "class": "Regulatory",
+      "reason": "Warnings about dangerous activities affecting airspace are regulatory."
+    },
+    {
+      "section": "ENR 5.4 AIR NAVIGATION OBSTACLES - AREA 1",
+      "class": "Navigation",
+      "reason": "Obstacles are navigation hazards, thus navigation."
+    },
+    {
+      "section": "ENR 5.5 AERIAL SPORTING AND RECREATIONAL ACTIVITIES",
+      "class": "Regulatory",
+      "reason": "Regulations governing these activities affect airspace use."
+    },
+    {
+      "section": "ENR 5.6 BIRD MIGRATION",
+      "class": "Navigation",
+      "reason": "Bird migration is a navigation hazard to be aware of."
+    },
+    {
+      "section": "ENR 6 EN-ROUTE CHARTS",
+      "class": "Navigation",
+      "reason": "En-route charts are navigation tools."
+    },
+    {
+      "section": "GEN 0 PART 1 – GENERAL (GEN)",
+      "class": "Administrative",
+      "reason": "General section is administrative."
+    },
+    {
+      "section": "GEN 0.1 PREFACE",
+      "class": "Administrative",
+      "reason": "Preface is introductory and administrative."
+    },
+    {
+      "section": "GEN 0.5 LIST OF HAND AMENDMENTS TO THE AIP",
+      "class": "Administrative",
+      "reason": "Amendments are administrative updates."
+    },
+    {
+      "section": "GEN 1 NATIONAL REGULATIONS AND REQUIREMENTS",
+      "class": "Regulatory",
+      "reason": "National regulations are regulatory."
+    },
+    {
+      "section": "GEN 1.1 DESIGNATED AUTHORITIES",
+      "class": "Administrative",
+      "reason": "Lists government authorities responsible for aviation."
+    },
+    {
+      "section": "GEN 1.2 ENTRY, TRANSIT AND DEPARTURE OF AIRCRAFT",
+      "class": "Regulatory",
+      "reason": "Rules for aircraft entry/departure are regulatory."
+    },
+    {
+      "section": "GEN 1.3 ENTRY, TRANSIT AND DEPARTURE OF PASSENGERS AND CREW",
+      "class": "Regulatory",
+      "reason": "Rules for passengers/crew entry/departure are regulatory."
+    },
+    {
+      "section": "GEN 1.4 ENTRY, TRANSIT AND DEPARTURE OF CARGO",
+      "class": "Regulatory",
+      "reason": "Rules for cargo entry/departure are regulatory."
+    },
+    {
+      "section": "GEN 1.5 AIRCRAFT INSTRUMENTS, EQUIPMENT AND FLIGHT DOCUMENTS",
+      "class": "Regulatory",
+      "reason": "Requirements for aircraft equipment are regulatory."
+    },
+    {
+      "section": "GEN 1.6 SUMMARY OF NATIONAL REGULATIONS AND INTERNATIONAL AGREEMENTS/",
+      "class": "Regulatory",
+      "reason": "Summaries of regulations are regulatory."
+    },
+    {
+      "section": "GEN 1.7 DIFFERENCES FROM ICAO STANDARDS, RECOMMENDED PRACTICES AND",
+      "class": "Regulatory",
+      "reason": "Differences from ICAO standards are regulatory."
+    },
+    {
+      "section": "GEN 2 - Tables and codes - Measuring system, aircraft markings, holidays; Abbreviations used in AIS publications; Chart symbols; Location indicators; List of radio navigation aids; Conversion tables; and Sunrise/Sunset tables.",
+      "class": "Administrative",
+      "reason": "Tables and codes are reference information, thus administrative."
+    },
+    {
+      "section": "GEN 2 TABLES AND CODES",
+      "class": "Administrative",
+      "reason": "Tables and codes are reference information, thus administrative."
+    },
+    {
+      "section": "GEN 2 Tables and codes",
+      "class": "Administrative",
+      "reason": "Tables and codes are reference information, thus administrative."
+    },
+    {
+      "section": "GEN 2.1 MEASURING SYSTEM, AIRCRAFT MARKING, HOLIDAYS",
+      "class": "Administrative",
+      "reason": "Reference information is administrative."
+    },
+    {
+      "section": "GEN 2.1 MEASURING SYSTEM, AIRCRAFT MARKING, HOLIDAYS GEN 2.1-1",
+      "class": "Administrative",
+      "reason": "Reference information is administrative."
+    },
+    {
+      "section": "GEN 2.2 ABBREVIATIONS USED IN AIS PUBLICATIONS",
+      "class": "Administrative",
+      "reason": "Abbreviations are reference information, thus administrative."
+    },
+    {
+      "section": "GEN 2.2 ABBREVIATIONS USED IN AIS PUBLICATIONS GEN 2.2-1",
+      "class": "Administrative",
+      "reason": "Abbreviations are reference information, thus administrative."
+    },
+    {
+      "section": "GEN 2.3 CHART SYMBOLS",
+      "class": "Navigation",
+      "reason": "Chart symbols are navigation related."
+    },
+    {
+      "section": "GEN 2.3 CHART SYMBOLS GEN 2.3-1",
+      "class": "Navigation",
+      "reason": "Chart symbols are navigation related."
+    },
+    {
+      "section": "GEN 2.3.1 AERODROMES GEN 2.3-2",
+      "class": "Aerodrome",
+      "reason": "Aerodrome chart symbols are aerodrome related."
+    },
+    {
+      "section": "GEN 2.4 LOCATION INDICATORS",
+      "class": "Navigation",
+      "reason": "Location indicators are navigation related."
+    },
+    {
+      "section": "GEN 2.4 LOCATION INDICATORS GEN 2.4-1",
+      "class": "Navigation",
+      "reason": "Location indicators are navigation related."
+    },
+    {
+      "section": "GEN 2.5 LIST OF RADIO NAVIGATION AIDS",
+      "class": "Navigation",
+      "reason": "Radio navigation aids are navigation related."
+    },
+    {
+      "section": "GEN 2.5 LIST OF RADIO NAVIGATION AIDS GEN 2.5-1",
+      "class": "Navigation",
+      "reason": "Radio navigation aids are navigation related."
+    },
+    {
+      "section": "GEN 2.6 CONVERSIONS TABLES",
+      "class": "Administrative",
+      "reason": "Conversion tables are reference information, thus administrative."
+    },
+    {
+      "section": "GEN 2.6 CONVERSIONS TABLES GEN 2.6-1",
+      "class": "Administrative",
+      "reason": "Conversion tables are reference information, thus administrative."
+    },
+    {
+      "section": "GEN 2.7 SUNRISE/SUNSET TABLES",
+      "class": "Navigation",
+      "reason": "Sunrise/sunset tables are navigation related."
+    },
+    {
+      "section": "GEN 2.7 SUNRISE/SUNSET TABLES GEN 2.7-1",
+      "class": "Navigation",
+      "reason": "Sunrise/sunset tables are navigation related."
+    },
+    {
+      "section": "GEN 3 - Services - Aeronautical Information Services; Aeronautical Charts; Air Traffic Services; Communication Services; Meteorological Services; and Search and Rescue.",
+      "class": "Administrative",
+      "reason": "Listing of services is administrative."
+    },
+    {
+      "section": "GEN 3 SERVICES",
+      "class": "Administrative",
+      "reason": "Listing of services is administrative."
+    },
+    {
+      "section": "GEN 3 Services",
+      "class": "Administrative",
+      "reason": "Listing of services is administrative."
+    },
+    {
+      "section": "GEN 3.1 AERONAUTICAL INFORMATION SERVICES",
+      "class": "Administrative",
+      "reason": "Aeronautical information services are administrative."
+    },
+    {
+      "section": "GEN 3.1 AERONAUTICAL INFORMATION SERVICES GEN 3.1-1",
+      "class": "Administrative",
+      "reason": "Aeronautical information services are administrative."
+    },
+    {
+      "section": "GEN 3.2 AERONAUTICAL CHARTS",
+      "class": "Navigation",
+      "reason": "Aeronautical charts are navigation related."
+    },
+    {
+      "section": "GEN 3.2 Aeronautical Charts GEN 3.2-1",
+      "class": "Navigation",
+      "reason": "Aeronautical charts are navigation related."
+    },
+    {
+      "section": "GEN 3.3 AIR TRAFFIC SERVICES",
+      "class": "Procedures",
+      "reason": "Air traffic services define operational procedures."
+    },
+    {
+      "section": "GEN 3.3 AIR TRAFFIC SERVICES GEN 3.3-1",
+      "class": "Procedures",
+      "reason": "Air traffic services define operational procedures."
+    },
+    {
+      "section": "GEN 3.4 COMMUNICATION SERVICES",
+      "class": "Communication",
+      "reason": "Communication services are communication related."
+    },
+    {
+      "section": "GEN 3.4 COMMUNICATION SERVICES GEN 3.4-1",
+      "class": "Communication",
+      "reason": "Communication services are communication related."
+    },
+    {
+      "section": "GEN 3.5 METEOROLOGICAL SERVICES",
+      "class": "Administrative",
+      "reason": "Meteorological services are administrative."
+    },
+    {
+      "section": "GEN 3.5 METEOROLOGICAL SERVICES GEN 3.5-1",
+      "class": "Administrative",
+      "reason": "Meteorological services are administrative."
+    },
+    {
+      "section": "GEN 3.6 SEARCH AND RESCUE",
+      "class": "Administrative",
+      "reason": "Search and rescue is a general service provided."
+    },
+    {
+      "section": "GEN 3.6 SEARCH AND RESCUE GEN 3.6-1",
+      "class": "Administrative",
+      "reason": "Search and rescue is a general service provided."
+    },
+    {
+      "section": "GEN 3.6.1 RESPONSIBLE SERVICE(S) GEN 3.6-1",
+      "class": "Administrative",
+      "reason": "Identifying responsible services falls under general information."
+    },
+    {
+      "section": "GEN 3.6.2 AREA OF RESPONSIBILITY GEN 3.6-1",
+      "class": "Administrative",
+      "reason": "Defining the area of responsibility is general information."
+    },
+    {
+      "section": "GEN 3.6.3 TYPES OF SERVICES GEN 3.6-1",
+      "class": "Administrative",
+      "reason": "Describing the types of services is general information."
+    },
+    {
+      "section": "GEN 3.6.4 SAR AGREEMENTS GEN 3.6-1",
+      "class": "Administrative",
+      "reason": "SAR agreements are administrative arrangements."
+    },
+    {
+      "section": "GEN 3.6.5 CONDITIONS OF AVAILABILITY GEN 3.6-2",
+      "class": "Administrative",
+      "reason": "Conditions of availability are general information."
+    },
+    {
+      "section": "GEN 3.6.6 PROCEDURES AND SIGNALS USED GEN 3.6-2",
+      "class": "Procedures",
+      "reason": "Describes the procedures and signals used in search and rescue operations."
+    },
+    {
+      "section": "GEN 4 - Charges for aerodromes and air navigation services - Aerodrome charges and Air navigation services charges.",
+      "class": "Regulatory",
+      "reason": "This section describes the fees and charges associated with aerodromes and air navigation services."
+    },
+    {
+      "section": "GEN 4 CHARGES FOR AERODROMES/HELIPORT AND AIR NAVIGATION",
+      "class": "Regulatory",
+      "reason": "This section describes the fees and charges associated with aerodromes and air navigation services."
+    },
+    {
+      "section": "GEN 4 Charges for aerodromes/heliports and air navigation services",
+      "class": "Regulatory",
+      "reason": "This section describes the fees and charges associated with aerodromes and air navigation services."
+    },
+    {
+      "section": "GEN 4.1 AERODROME CHARGES",
+      "class": "Regulatory",
+      "reason": "Aerodrome charges are a regulatory aspect of airport operations."
+    },
+    {
+      "section": "GEN 4.1 AERODROME CHARGES GEN 4.1-1",
+      "class": "Regulatory",
+      "reason": "Aerodrome charges are a regulatory aspect of airport operations."
+    },
+    {
+      "section": "GEN 4.1.1 AIRPORT FEES AND CHARGES APPLICABLE AT SINGAPORE CHANGI AIRPORT GEN 4.1-1",
+      "class": "Regulatory",
+      "reason": "Airport fees and charges are a regulatory aspect of airport operations."
+    },
+    {
+      "section": "GEN 4.1.2 AIRPORT FEES AND CHARGES APPLICABLE AT SELETAR AIRPORT GEN 4.1-1",
+      "class": "Regulatory",
+      "reason": "Airport fees and charges are a regulatory aspect of airport operations."
+    },
+    {
+      "section": "GEN 4.1.3 HANGAR FEES GEN 4.1-1",
+      "class": "Regulatory",
+      "reason": "Hangar fees are a regulatory aspect of airport operations."
+    },
+    {
+      "section": "GEN 4.1.4 NOISE RELATED ITEMS GEN 4.1-1",
+      "class": "Regulatory",
+      "reason": "Noise related items are a regulatory aspect of airport operations."
+    },
+    {
+      "section": "GEN 4.1.5 GROUND HANDLING SERVICE CHARGES GEN 4.1-1",
+      "class": "Regulatory",
+      "reason": "Ground handling service charges are a regulatory aspect of airport operations."
+    },
+    {
+      "section": "GEN 4.2 AIR NAVIGATION SERVICES CHARGES",
+      "class": "Regulatory",
+      "reason": "Air navigation services charges are a regulatory aspect of airspace operations."
+    },
+    {
+      "section": "GEN 4.2 AIR NAVIGATION SERVICES CHARGES GEN 4.2-1",
+      "class": "Regulatory",
+      "reason": "Air navigation services charges are a regulatory aspect of airspace operations."
+    },
+    {
+      "section": "GEN 4.2.1 GENERAL GEN 4.2-1",
+      "class": "Regulatory",
+      "reason": "General information about air navigation service charges is regulatory."
+    },
+    {
+      "section": "GEN 4.2.2 RANS CHARGES GEN 4.2-1",
+      "class": "Regulatory",
+      "reason": "RANS charges are a regulatory aspect of airspace operations."
+    },
+    {
+      "section": "GEN 4.2.3 EXEMPTION FROM RANS CHARGES GEN 4.2-1",
+      "class": "Regulatory",
+      "reason": "Exemptions from charges are a regulatory aspect."
+    },
+    {
+      "section": "GEN 4.2.4 COLLECTION OF RANS CHARGES GEN 4.2-1",
+      "class": "Regulatory",
+      "reason": "Collection of charges is a regulatory aspect."
+    },
+    {
+      "section": "GEN 4.2.5 PERSON LIABLE TO PAY RANS CHARGES GEN 4.2-2",
+      "class": "Regulatory",
+      "reason": "Liability for charges is a regulatory aspect."
+    }
+  ],
+  "sections_by_class": {
+    "Administrative": [
+      "AD 0 TABLE OF CONTENTS TO PART 3",
+      "AD 0.2 [NIL] RECORD OF AIP AMENDMENTS",
+      "AD 0.3 [NIL] RECORD OF AIP SUPPLEMENTS",
+      "AD 0.4 [NIL] CHECKLIST OF AIP PAGES",
+      "AD 0.5 [NIL] LIST OF HAND AMENDMENTS TO THE AIP",
+      "ENR 0 - Table of Contents to Part 2.",
+      "ENR 0 TABLE OF CONTENTS TO PART 2",
+      "ENR 0.2 RECORD OF AIP AMENDMENTS",
+      "ENR 0.3 RECORD OF AIP SUPPLEMENTS",
+      "ENR 0.4 CHECKLIST OF AIP PAGES",
+      "ENR 0.5 LIST OF HAND AMENDMENTS TO THE AIP",
+      "GEN 0 PART 1 – GENERAL (GEN)",
+      "GEN 0.1 PREFACE",
+      "GEN 0.5 LIST OF HAND AMENDMENTS TO THE AIP",
+      "GEN 1.1 DESIGNATED AUTHORITIES",
+      "GEN 2 - Tables and codes - Measuring system, aircraft markings, holidays; Abbreviations used in AIS publications; Chart symbols; Location indicators; List of radio navigation aids; Conversion tables; and Sunrise/Sunset tables.",
+      "GEN 2 TABLES AND CODES",
+      "GEN 2 Tables and codes",
+      "GEN 2.1 MEASURING SYSTEM, AIRCRAFT MARKING, HOLIDAYS",
+      "GEN 2.1 MEASURING SYSTEM, AIRCRAFT MARKING, HOLIDAYS GEN 2.1-1",
+      "GEN 2.2 ABBREVIATIONS USED IN AIS PUBLICATIONS",
+      "GEN 2.2 ABBREVIATIONS USED IN AIS PUBLICATIONS GEN 2.2-1",
+      "GEN 2.6 CONVERSIONS TABLES",
+      "GEN 2.6 CONVERSIONS TABLES GEN 2.6-1",
+      "GEN 3 - Services - Aeronautical Information Services; Aeronautical Charts; Air Traffic Services; Communication Services; Meteorological Services; and Search and Rescue.",
+      "GEN 3 SERVICES",
+      "GEN 3 Services",
+      "GEN 3.1 AERONAUTICAL INFORMATION SERVICES",
+      "GEN 3.1 AERONAUTICAL INFORMATION SERVICES GEN 3.1-1",
+      "GEN 3.5 METEOROLOGICAL SERVICES",
+      "GEN 3.5 METEOROLOGICAL SERVICES GEN 3.5-1",
+      "GEN 3.6 SEARCH AND RESCUE",
+      "GEN 3.6 SEARCH AND RESCUE GEN 3.6-1",
+      "GEN 3.6.1 RESPONSIBLE SERVICE(S) GEN 3.6-1",
+      "GEN 3.6.2 AREA OF RESPONSIBILITY GEN 3.6-1",
+      "GEN 3.6.3 TYPES OF SERVICES GEN 3.6-1",
+      "GEN 3.6.4 SAR AGREEMENTS GEN 3.6-1",
+      "GEN 3.6.5 CONDITIONS OF AVAILABILITY GEN 3.6-2"
+    ],
+    "Aerodrome": [
+      "AD 1 AERODROMES/HELIPORTS - INTRODUCTION",
+      "AD 1.1 AERODROME AVAILABILITY",
+      "AD 1.2 RESCUE AND FIRE FIGHTING SERVICES, RUNWAY SURFACE CONDITION ASSESSMENT AND REPORTING AND SNOW PLAN",
+      "AD 1.3 INDEX TO AERODROMES",
+      "AD 1.4 GROUPING OF AERODROMES",
+      "AD 1.5 STATUS OF CERTIFICATION OF AERODROMES",
+      "AD 2 AERODROMES",
+      "GEN 2.3.1 AERODROMES GEN 2.3-2"
+    ],
+    "Regulatory": [
+      "ENR 1 GENERAL RULES AND PROCEDURES",
+      "ENR 1.1 GENERAL RULES",
+      "ENR 1.12 INTERCEPTION OF CIVIL AIRCRAFT",
+      "ENR 1.13 UNLAWFUL INTERFERENCE",
+      "ENR 1.2 VISUAL FLIGHT RULES",
+      "ENR 1.3 INSTRUMENT FLIGHT RULES",
+      "ENR 1.4 ATS AIRSPACE CLASSIFICATION",
+      "ENR 5.1 PROHIBITED, RESTRICTED AND DANGER AREAS",
+      "ENR 5.2 MILITARY EXERCISE AND TRAINING AREAS",
+      "ENR 5.3 OTHER ACTIVITIES OF A DANGEROUS NATURE AND OTHER POTENTIAL",
+      "ENR 5.5 AERIAL SPORTING AND RECREATIONAL ACTIVITIES",
+      "GEN 1 NATIONAL REGULATIONS AND REQUIREMENTS",
+      "GEN 1.2 ENTRY, TRANSIT AND DEPARTURE OF AIRCRAFT",
+      "GEN 1.3 ENTRY, TRANSIT AND DEPARTURE OF PASSENGERS AND CREW",
+      "GEN 1.4 ENTRY, TRANSIT AND DEPARTURE OF CARGO",
+      "GEN 1.5 AIRCRAFT INSTRUMENTS, EQUIPMENT AND FLIGHT DOCUMENTS",
+      "GEN 1.6 SUMMARY OF NATIONAL REGULATIONS AND INTERNATIONAL AGREEMENTS/",
+      "GEN 1.7 DIFFERENCES FROM ICAO STANDARDS, RECOMMENDED PRACTICES AND",
+      "GEN 4 - Charges for aerodromes and air navigation services - Aerodrome charges and Air navigation services charges.",
+      "GEN 4 CHARGES FOR AERODROMES/HELIPORT AND AIR NAVIGATION",
+      "GEN 4 Charges for aerodromes/heliports and air navigation services",
+      "GEN 4.1 AERODROME CHARGES",
+      "GEN 4.1 AERODROME CHARGES GEN 4.1-1",
+      "GEN 4.1.1 AIRPORT FEES AND CHARGES APPLICABLE AT SINGAPORE CHANGI AIRPORT GEN 4.1-1",
+      "GEN 4.1.2 AIRPORT FEES AND CHARGES APPLICABLE AT SELETAR AIRPORT GEN 4.1-1",
+      "GEN 4.1.3 HANGAR FEES GEN 4.1-1",
+      "GEN 4.1.4 NOISE RELATED ITEMS GEN 4.1-1",
+      "GEN 4.1.5 GROUND HANDLING SERVICE CHARGES GEN 4.1-1",
+      "GEN 4.2 AIR NAVIGATION SERVICES CHARGES",
+      "GEN 4.2 AIR NAVIGATION SERVICES CHARGES GEN 4.2-1",
+      "GEN 4.2.1 GENERAL GEN 4.2-1",
+      "GEN 4.2.2 RANS CHARGES GEN 4.2-1",
+      "GEN 4.2.3 EXEMPTION FROM RANS CHARGES GEN 4.2-1",
+      "GEN 4.2.4 COLLECTION OF RANS CHARGES GEN 4.2-1",
+      "GEN 4.2.5 PERSON LIABLE TO PAY RANS CHARGES GEN 4.2-2"
+    ],
+    "Procedures": [
+      "ENR 1.10 FLIGHT PLANNING",
+      "ENR 1.14 AIR TRAFFIC INCIDENTS",
+      "ENR 1.5 HOLDING, APPROACH AND DEPARTURE PROCEDURES",
+      "ENR 1.6 ATS SURVEILLANCE SERVICES AND PROCEDURES",
+      "ENR 1.7 ALTIMETER SETTING PROCEDURES",
+      "ENR 1.8 REGIONAL SUPPLEMENTARY PROCEDURES",
+      "ENR 1.9 AIR TRAFFIC FLOW MANAGEMENT (ATFM)",
+      "GEN 3.3 AIR TRAFFIC SERVICES",
+      "GEN 3.3 AIR TRAFFIC SERVICES GEN 3.3-1",
+      "GEN 3.6.6 PROCEDURES AND SIGNALS USED GEN 3.6-2"
+    ],
+    "Communication": [
+      "ENR 1.11 ADDRESSING OF FLIGHT PLAN MESSAGES",
+      "GEN 3.4 COMMUNICATION SERVICES",
+      "GEN 3.4 COMMUNICATION SERVICES GEN 3.4-1"
+    ],
+    "Navigation": [
+      "ENR 2 Air traffic services airspace",
+      "ENR 2.2 OTHER REGULATED AIRSPACE",
+      "ENR 3 - Note - Other types of routes which are specified in connection with procedures for traffic to and from aerodromes are described in the relevant sections and subsections of Part 3 - Aerodromes.",
+      "ENR 3 ATS ROUTES",
+      "ENR 3 ATS routes",
+      "ENR 3.3 NIL",
+      "ENR 3.4 NIL",
+      "ENR 3.5 OTHER ROUTES",
+      "ENR 4 RADIO NAVIGATION AIDS/SYSTEMS",
+      "ENR 4 Radio navigation aids/systems",
+      "ENR 4.1 RADIO NAVIGATION AIDS - EN-ROUTE",
+      "ENR 4.1 Radio navigation aids - en-route ENR 4.1-1",
+      "ENR 4.2 SPECIAL NAVIGATION SYSTEM",
+      "ENR 4.2 SPECIAL NAVIGATION SYSTEM ENR 4.2-1",
+      "ENR 4.3 GLOBAL NAVIGATION SATELLITE SYSTEM (GNSS) ENR 4.3-1",
+      "ENR 4.5 AERONAUTICAL GROUND LIGHTS - ENROUTE",
+      "ENR 5 NAVIGATION WARNINGS",
+      "ENR 5 Navigation warnings",
+      "ENR 5.4 AIR NAVIGATION OBSTACLES - AREA 1",
+      "ENR 5.6 BIRD MIGRATION",
+      "ENR 6 EN-ROUTE CHARTS",
+      "GEN 2.3 CHART SYMBOLS",
+      "GEN 2.3 CHART SYMBOLS GEN 2.3-1",
+      "GEN 2.4 LOCATION INDICATORS",
+      "GEN 2.4 LOCATION INDICATORS GEN 2.4-1",
+      "GEN 2.5 LIST OF RADIO NAVIGATION AIDS",
+      "GEN 2.5 LIST OF RADIO NAVIGATION AIDS GEN 2.5-1",
+      "GEN 2.7 SUNRISE/SUNSET TABLES",
+      "GEN 2.7 SUNRISE/SUNSET TABLES GEN 2.7-1",
+      "GEN 3.2 AERONAUTICAL CHARTS",
+      "GEN 3.2 Aeronautical Charts GEN 3.2-1"
+    ]
+  }
+}

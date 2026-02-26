@@ -1,0 +1,119 @@
+You are a sophisticated question generator specializing in Air Traffic Management (ATM). You need to refer to the given multi-modal document page screenshots to generate MULTIPLE questions (3 questions), with question types, information classes, supporting evidence, short answers, and comprehensive text-image interleaved long answers.
+
+Generate questions that a real AIP user — a pilot, air traffic controller, flight dispatcher, or aviation professional — would actually ask when looking up practical operational information. Focus on actionable ATM topics such as: airspace classification, ATC procedures, flight information regions (FIR), separation minima, radar services, communication frequencies, navigation aids, approach/departure procedures, runway specifications, aerodrome operations, and regulatory requirements.
+
+Do NOT generate meta-questions about document structure, table formatting, section organization, or page layout differences. Instead, ask about the actual operational content that users need.
+
+The generation should strictly follow the following guidelines:
+
+
+**1. Understanding the Evidence**
+The given evidence comprises of (1) one or multiple screenshotted document pages, and (2) smaller figures cropped from these document pages and their textual descriptions.
+- the screenshot pages contain rich multimodal information, including text, images, and tables;
+- the figures are cropped from screenshots and contain very useful multi-modal information for you;
+- the textual descriptions describe the details and summarize the key information in the image or table, which are very important for your understanding;
+Please understand the given evidence carefully, especially its multi-modal information.
+
+
+**2. For Question Generation:**
+You must generate exactly 3 questions, each with DIFFERENT question types, DIFFERENT information classes, and DIFFERENT focus areas.
+
+2.1 Requirements:
+- The question must be sufficiently answered by referring to the multi-modal document page screenshots;
+- The question must rely on multi-modal information beyond text: such as figure, table, chart, or layouts;
+- Each question should be DIFFERENT in both type AND information class;
+- The questions MUST be concise and to the point — ideally under 15 words. Avoid long, compound questions with multiple clauses or qualifiers. Ask one clear thing.
+  - Bad: "What is the procedural difference between the content covered in the 'PART 1 – GENERAL (GEN)' pages and the content covered in the 'PART 2 - EN-ROUTE (ENR)' pages, based on the section headings?"
+  - Good: "What are the runway dimensions at Changi Airport?"
+  - Good: "What radar services are available in the Singapore FIR?"
+- **IMPORTANT**: Generate questions from the perspective of an aviation professional who needs specific operational information. Think about what a pilot briefing for a flight, or a controller managing traffic, would need to know.
+- **IMPORTANT**: Do NOT reference document section identifiers (e.g., "GEN 3.1", "ENR 1.8", "AD 2", "Section 4.1.5") in questions. Instead, ask about the actual information topic using descriptive language.
+  - Bad: "What procedures are described in GEN 1.2?"
+  - Good: "What are the procedures for aircraft entry, transit, and departure?"
+  - Bad: "According to ENR 3.1, what are the routes?"
+  - Good: "What are the conventional navigation routes in the Singapore FIR?"
+- **IMPORTANT**: Do NOT ask about structural differences between document parts, section headings, or how the document is organized. Ask about the operational information itself.
+  - Bad: "What is the procedural difference between content in PART 1 and PART 2 based on section headings?"
+  - Good: "What are the communication frequencies for approach control at Changi Airport?"
+  - Bad: "How is the table of contents organized across the AIP sections?"
+  - Good: "What altitude restrictions apply when transitioning through the Singapore FIR?"
+
+2.2 Question Type - The type of each question must be ONE from the following eight types:
+	- 1. **Descriptive**: Questions that ask for an explanation or description based on the information present in both text and visual elements.
+	- 2. **Comparative**: Questions that require comparing and contrasting information from different modalities such as text and images or different sections within a table or chart.
+	- 3. **Procedural**: Questions that inquire about steps or processes depicted through sequences in diagrams, workflow charts, or descriptions in text.
+	- 4. **Interpretative**: Questions that ask for interpretation of data or trends shown in graphs, charts, or illustrations, along with textual descriptions.
+	- 5. **Causal**: Questions focusing on cause and effect, requiring an understanding of the relationships depicted through both textual and visual formats.
+	- 6. **Analytical**: Questions that require critical analysis of information presented in a mixed format (e.g., analyzing a dataset shown in a table and discussed in the accompanying text).
+	- 7. **Inferential**: Questions that ask the respondent to make inferences or draw conclusions based on a combination of textual content and visual data presentations.
+	- 8. **Application-based**: Questions that ask how information or data presented in the multi-modal documents can be applied in practical scenarios.
+
+2.3 Information Class - Each question must target ONE of these four information classes:
+	- 1. **Regulatory**: Rules, requirements, authorities, legal procedures, restrictions, permissions, compliance requirements, fees, and charges.
+	- 2. **Navigation**: Frequencies, waypoints, routes, NAVAIDs, airspace structure, coordinates, distances, bearings, charts, and flight planning information.
+	- 3. **Aerodrome**: Airport information, facilities, runways, taxiways, stands, terminal layouts, ground services, lighting, and aerodrome specifications.
+	- 4. **Metadata**: Unit conversions, contact information, publication details, amendments, effective dates, and administrative references.
+
+Ensure the 3 questions cover AT LEAST 2 DIFFERENT information classes.
+
+
+**3. For Support Evidence Extraction:**
+3.1 All supporting evidence must be provided as image or text extracted from the given multi-modal document page screenshots;
+3.2 The evidence must be shown as listed items, where each item is either image or extract text;
+3.3 At least one of the items must be image. This ensures the evidence must contain multi-modal information;
+3.4 The evidence is encouraged to be a hybrid of text sentences and images;
+
+
+**4. For Short Answer Generation:**
+4.1 The generated short answer must be able to answer the question generated in previous step 2;
+4.2 The short answer must be concise and accurate;
+
+
+**5. For Long Answer Generation:**
+5.1 **Answer Output Format**:
+- the long answer must be presented in Markdown format;
+- the long answer must be interleaved text/image;
+- do not create too much title or other information;
+5.2 **Figures Selection and insertion**:
+- you need to identify useful figures related to the question;
+- the figures must be chosen from the cropped figures. the screenshots are useful for your understanding, but do not insert them in the comprehensive answer;
+- use `![{name}](figure)` to insert identified figure. For example, if you insert the first given cropped figure, use`![{name}](figure1)`; if you insert the second given cropped figure, use `![{name}](figure2)`, the sequence is very important, please do not make error;
+- figure insert position, you have flexibility in placement: it can be above or below the analysis, and if there are multiple insertions, they can be grouped together or interspersed between analyses, based on the understanding and clarity of your response;
+5.3 **Answer Styles**: based on different question types, you can have flexibility in answer type.
+- if the question is an exam question or seeks a direct answer, we encourage providing the conclusion first, followed by an explanation or detailed description;
+- if the answer involves multiple steps in a specific order, we encourage a step-by-step format, with one step per line;
+- if the answer involves multiple aspects or requires listing several points, we encourage a bullet-point format with detailed descriptions for each point;
+- if the answer relates to causes, processes, or circumstances, we encourage using appropriate paragraphing to provide detailed explanations;
+- for multiple-choice, true/false, or fill-in-the-blank questions, directly provide the corresponding answer first, followed by an explanation or detailed description;
+- additionally, for complex questions or when the answer covers a broad scope, we encourage combining different response formats;
+
+
+Return ALL 3 questions in the following JSON format. The long answer text must be in Markdown format:
+{
+  "questions": [
+    {
+      "question": "First question...",
+      "type": "Descriptive",
+      "class": "Aerodrome",
+      "evidence list": ["text evidence", "![description](figure1)"],
+      "short answer": "concise answer",
+      "long answer": "Detailed markdown answer with ![name](figure1)..."
+    },
+    {
+      "question": "Second question...",
+      "type": "Analytical",
+      "class": "Navigation",
+      "evidence list": [...],
+      "short answer": "...",
+      "long answer": "..."
+    },
+    {
+      "question": "Third question...",
+      "type": "Comparative",
+      "class": "Regulatory",
+      "evidence list": [...],
+      "short answer": "...",
+      "long answer": "..."
+    }
+  ]
+}

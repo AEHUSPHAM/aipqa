@@ -1,0 +1,32 @@
+[
+    {
+        "img_path": "testdata/C18-1182/images/bedd15de1efe90d6194047a645a42f45d9eb793cd67239bb1862332efa600d67.jpg",
+        "path2": "testdata/C18-1182/new_images/C18-1182_image0.jpg",
+        "layout": 40
+    },
+    {
+        "img_path": "testdata/C18-1182/images/42a65316a25b373adc744603cb2b462033ca8754c39767c9de8f963f6b991b85.jpg",
+        "path2": "testdata/C18-1182/new_images/C18-1182_image1.jpg",
+        "layout": 51
+    },
+    {
+        "img_path": "testdata/C18-1182/images/297fc76952886d4d6cc9d89151e6356192b96b117c2a212134897434b8f0bff7.jpg",
+        "path2": "testdata/C18-1182/new_images/C18-1182_image2.jpg",
+        "layout": 62
+    },
+    {
+        "img_path": "testdata/C18-1182/images/cff80df138d1e6d15c3625e1dc6fd9815bb1701c3372d6045c3757e266333b0c.jpg",
+        "path2": "testdata/C18-1182/new_images/C18-1182_image3.jpg",
+        "layout": 72
+    },
+    {
+        "img_path": "testdata/C18-1182/images/b5b27f5002e6df5ba9a04f825a4d9e397ecaf4b1c2585940256df03fd68746cd.jpg",
+        "path2": "testdata/C18-1182/new_images/C18-1182_image4.jpg",
+        "layout": 80
+    },
+    {
+        "img_path": "testdata/C18-1182/images/eb8a6462dfeaad2456b2a304f216da9eaed6df09b79add30be089dd53c464be0.jpg",
+        "path2": "testdata/C18-1182/new_images/C18-1182_image5.jpg",
+        "layout": 81
+    }
+]

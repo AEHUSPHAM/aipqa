@@ -1,0 +1,1 @@
+python tools_generate_descriptions.py test/SG-AIP/hybrid_auto/SG-AIP_content_list.json  --output description/SG-AIP_content_list_internvl3-5-1b.json --images-dir test/SG-AIP/hybrid_auto --model OpenGVLab/InternVL3_5-1B-Flash --load-model

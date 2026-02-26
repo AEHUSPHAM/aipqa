@@ -1,0 +1,322 @@
+<mxfile host="app.diagrams.net" modified="2024-02-03T00:00:00.000Z" agent="Claude" version="21.0.0">
+  <diagram name="Multi-hop QA Pipeline" id="pipeline-diagram">
+    <mxGraphModel dx="1434" dy="780" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1600" pageHeight="1200" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+
+        <!-- Title -->
+        <mxCell id="title" value="Multi-hop QA Generation Pipeline" style="text;html=1;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;whiteSpace=wrap;rounded=0;fontSize=24;fontStyle=1;fontColor=#333333;" vertex="1" parent="1">
+          <mxGeometry x="550" y="20" width="500" height="40" as="geometry" />
+        </mxCell>
+
+        <!-- ==================== INPUT STAGE ==================== -->
+        <mxCell id="input-group" value="INPUT" style="swimlane;fontStyle=1;childLayout=stackLayout;horizontal=1;startSize=30;horizontalStack=0;resizeParent=1;resizeParentMax=0;resizeLast=0;collapsible=0;marginBottom=0;fillColor=#dae8fc;strokeColor=#6c8ebf;fontSize=14;" vertex="1" parent="1">
+          <mxGeometry x="40" y="100" width="200" height="180" as="geometry" />
+        </mxCell>
+
+        <mxCell id="input-pdf" value="📄 PDF Document" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#fff2cc;strokeColor=#d6b656;fontSize=12;" vertex="1" parent="1">
+          <mxGeometry x="60" y="140" width="160" height="35" as="geometry" />
+        </mxCell>
+
+        <mxCell id="input-content" value="📋 content_list.json(l)&#xa;(from MinerU)" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#fff2cc;strokeColor=#d6b656;fontSize=12;" vertex="1" parent="1">
+          <mxGeometry x="60" y="185" width="160" height="40" as="geometry" />
+        </mxCell>
+
+        <mxCell id="input-images" value="🖼️ images/ folder" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#fff2cc;strokeColor=#d6b656;fontSize=12;" vertex="1" parent="1">
+          <mxGeometry x="60" y="235" width="160" height="35" as="geometry" />
+        </mxCell>
+
+        <!-- ==================== STAGE 1: PREPROCESSING ==================== -->
+        <mxCell id="stage1-box" value="" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#e1d5e7;strokeColor=#9673a6;strokeWidth=2;" vertex="1" parent="1">
+          <mxGeometry x="300" y="100" width="220" height="180" as="geometry" />
+        </mxCell>
+
+        <mxCell id="stage1-label" value="Stage 1: Preprocessing" style="text;html=1;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;whiteSpace=wrap;rounded=0;fontSize=14;fontStyle=1;fontColor=#9673a6;" vertex="1" parent="1">
+          <mxGeometry x="310" y="105" width="200" height="25" as="geometry" />
+        </mxCell>
+
+        <mxCell id="filter-page" value="filter_page()&#xa;─────────────&#xa;• Remove blank pages&#xa;• Create single_pages list&#xa;• Create multi_pages list" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#f5f5f5;strokeColor=#666666;fontSize=11;align=left;spacingLeft=8;" vertex="1" parent="1">
+          <mxGeometry x="315" y="135" width="190" height="70" as="geometry" />
+        </mxCell>
+
+        <mxCell id="gen-screenshots" value="generate_screenshots()&#xa;─────────────&#xa;• Convert PDF pages to PNG&#xa;• Save to screenshots/" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#f5f5f5;strokeColor=#666666;fontSize=11;align=left;spacingLeft=8;" vertex="1" parent="1">
+          <mxGeometry x="315" y="210" width="190" height="60" as="geometry" />
+        </mxCell>
+
+        <!-- Arrow from input to stage 1 -->
+        <mxCell id="arrow1" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeWidth=2;strokeColor=#666666;" edge="1" parent="1" source="input-content" target="stage1-box">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+
+        <!-- ==================== STAGE 2: Q&A GENERATION ==================== -->
+        <mxCell id="stage2-box" value="" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#d5e8d4;strokeColor=#82b366;strokeWidth=2;" vertex="1" parent="1">
+          <mxGeometry x="580" y="100" width="240" height="180" as="geometry" />
+        </mxCell>
+
+        <mxCell id="stage2-label" value="Stage 2: Question Generation" style="text;html=1;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;whiteSpace=wrap;rounded=0;fontSize=14;fontStyle=1;fontColor=#82b366;" vertex="1" parent="1">
+          <mxGeometry x="590" y="105" width="220" height="25" as="geometry" />
+        </mxCell>
+
+        <mxCell id="gemini-icon1" value="🤖 Gemini API" style="text;html=1;strokeColor=none;fillColor=#fce5cd;align=center;verticalAlign=middle;whiteSpace=wrap;rounded=1;fontSize=11;fontStyle=1;" vertex="1" parent="1">
+          <mxGeometry x="720" y="105" width="90" height="20" as="geometry" />
+        </mxCell>
+
+        <mxCell id="get-doc-info" value="get_doc_info()&#xa;─────────────&#xa;• Load screenshots&#xa;• Load figures + descriptions" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#f5f5f5;strokeColor=#666666;fontSize=11;align=left;spacingLeft=8;" vertex="1" parent="1">
+          <mxGeometry x="595" y="135" width="210" height="55" as="geometry" />
+        </mxCell>
+
+        <mxCell id="call-gemini-qa" value="call_gemini_for_question_generation()&#xa;─────────────&#xa;• Send screenshots + figures&#xa;• Generate multi-hop Q&amp;A pairs&#xa;• Return question, answers, evidence" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#f5f5f5;strokeColor=#666666;fontSize=11;align=left;spacingLeft=8;" vertex="1" parent="1">
+          <mxGeometry x="595" y="195" width="210" height="75" as="geometry" />
+        </mxCell>
+
+        <!-- Arrow from stage 1 to stage 2 -->
+        <mxCell id="arrow2" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeWidth=2;strokeColor=#666666;" edge="1" parent="1" source="stage1-box" target="stage2-box">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+
+        <!-- Output: initial.jsonl -->
+        <mxCell id="output-initial" value="📄 initial.jsonl" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#ffe6cc;strokeColor=#d79b00;fontSize=12;fontStyle=1;" vertex="1" parent="1">
+          <mxGeometry x="880" y="170" width="120" height="35" as="geometry" />
+        </mxCell>
+
+        <mxCell id="arrow-initial" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeWidth=2;strokeColor=#d79b00;dashed=1;" edge="1" parent="1" source="stage2-box" target="output-initial">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+
+        <!-- ==================== STAGE 3: SELECTION ==================== -->
+        <mxCell id="stage3-box" value="" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#fff2cc;strokeColor=#d6b656;strokeWidth=2;" vertex="1" parent="1">
+          <mxGeometry x="300" y="340" width="220" height="130" as="geometry" />
+        </mxCell>
+
+        <mxCell id="stage3-label" value="Stage 3: Selection &amp; Formatting" style="text;html=1;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;whiteSpace=wrap;rounded=0;fontSize=14;fontStyle=1;fontColor=#d6b656;" vertex="1" parent="1">
+          <mxGeometry x="305" y="345" width="210" height="25" as="geometry" />
+        </mxCell>
+
+        <mxCell id="select-format" value="select_change_format()&#xa;─────────────&#xa;• Filter Q&amp;A without figures&#xa;• Filter invalid figure refs&#xa;• Add page_idx to figures&#xa;• Reformat output structure" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#f5f5f5;strokeColor=#666666;fontSize=11;align=left;spacingLeft=8;" vertex="1" parent="1">
+          <mxGeometry x="315" y="375" width="190" height="85" as="geometry" />
+        </mxCell>
+
+        <!-- Output: select.jsonl -->
+        <mxCell id="output-select" value="📄 select.jsonl" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#ffe6cc;strokeColor=#d79b00;fontSize=12;fontStyle=1;" vertex="1" parent="1">
+          <mxGeometry x="120" y="385" width="120" height="35" as="geometry" />
+        </mxCell>
+
+        <mxCell id="arrow-select" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeWidth=2;strokeColor=#d79b00;dashed=1;exitX=0;exitY=0.5;exitDx=0;exitDy=0;" edge="1" parent="1" source="stage3-box" target="output-select">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+
+        <!-- Arrow from stage 2 to stage 3 -->
+        <mxCell id="arrow3" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeWidth=2;strokeColor=#666666;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" edge="1" parent="1" source="output-initial" target="stage3-box">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="940" y="310" />
+              <mxPoint x="410" y="310" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+
+        <!-- ==================== STAGE 4: EVIDENCE SELECTION ==================== -->
+        <mxCell id="stage4-box" value="" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#d5e8d4;strokeColor=#82b366;strokeWidth=2;" vertex="1" parent="1">
+          <mxGeometry x="580" y="340" width="240" height="130" as="geometry" />
+        </mxCell>
+
+        <mxCell id="stage4-label" value="Stage 4: Evidence Selection" style="text;html=1;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;whiteSpace=wrap;rounded=0;fontSize=14;fontStyle=1;fontColor=#82b366;" vertex="1" parent="1">
+          <mxGeometry x="590" y="345" width="220" height="25" as="geometry" />
+        </mxCell>
+
+        <mxCell id="gemini-icon2" value="🤖 Gemini API" style="text;html=1;strokeColor=none;fillColor=#fce5cd;align=center;verticalAlign=middle;whiteSpace=wrap;rounded=1;fontSize=11;fontStyle=1;" vertex="1" parent="1">
+          <mxGeometry x="720" y="345" width="90" height="20" as="geometry" />
+        </mxCell>
+
+        <mxCell id="get-text-ev" value="get_text_evidence()&#xa;─────────────&#xa;• Extract candidate text passages&#xa;• Max 8 per page" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#f5f5f5;strokeColor=#666666;fontSize=11;align=left;spacingLeft=8;" vertex="1" parent="1">
+          <mxGeometry x="595" y="375" width="210" height="50" as="geometry" />
+        </mxCell>
+
+        <mxCell id="call-gemini-ev" value="call_gemini_api() → evidence_indices&#xa;• Select relevant text indices&#xa;• Add inline citations [n]" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#f5f5f5;strokeColor=#666666;fontSize=11;align=left;spacingLeft=8;" vertex="1" parent="1">
+          <mxGeometry x="595" y="430" width="210" height="35" as="geometry" />
+        </mxCell>
+
+        <!-- Arrow from stage 3 to stage 4 -->
+        <mxCell id="arrow4" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeWidth=2;strokeColor=#666666;" edge="1" parent="1" source="stage3-box" target="stage4-box">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+
+        <!-- Output: evidence.jsonl -->
+        <mxCell id="output-evidence" value="📄 evidence.jsonl" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#ffe6cc;strokeColor=#d79b00;fontSize=12;fontStyle=1;" vertex="1" parent="1">
+          <mxGeometry x="880" y="385" width="120" height="35" as="geometry" />
+        </mxCell>
+
+        <mxCell id="arrow-evidence" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeWidth=2;strokeColor=#d79b00;dashed=1;" edge="1" parent="1" source="stage4-box" target="output-evidence">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+
+        <!-- ==================== STAGE 5: FILTERING ==================== -->
+        <mxCell id="stage5-box" value="" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#f8cecc;strokeColor=#b85450;strokeWidth=2;" vertex="1" parent="1">
+          <mxGeometry x="300" y="530" width="220" height="130" as="geometry" />
+        </mxCell>
+
+        <mxCell id="stage5-label" value="Stage 5: Quality Filtering" style="text;html=1;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;whiteSpace=wrap;rounded=0;fontSize=14;fontStyle=1;fontColor=#b85450;" vertex="1" parent="1">
+          <mxGeometry x="310" y="535" width="200" height="25" as="geometry" />
+        </mxCell>
+
+        <mxCell id="clean-select" value="clean_select_evidence()&#xa;─────────────&#xa;• Check similarity ratio (≥0.9)&#xa;• Verify all citations inserted&#xa;• Filter incomplete entries&#xa;• Add evidence_modality_type" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#f5f5f5;strokeColor=#666666;fontSize=11;align=left;spacingLeft=8;" vertex="1" parent="1">
+          <mxGeometry x="315" y="565" width="190" height="85" as="geometry" />
+        </mxCell>
+
+        <!-- Arrow from stage 4 to stage 5 -->
+        <mxCell id="arrow5" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeWidth=2;strokeColor=#666666;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" edge="1" parent="1" source="output-evidence" target="stage5-box">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="940" y="500" />
+              <mxPoint x="410" y="500" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+
+        <!-- Output: initial_quotes.jsonl -->
+        <mxCell id="output-quotes-init" value="📄 initial_quotes.jsonl" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#ffe6cc;strokeColor=#d79b00;fontSize=12;fontStyle=1;" vertex="1" parent="1">
+          <mxGeometry x="100" y="575" width="140" height="35" as="geometry" />
+        </mxCell>
+
+        <mxCell id="arrow-quotes-init" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeWidth=2;strokeColor=#d79b00;dashed=1;exitX=0;exitY=0.5;exitDx=0;exitDy=0;" edge="1" parent="1" source="stage5-box" target="output-quotes-init">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+
+        <!-- ==================== STAGE 6: POSITIVE QUOTES ==================== -->
+        <mxCell id="stage6-box" value="" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#e1d5e7;strokeColor=#9673a6;strokeWidth=2;" vertex="1" parent="1">
+          <mxGeometry x="580" y="530" width="240" height="130" as="geometry" />
+        </mxCell>
+
+        <mxCell id="stage6-label" value="Stage 6: Build Gold Evidence" style="text;html=1;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;whiteSpace=wrap;rounded=0;fontSize=14;fontStyle=1;fontColor=#9673a6;" vertex="1" parent="1">
+          <mxGeometry x="590" y="535" width="220" height="25" as="geometry" />
+        </mxCell>
+
+        <mxCell id="rename-positive" value="rename_image_positive()&#xa;─────────────&#xa;• Copy images to new_images/&#xa;• Build text_quotes array&#xa;• Build img_quotes array&#xa;• Mark gold_quotes" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#f5f5f5;strokeColor=#666666;fontSize=11;align=left;spacingLeft=8;" vertex="1" parent="1">
+          <mxGeometry x="595" y="565" width="210" height="85" as="geometry" />
+        </mxCell>
+
+        <!-- Arrow from stage 5 to stage 6 -->
+        <mxCell id="arrow6" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeWidth=2;strokeColor=#666666;" edge="1" parent="1" source="stage5-box" target="stage6-box">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+
+        <!-- Output: positive_quotes.jsonl -->
+        <mxCell id="output-positive" value="📄 positive_quotes.jsonl" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#ffe6cc;strokeColor=#d79b00;fontSize=12;fontStyle=1;" vertex="1" parent="1">
+          <mxGeometry x="880" y="575" width="140" height="35" as="geometry" />
+        </mxCell>
+
+        <mxCell id="arrow-positive" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeWidth=2;strokeColor=#d79b00;dashed=1;" edge="1" parent="1" source="stage6-box" target="output-positive">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+
+        <!-- ==================== STAGE 7: NEGATIVE SAMPLES ==================== -->
+        <mxCell id="stage7-box" value="" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#dae8fc;strokeColor=#6c8ebf;strokeWidth=2;" vertex="1" parent="1">
+          <mxGeometry x="440" y="720" width="280" height="150" as="geometry" />
+        </mxCell>
+
+        <mxCell id="stage7-label" value="Stage 7: Add Distractors" style="text;html=1;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;whiteSpace=wrap;rounded=0;fontSize=14;fontStyle=1;fontColor=#6c8ebf;" vertex="1" parent="1">
+          <mxGeometry x="490" y="725" width="180" height="25" as="geometry" />
+        </mxCell>
+
+        <mxCell id="add-quotes" value="addquotes_rename()&#xa;─────────────&#xa;• Add 10 distractor text_quotes&#xa;• Add 5 distractor img_quotes&#xa;• Search nearby pages for content" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#f5f5f5;strokeColor=#666666;fontSize=11;align=left;spacingLeft=8;" vertex="1" parent="1">
+          <mxGeometry x="455" y="755" width="250" height="55" as="geometry" />
+        </mxCell>
+
+        <mxCell id="rename-quotes" value="rename_quotes()&#xa;─────────────&#xa;• Randomize quote IDs&#xa;• Update references in answer" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#f5f5f5;strokeColor=#666666;fontSize=11;align=left;spacingLeft=8;" vertex="1" parent="1">
+          <mxGeometry x="455" y="815" width="250" height="45" as="geometry" />
+        </mxCell>
+
+        <!-- Arrow from stage 6 to stage 7 -->
+        <mxCell id="arrow7" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeWidth=2;strokeColor=#666666;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" edge="1" parent="1" source="output-positive" target="stage7-box">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="950" y="690" />
+              <mxPoint x="580" y="690" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+
+        <!-- ==================== FINAL OUTPUT ==================== -->
+        <mxCell id="final-output" value="📄 quotes15.jsonl&#xa;(FINAL OUTPUT)" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#d4edda;strokeColor=#28a745;fontSize=14;fontStyle=1;strokeWidth=3;" vertex="1" parent="1">
+          <mxGeometry x="440" y="920" width="280" height="50" as="geometry" />
+        </mxCell>
+
+        <mxCell id="arrow-final" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeWidth=3;strokeColor=#28a745;" edge="1" parent="1" source="stage7-box" target="final-output">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+
+        <!-- ==================== FINAL OUTPUT STRUCTURE ==================== -->
+        <mxCell id="output-structure" value="" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#f5f5f5;strokeColor=#999999;strokeWidth=1;" vertex="1" parent="1">
+          <mxGeometry x="780" y="720" width="260" height="250" as="geometry" />
+        </mxCell>
+
+        <mxCell id="output-title" value="Final Output Structure" style="text;html=1;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;whiteSpace=wrap;rounded=0;fontSize=13;fontStyle=1;fontColor=#666666;" vertex="1" parent="1">
+          <mxGeometry x="830" y="725" width="160" height="20" as="geometry" />
+        </mxCell>
+
+        <mxCell id="output-fields" value="{&#xa;  q_id&#xa;  doc_name&#xa;  question&#xa;  question_type&#xa;  evidence_modality_type&#xa;  text_quotes: [&#xa;    {quote_id, text, page_id, layout_id}&#xa;  ]&#xa;  img_quotes: [&#xa;    {quote_id, img_path, img_description}&#xa;  ]&#xa;  gold_quotes: [&quot;text1&quot;, &quot;image2&quot;]&#xa;  answer_short&#xa;  answer_interleaved&#xa;}" style="text;html=1;strokeColor=none;fillColor=none;align=left;verticalAlign=top;whiteSpace=wrap;rounded=0;fontSize=11;fontFamily=Courier New;spacingLeft=10;spacingTop=5;" vertex="1" parent="1">
+          <mxGeometry x="790" y="750" width="240" height="215" as="geometry" />
+        </mxCell>
+
+        <!-- ==================== LEGEND ==================== -->
+        <mxCell id="legend-box" value="" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#999999;strokeWidth=1;" vertex="1" parent="1">
+          <mxGeometry x="1080" y="100" width="180" height="170" as="geometry" />
+        </mxCell>
+
+        <mxCell id="legend-title" value="Legend" style="text;html=1;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;whiteSpace=wrap;rounded=0;fontSize=13;fontStyle=1;fontColor=#666666;" vertex="1" parent="1">
+          <mxGeometry x="1130" y="105" width="80" height="20" as="geometry" />
+        </mxCell>
+
+        <mxCell id="legend-api" value="🤖 = Gemini API Call" style="text;html=1;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;whiteSpace=wrap;rounded=0;fontSize=11;" vertex="1" parent="1">
+          <mxGeometry x="1095" y="130" width="150" height="20" as="geometry" />
+        </mxCell>
+
+        <mxCell id="legend-output" value="" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#ffe6cc;strokeColor=#d79b00;fontSize=10;" vertex="1" parent="1">
+          <mxGeometry x="1095" y="155" width="20" height="15" as="geometry" />
+        </mxCell>
+        <mxCell id="legend-output-text" value="= Intermediate Output" style="text;html=1;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;whiteSpace=wrap;rounded=0;fontSize=11;" vertex="1" parent="1">
+          <mxGeometry x="1120" y="152" width="130" height="20" as="geometry" />
+        </mxCell>
+
+        <mxCell id="legend-final" value="" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#d4edda;strokeColor=#28a745;fontSize=10;" vertex="1" parent="1">
+          <mxGeometry x="1095" y="180" width="20" height="15" as="geometry" />
+        </mxCell>
+        <mxCell id="legend-final-text" value="= Final Output" style="text;html=1;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;whiteSpace=wrap;rounded=0;fontSize=11;" vertex="1" parent="1">
+          <mxGeometry x="1120" y="177" width="130" height="20" as="geometry" />
+        </mxCell>
+
+        <mxCell id="legend-process" value="" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#f5f5f5;strokeColor=#666666;fontSize=10;" vertex="1" parent="1">
+          <mxGeometry x="1095" y="205" width="20" height="15" as="geometry" />
+        </mxCell>
+        <mxCell id="legend-process-text" value="= Processing Step" style="text;html=1;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;whiteSpace=wrap;rounded=0;fontSize=11;" vertex="1" parent="1">
+          <mxGeometry x="1120" y="202" width="130" height="20" as="geometry" />
+        </mxCell>
+
+        <mxCell id="legend-flow" value="" style="endArrow=classic;html=1;strokeWidth=2;strokeColor=#666666;" edge="1" parent="1">
+          <mxGeometry width="50" height="50" relative="1" as="geometry">
+            <mxPoint x="1095" y="240" as="sourcePoint" />
+            <mxPoint x="1135" y="240" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="legend-flow-text" value="= Data Flow" style="text;html=1;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;whiteSpace=wrap;rounded=0;fontSize=11;" vertex="1" parent="1">
+          <mxGeometry x="1140" y="232" width="100" height="20" as="geometry" />
+        </mxCell>
+
+        <!-- ==================== FILES LEGEND ==================== -->
+        <mxCell id="files-box" value="" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#999999;strokeWidth=1;" vertex="1" parent="1">
+          <mxGeometry x="1080" y="290" width="180" height="180" as="geometry" />
+        </mxCell>
+
+        <mxCell id="files-title" value="Key Files" style="text;html=1;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;whiteSpace=wrap;rounded=0;fontSize=13;fontStyle=1;fontColor=#666666;" vertex="1" parent="1">
+          <mxGeometry x="1130" y="295" width="80" height="20" as="geometry" />
+        </mxCell>
+
+        <mxCell id="files-list" value="📄 main_pipline.py&#xa;📄 tools_api_generation.py&#xa;📄 tools_select_method.py&#xa;📄 tools_api_evidence.py&#xa;📄 tools_quotes.py&#xa;📄 pipline_tools.py" style="text;html=1;strokeColor=none;fillColor=none;align=left;verticalAlign=top;whiteSpace=wrap;rounded=0;fontSize=11;spacingLeft=10;spacingTop=5;" vertex="1" parent="1">
+          <mxGeometry x="1090" y="320" width="160" height="140" as="geometry" />
+        </mxCell>
+
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>

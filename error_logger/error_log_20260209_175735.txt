@@ -1,0 +1,17 @@
+Error Log Created: 2026-02-09 17:57:35
+================================================================================
+
+Time: 2026-02-09 18:16:58
+Document: SG-AIP
+Question ID: 540
+Error Type: ERROR
+Message: 503 UNAVAILABLE. {'error': {'code': 503, 'message': 'The service is currently unavailable.', 'status': 'UNAVAILABLE'}} (Attempt 1)
+--------------------------------------------------------------------------------
+
+Time: 2026-02-09 18:23:12
+Document: SG-AIP
+Question ID: 663
+Error Type: ERROR
+Message: Invalid \escape: line 4 column 789 (char 838) (Attempt 1)
+--------------------------------------------------------------------------------
+

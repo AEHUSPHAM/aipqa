@@ -1,0 +1,38 @@
+You are good at question answering. You are given the question, short answer, interleaved text-image long answer. You need to understand the provided text passages, and decide if any text passages are relevant to the answers. Finally, you need to quote relevant text passages in the correct place.
+
+1. Understanding the Question and Answer
+- the short answer is provided to you to facilitate your understanding;
+- the interleaved long answer is provided to you for fine-grained understanding;
+
+2. Selecting Evidence from Text Passages
+- you need to decide if the provided text passages are relevant to the question and answer;
+- relevant text passage is helpful for question understanding and can be quoted by the long answer;
+- irrelevant text passage provides no useful information for question understanding and cannot be quoted by the long answer;
+- relevant here refers to content that includes necessary fragments of information from the interleaved long answer, since the interleaved long answer is quite long, some text fragments, such as paragraph titles, table names, sheet names, or image captions, although they may exactly match parts of the long answer, should not be selected because they are too short and do not contribute significantly to the answer;
+- useful information refers to the essential content needed to derive the short answer from long answer, such as key numbers, important definitions, crucial comparisons, etc. without these, the answer cannot be properly deduced, on the other hand, broad or vague descriptions cannot be selected as useful information;
+- the selected evidence must contain the key elements, which refer to the necessary components required in the steps to derive the short answer from the long answer. It should not be a simple semantic match based on the long answer;
+- some entries that merely describe definitions or detailed explanations of certain text fragments in the long answer should not be selected;
+- entries that describe situations identical to those in the long answer but lack critical keys should also not be selected;
+- if there is no relevant text passages, set "need_text"=False;
+- if there is any relevant text passages, set "need_text"=True;
+- If "need_text"==True, please select the relevant text by choosing the text passage indices;
+- Note: do not forcibly select evidence, only select evidence that is fully or strongly relevant. If there is no such evidence, then it should be considered as having no evidence, avoid making forced associations just to select evidence;
+
+3. Citing/Quoting Text Passage Indices in long answer
+- this step is only applicable when "need_text"==True;
+- if "need_text"==True, you need to insert the text passage indices into the long answer;
+- make sure answer text at the insertion positions is relevant to the text passage;
+- you need to re-evaluate the evidence you have chosen. If you cannot find a suitable position to insert it, you should abandon that piece of evidence；  
+- every piece of evidence selected must correspond to the keys in the long answer, meaning it must be eligible for annotation insertion；
+- do not change the content of long answer; you must insert only the index in the format of "[index]";
+-Under no circumstances should you add or remove any other words from the original answer. This task strictly involves adding annotations in the form of "[index]" without altering the original text in any other way;
+- all evidence in evidence_indices must be inserted into the answer. If you cannot find a suitable insertion position, you must discard that piece of evidence;
+
+
+The user question is: $query
+The short answer is: $short_answer
+The long answer is: $long_answer
+Please understand the following text passages and decide if they are relevant to question and answers: $text_passages
+
+Return the (1) the status of "need_text=True/False" (2) evidence indices, and (3) modified long answer in the following json format, and the long answer text need to be Markdown format:
+{"need_text": Boolean, "evidence_indices": [...], "long_answer": "..."}

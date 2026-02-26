@@ -1,0 +1,35 @@
+`torch_dtype` is deprecated! Use `dtype` instead!
+Config:
+  DATA_PATH:        /Users/aehus/Downloads/pipline/description/SG-AIP_content_list_qwen3-vl-flash.json
+  IMAGES_DIR:       /Users/aehus/Downloads/pipline/test/SG-AIP/hybrid_auto
+  STORAGE_DIR:      /Users/aehus/Downloads/pipline/aip_storage_qwen3-vl-flash
+  SAMPLE_PATH:      /Users/aehus/Downloads/pipline/output/aipqa/SG-AIP_validated_sample200.jsonl
+  OUTPUT_PATH:      /Users/aehus/Downloads/pipline/output/aipqa/AIPQA_results200_qwen3-vl-flash_internvl3-5-1b.jsonl
+  INFERENCE_MODEL:  internvl3-5-1b
+
+Loading index from storage...
+Loading OpenGVLab/InternVL3_5-1B on mps...
+FlashAttention2 is not installed.
+Inference provider: INTERNVL  model: OpenGVLab/InternVL3_5-1B
+Loaded 200 samples from /Users/aehus/Downloads/pipline/output/aipqa/SG-AIP_validated_sample200.jsonl
+
+Using standard retrieval with top_k=20
+Running inference on 200 samples...
+
+RAG inference:   0%|          | 0/200 [00:00<?, ?it/s]Setting `pad_token_id` to `eos_token_id`:151645 for open-end generation.
+RAG inference:   0%|          | 1/200 [00:29<1:38:11, 29.61s/it]Setting `pad_token_id` to `eos_token_id`:151645 for open-end generation.
+RAG inference:   1%|          | 2/200 [01:16<2:10:50, 39.65s/it]Token indices sequence length is longer than the specified maximum sequence length for this model (32637 > 14588). Running this sequence through the model will result in indexing errors
+Setting `pad_token_id` to `eos_token_id`:151645 for open-end generation.
+RAG inference:   2%|▏         | 3/200 [01:30<1:31:24, 27.84s/it]Setting `pad_token_id` to `eos_token_id`:151645 for open-end generation.
+RAG inference:   2%|▏         | 4/200 [02:45<2:32:20, 46.64s/it]Setting `pad_token_id` to `eos_token_id`:151645 for open-end generation.
+RAG inference:   2%|▎         | 5/200 [02:51<1:43:35, 31.88s/it]Setting `pad_token_id` to `eos_token_id`:151645 for open-end generation.
+RAG inference:   3%|▎         | 6/200 [02:54<1:11:05, 21.99s/it]Setting `pad_token_id` to `eos_token_id`:151645 for open-end generation.
+RAG inference:   4%|▎         | 7/200 [03:00<54:44, 17.02s/it]  Setting `pad_token_id` to `eos_token_id`:151645 for open-end generation.
+RAG inference:   4%|▍         | 8/200 [03:12<49:15, 15.40s/it]Setting `pad_token_id` to `eos_token_id`:151645 for open-end generation.
+RAG inference:   4%|▍         | 9/200 [03:42<1:03:31, 19.96s/it]Setting `pad_token_id` to `eos_token_id`:151645 for open-end generation.
+RAG inference:   5%|▌         | 10/200 [03:51<52:35, 16.61s/it] Setting `pad_token_id` to `eos_token_id`:151645 for open-end generation.
+RAG inference:   6%|▌         | 11/200 [04:09<53:00, 16.83s/it]Setting `pad_token_id` to `eos_token_id`:151645 for open-end generation.
+RAG inference:   6%|▌         | 12/200 [04:13<41:06, 13.12s/it]Setting `pad_token_id` to `eos_token_id`:151645 for open-end generation.
+RAG inference:   6%|▋         | 13/200 [04:20<34:23, 11.03s/it]Setting `pad_token_id` to `eos_token_id`:151645 for open-end generation.
+/opt/miniconda3/envs/mineru/lib/python3.11/multiprocessing/resource_tracker.py:254: UserWarning: resource_tracker: There appear to be 1 leaked semaphore objects to clean up at shutdown
+  warnings.warn('resource_tracker: There appear to be %d '

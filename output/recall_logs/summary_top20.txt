@@ -1,0 +1,6 @@
+gemini-2.5-flash-lite          Recall:              42.3%
+gemini-flash-latest            Recall:              40.9%
+internvl3-5-1b                 Recall:              42.8%
+llava                          Recall:              39.3%
+qwen3-vl-flash                 Recall:              45.0%
+qwen3-vl-plus                  Recall:              44.2%

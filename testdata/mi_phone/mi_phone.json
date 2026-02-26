@@ -1,0 +1,5115 @@
+[
+    {
+        "type": "text",
+        "text": "Mi Phone User Guide ",
+        "text_level": 1,
+        "page_idx": 0,
+        "index": 1,
+        "bbox": [
+            77,
+            341,
+            402,
+            376
+        ],
+        "page_size": [
+            612.0,
+            792.0
+        ]
+    },
+    {
+        "type": "text",
+        "text": "Welcome ",
+        "text_level": 1,
+        "page_idx": 1,
+        "index": 2,
+        "bbox": [
+            80,
+            85,
+            216,
+            112
+        ],
+        "page_size": [
+            612.0,
+            792.0
+        ]
+    },
+    {
+        "type": "text",
+        "text": "Mi phone is powerful smart phone brand presented by Xiaomi Inc. ",
+        "page_idx": 1,
+        "index": 3,
+        "bbox": [
+            79,
+            168.1429901123047,
+            408.5661926269531,
+            179.430419921875
+        ],
+        "page_size": [
+            612.0,
+            792.0
+        ]
+    },
+    {
+        "type": "text",
+        "text": "Please visit www.mi.com to learn more features about Mi phone and purchase acces- sories. ",
+        "page_idx": 1,
+        "index": 4,
+        "bbox": [
+            79,
+            194.48033142089844,
+            505.882568359375,
+            218.93646240234375
+        ],
+        "page_size": [
+            612.0,
+            792.0
+        ]
+    },
+    {
+        "type": "text",
+        "text": "To know more features about MIUI, please visit www.miui.com ",
+        "page_idx": 1,
+        "index": 5,
+        "bbox": [
+            79,
+            233.9863739013672,
+            389.6900329589844,
+            245.2738037109375
+        ],
+        "page_size": [
+            612.0,
+            792.0
+        ]
+    },
+    {
+        "type": "text",
+        "text": "This user guide may differ from actual phone due to software update.  Please refer to your  actual phone accordingly. ",
+        "page_idx": 1,
+        "index": 6,
+        "bbox": [
+            79,
+            260.3236999511719,
+            531.9683837890625,
+            284.77984619140625
+        ],
+        "page_size": [
+            612.0,
+            792.0
+        ]
+    },
+    {
+        "type": "text",
+        "text": "This revision is updated on 12th May, 2016 ",
+        "page_idx": 1,
+        "index": 7,
+        "bbox": [
+            79,
+            299.82977294921875,
+            294.1700439453125,
+            311.1172180175781
+        ],
+        "page_size": [
+            612.0,
+            792.0
+        ]
+    },
+    {
+        "type": "text",
+        "text": "Table of Contents ",
+        "text_level": 1,
+        "page_idx": 2,
+        "index": 8,
+        "bbox": [
+            80,
+            56,
+            288,
+            78
+        ],
+        "page_size": [
+            612.0,
+            792.0
+        ]
+    },
+    {
+        "type": "text",
+        "text": "Chapter 1: Overview 1 ",
+        "page_idx": 2,
+        "index": 9,
+        "bbox": [
+            79,
+            84.42777252197266,
+            535,
+            95.71521759033203
+        ],
+        "page_size": [
+            612.0,
+            792.0
+        ]
+    },
+    {
+        "type": "text",
+        "text": "Overview 1  Applications 3  ",
+        "page_idx": 2,
+        "index": 10,
+        "bbox": [
+            92,
+            113.13102722167969,
+            535,
+            149.92054748535156
+        ],
+        "page_size": [
+            612.0,
+            792.0
+        ]
+    },
+    {
+        "type": "text",
+        "text": "Status Bar Icons 7  ",
+        "page_idx": 2,
+        "index": 11,
+        "bbox": [
+            92,
+            162.98387145996094,
+            535,
+            175.31727600097656
+        ],
+        "page_size": [
+            612.0,
+            792.0
+        ]
+    },
+    {
+        "type": "text",
+        "text": "Chapter 2: Get Started 9 ",
+        "page_idx": 2,
+        "index": 12,
+        "bbox": [
+            79,
+            197.3021697998047,
+            535,
+            208.589599609375
+        ],
+        "page_size": [
+            612.0,
+            792.0
+        ]
+    },
+    {
+        "type": "text",
+        "text": "",
+        "page_idx": 2,
+        "index": 13,
+        "bbox": [
+            93,
+            225,
+            535,
+            232.75
+        ],
+        "page_size": [
+            612.0,
+            792.0
+        ]
+    },
+    {
+        "type": "text",
+        "text": "Battery and Charging 9  USB Connectivity 9  Headset Quick Guide 10  ",
+        "page_idx": 2,
+        "index": 14,
+        "bbox": [
+            92,
+            250.46153259277344,
+            535,
+            312.6478271484375
+        ],
+        "page_size": [
+            612.0,
+            792.0
+        ]
+    },
+    {
+        "type": "text",
+        "text": "Chapter 3: Basic Function 11 ",
+        "page_idx": 2,
+        "index": 15,
+        "bbox": [
+            79,
+            334.6326904296875,
+            535,
+            345.9201354980469
+        ],
+        "page_size": [
+            612.0,
+            792.0
+        ]
+    },
+    {
+        "type": "text",
+        "text": "Applications ",
+        "page_idx": 2,
+        "index": 16,
+        "bbox": [
+            92,
+            363.3359375,
+            154.22789001464844,
+            375.66937255859375
+        ],
+        "page_size": [
+            612.0,
+            792.0
+        ]
+    },
+    {
+        "type": "text",
+        "text": "Gestures 11  Not i cation Panel 12  Text Input 12  ",
+        "page_idx": 2,
+        "index": 17,
+        "bbox": [
+            92,
+            387.79205322265625,
+            535,
+            449.9783630371094
+        ],
+        "page_size": [
+            612.0,
+            792.0
+        ]
+    },
+    {
+        "type": "text",
+        "text": "Chapter 4: Introduction of Detailed Functions 14 ",
+        "page_idx": 2,
+        "index": 18,
+        "bbox": [
+            79,
+            471.9632263183594,
+            535,
+            483.25067138671875
+        ],
+        "page_size": [
+            612.0,
+            792.0
+        ]
+    },
+    {
+        "type": "text",
+        "text": "Phone 14  Take Photos and Videos 24  Entertainment 26  Browse the Web 29  Multi-Tasks 29  Add Widgets, Change the Wallpaper and Home Screen Thumbnail 29  Changing Themes 30  System Tools 31  Other Util is at ions 32 ",
+        "page_idx": 2,
+        "index": 19,
+        "bbox": [
+            92,
+            500.66644287109375,
+            535,
+            710.530029296875
+        ],
+        "page_size": [
+            612.0,
+            792.0
+        ]
+    },
+    {
+        "type": "text",
+        "text": "Chapter 1: Overview  ",
+        "text_level": 1,
+        "page_idx": 3,
+        "index": 20,
+        "bbox": [
+            79,
+            56,
+            243,
+            73
+        ],
+        "page_size": [
+            612.0,
+            792.0
+        ]
+    },
+    {
+        "type": "text",
+        "text": "Overview ",
+        "text_level": 1,
+        "page_idx": 3,
+        "index": 21,
+        "bbox": [
+            79,
+            89,
+            139,
+            103
+        ],
+        "page_size": [
+            612.0,
+            792.0
+        ]
+    },
+    {
+        "type": "text",
+        "text": "Thank you for choosing Mi Phone! This user guide will help you with Mi Phone basics and  advance functions. For more information, please visit our of\ufb01cial website: www.mi.com ",
+        "page_idx": 3,
+        "index": 22,
+        "bbox": [
+            79,
+            111.7057876586914,
+            530.0880737304688,
+            136.161865234375
+        ],
+        "page_size": [
+            612.0,
+            792.0
+        ]
+    },
+    {
+        "type": "image",
+        "page_idx": 3,
+        "img_path": "images/3997f1ff2a40dfdf6a171db2d9142a8fabba9463e0239c1e99d7b2475145595b.jpg",
+        "index": 23,
+        "bbox": [
+            174,
+            178,
+            450,
+            627
+        ],
+        "page_size": [
+            612.0,
+            792.0
+        ]
+    },
+    {
+        "type": "table",
+        "page_idx": 4,
+        "img_path": "images/31efc295fe6e1b5d57d37a937343665445f1081eb77987b6e17c8ce634993ae3.jpg",
+        "table_caption": "Buttons ",
+        "index": 24,
+        "bbox": [
+            78,
+            87,
+            531,
+            204
+        ],
+        "page_size": [
+            612.0,
+            792.0
+        ]
+    },
+    {
+        "type": "text",
+        "text": "Installing the SIM or USIM card ",
+        "text_level": 1,
+        "page_idx": 4,
+        "index": 25,
+        "bbox": [
+            78,
+            254,
+            261,
+            269
+        ],
+        "page_size": [
+            612.0,
+            792.0
+        ]
+    },
+    {
+        "type": "text",
+        "text": "For phones with non-removable batteries:\n\n ",
+        "page_idx": 4,
+        "index": 26,
+        "bbox": [
+            79,
+            289.4829406738281,
+            288.0931396484375,
+            300.7703857421875
+        ],
+        "page_size": [
+            612.0,
+            792.0
+        ]
+    },
+    {
+        "type": "text",
+        "text": "1.  Take the ejection pin out from print bundle \u0494\n\n 2.  Insert the ejection pin into the hole on/beside the tray to loosen the tray and pull out the  tray from the slot gently \u0494\n\n 3.  Place the SIM or USIM card on the tray properly \u0494  \n\n 4.  Insert the tray back into the tray slot.\n\n ",
+        "page_idx": 4,
+        "index": 27,
+        "bbox": [
+            79,
+            302.2530212402344,
+            534.7259521484375,
+            375.0793762207031
+        ],
+        "page_size": [
+            612.0,
+            792.0
+        ]
+    },
+    {
+        "type": "text",
+        "text": "For phones with removable batteries: ",
+        "text_level": 1,
+        "page_idx": 4,
+        "index": 28,
+        "bbox": [
+            78,
+            389,
+            266,
+            401
+        ],
+        "page_size": [
+            612.0,
+            792.0
+        ]
+    },
+    {
+        "type": "text",
+        "text": "1.  Remove the back cover and the battery \u0494\n\n 2.  Insert the SIM or USIM into the slot with metal contacts facing down\n\n 3.  Insert the battery and close the back cover.\u2029 ",
+        "page_idx": 4,
+        "index": 29,
+        "bbox": [
+            79,
+            402.89935302734375,
+            434.8650817871094,
+            446.5664978027344
+        ],
+        "page_size": [
+            612.0,
+            792.0
+        ]
+    },
+    {
+        "type": "text",
+        "text": "Applications ",
+        "text_level": 1,
+        "page_idx": 5,
+        "index": 30,
+        "bbox": [
+            79,
+            54,
+            160,
+            68
+        ],
+        "page_size": [
+            612.0,
+            792.0
+        ]
+    },
+    {
+        "type": "image",
+        "page_idx": 5,
+        "img_path": "images/ddb3403c832c3f8729093cb8318d1f470597c8761c7c292e650fee84ab7306c8.jpg",
+        "index": 31,
+        "bbox": [
+            100,
+            125,
+            145,
+            169
+        ],
+        "page_size": [
+            612.0,
+            792.0
+        ]
+    },
+    {
+        "type": "text",
+        "text": "Phone ",
+        "text_level": 1,
+        "page_idx": 5,
+        "index": 32,
+        "bbox": [
+            105,
+            174,
+            139,
+            186
+        ],
+        "page_size": [
+            612.0,
+            792.0
+        ]
+    },
+    {
+        "type": "image",
+        "page_idx": 5,
+        "img_path": "images/800313204f291a2236f54bbff618c36eeca43a155ba924bf8b5df8fb01024587.jpg",
+        "index": 33,
+        "bbox": [
+            99,
+            213,
+            147,
+            260
+        ],
+        "page_size": [
+            612.0,
+            792.0
+        ]
+    },
+    {
+        "type": "text",
+        "text": "Messaging ",
+        "text_level": 1,
+        "page_idx": 5,
+        "index": 34,
+        "bbox": [
+            94,
+            263,
+            151,
+            277
+        ],
+        "page_size": [
+            612.0,
+            792.0
+        ]
+    },
+    {
+        "type": "image",
+        "page_idx": 5,
+        "img_path": "images/8a186734983021b7dfe1c71c8e07425b9a47b5bd74ae9ffa8920e17e9e26378d.jpg",
+        "index": 35,
+        "bbox": [
+            100,
+            303,
+            145,
+            348
+        ],
+        "page_size": [
+            612.0,
+            792.0
+        ]
+    },
+    {
+        "type": "text",
+        "text": "Contacts ",
+        "text_level": 1,
+        "page_idx": 5,
+        "index": 36,
+        "bbox": [
+            99,
+            353,
+            145,
+            365
+        ],
+        "page_size": [
+            612.0,
+            792.0
+        ]
+    },
+    {
+        "type": "image",
+        "page_idx": 5,
+        "img_path": "images/3c51115b12f32f2406dee88d2be0c27c3e49b459792d143946f9093892768a19.jpg",
+        "index": 37,
+        "bbox": [
+            98,
+            400,
+            146,
+            430
+        ],
+        "page_size": [
+            612.0,
+            792.0
+        ]
+    },
+    {
+        "type": "text",
+        "text": "Mail ",
+        "text_level": 1,
+        "page_idx": 5,
+        "index": 38,
+        "bbox": [
+            111,
+            443,
+            134,
+            454
+        ],
+        "page_size": [
+            612.0,
+            792.0
+        ]
+    },
+    {
+        "type": "image",
+        "page_idx": 5,
+        "img_path": "images/8734fb3da67083c227768fc37476cd03ab0349a2b240c8eac4c8ec3adb88d75f.jpg",
+        "index": 39,
+        "bbox": [
+            99,
+            481,
+            146,
+            527
+        ],
+        "page_size": [
+            612.0,
+            792.0
+        ]
+    },
+    {
+        "type": "text",
+        "text": "Music ",
+        "page_idx": 5,
+        "index": 40,
+        "bbox": [
+            108.00393676757812,
+            533.103515625,
+            137.47996520996094,
+            544.3909301757812
+        ],
+        "page_size": [
+            612.0,
+            792.0
+        ]
+    },
+    {
+        "type": "image",
+        "page_idx": 5,
+        "img_path": "images/18243467b0251399c2cf4681c5b7db716f2e027ef13bbefe5c07fe4998909ac6.jpg",
+        "index": 41,
+        "bbox": [
+            100,
+            571,
+            146,
+            616
+        ],
+        "page_size": [
+            612.0,
+            792.0
+        ]
+    },
+    {
+        "type": "text",
+        "text": "Making phone calls or searching contacts with T9 keyboard. You can  also check your call logs. ",
+        "page_idx": 5,
+        "index": 42,
+        "bbox": [
+            171,
+            136.1619110107422,
+            516.5682373046875,
+            160.61798095703125
+        ],
+        "page_size": [
+            612.0,
+            792.0
+        ]
+    },
+    {
+        "type": "text",
+        "text": "Messaging lets you exchange text messages with other SMS and  MMS devices using your cellular connection. ",
+        "page_idx": 5,
+        "index": 43,
+        "bbox": [
+            171,
+            225.5207977294922,
+            501,
+            249.9769287109375
+        ],
+        "page_size": [
+            612.0,
+            792.0
+        ]
+    },
+    {
+        "type": "text",
+        "text": "You can manage your contacts saved in SIM/UIM, external memory  and Mi account.  ",
+        "page_idx": 5,
+        "index": 44,
+        "bbox": [
+            171,
+            314.8796691894531,
+            511.2767028808594,
+            339.3358154296875
+        ],
+        "page_size": [
+            612.0,
+            792.0
+        ]
+    },
+    {
+        "type": "text",
+        "text": "Setup your mail account and access your mailbox with Mi phone.  You  will receive not i cation when new email received. ",
+        "page_idx": 5,
+        "index": 45,
+        "bbox": [
+            171,
+            404.23858642578125,
+            522,
+            428.6947021484375
+        ],
+        "page_size": [
+            612.0,
+            792.0
+        ]
+    },
+    {
+        "type": "text",
+        "text": "Dirac HD sound brings a genuine improvement in audio performance,  immersing your ears in a world of music. ",
+        "page_idx": 5,
+        "index": 46,
+        "bbox": [
+            171,
+            493.59747314453125,
+            522,
+            518.0536499023438
+        ],
+        "page_size": [
+            612.0,
+            792.0
+        ]
+    },
+    {
+        "type": "text",
+        "text": "Take photos and record videos using various modes and settings.  ",
+        "page_idx": 5,
+        "index": 47,
+        "bbox": [
+            171,
+            589.540771484375,
+            501,
+            600.8281860351562
+        ],
+        "page_size": [
+            612.0,
+            792.0
+        ]
+    },
+    {
+        "type": "text",
+        "text": "Camera ",
+        "text_level": 1,
+        "page_idx": 5,
+        "index": 48,
+        "bbox": [
+            101,
+            621,
+            143,
+            633
+        ],
+        "page_size": [
+            612.0,
+            792.0
+        ]
+    },
+    {
+        "type": "text",
+        "text": "The new Gallery with reorganized layout enables smooth browsing of  images. Cloud albums will sync automatically, making it easy to create  albums and manage photos. ",
+        "page_idx": 6,
+        "index": 49,
+        "bbox": [
+            171,
+            80.66532135009766,
+            524.651123046875,
+            118.29010772705078
+        ],
+        "page_size": [
+            612.0,
+            792.0
+        ]
+    },
+    {
+        "type": "text",
+        "text": "Gallery ",
+        "text_level": 1,
+        "page_idx": 6,
+        "index": 50,
+        "bbox": [
+            104,
+            126,
+            141,
+            137
+        ],
+        "page_size": [
+            612.0,
+            792.0
+        ]
+    },
+    {
+        "type": "image",
+        "page_idx": 6,
+        "img_path": "images/82213bf196e3733b25c5cefaf1ed6fdeb3ae99bf2cb13ec31b964b2e34beefd6.jpg",
+        "index": 51,
+        "bbox": [
+            100,
+            163,
+            146,
+            210
+        ],
+        "page_size": [
+            612.0,
+            792.0
+        ]
+    },
+    {
+        "type": "text",
+        "text": "Browser ",
+        "text_level": 1,
+        "page_idx": 6,
+        "index": 52,
+        "bbox": [
+            101,
+            215,
+            144,
+            226
+        ],
+        "page_size": [
+            612.0,
+            792.0
+        ]
+    },
+    {
+        "type": "image",
+        "page_idx": 6,
+        "img_path": "images/986558297e6f3b2f4c0875a3b86fafcf5e8893fb18c998369d80b93568b3c331.jpg",
+        "index": 53,
+        "bbox": [
+            100,
+            254,
+            143,
+            299
+        ],
+        "page_size": [
+            612.0,
+            792.0
+        ]
+    },
+    {
+        "type": "text",
+        "text": "It brings you a smooth browsing and reading experience, and  additionally offers comprehensive security protection. ",
+        "page_idx": 6,
+        "index": 54,
+        "bbox": [
+            171,
+            176.6085662841797,
+            479.7508544921875,
+            201.06463623046875
+        ],
+        "page_size": [
+            612.0,
+            792.0
+        ]
+    },
+    {
+        "type": "text",
+        "text": "Personal is e your MI Phone by choosing from hundreds of unique MI  Themes. Choose your own style, change it to \ufb01t your moods simply  and quickly with just a few screen taps. ",
+        "page_idx": 6,
+        "index": 55,
+        "bbox": [
+            171,
+            259.3830871582031,
+            513,
+            297.0079040527344
+        ],
+        "page_size": [
+            612.0,
+            792.0
+        ]
+    },
+    {
+        "type": "text",
+        "text": "Themes ",
+        "text_level": 1,
+        "page_idx": 6,
+        "index": 56,
+        "bbox": [
+            102,
+            305,
+            144,
+            316
+        ],
+        "page_size": [
+            612.0,
+            792.0
+        ]
+    },
+    {
+        "type": "text",
+        "text": "File explorer lets you check storage usage and \ufb01le browsing. You can  also use WLAN to manage your phone storage remotely. ",
+        "page_idx": 6,
+        "index": 57,
+        "bbox": [
+            171,
+            355.3263244628906,
+            519.908203125,
+            379.782470703125
+        ],
+        "page_size": [
+            612.0,
+            792.0
+        ]
+    },
+    {
+        "type": "text",
+        "text": "File Explorer ",
+        "text_level": 1,
+        "page_idx": 6,
+        "index": 58,
+        "bbox": [
+            90,
+            393,
+            155,
+            406
+        ],
+        "page_size": [
+            612.0,
+            792.0
+        ]
+    },
+    {
+        "type": "image",
+        "page_idx": 6,
+        "img_path": "images/a5c0806d76299e4f01ae8b0834071661730becc80b4b84b973ecbaf5c6b3eb8d.jpg",
+        "index": 59,
+        "bbox": [
+            101,
+            434,
+            143,
+            474
+        ],
+        "page_size": [
+            612.0,
+            792.0
+        ]
+    },
+    {
+        "type": "text",
+        "text": "Security ",
+        "page_idx": 6,
+        "index": 60,
+        "bbox": [
+            102,
+            484.1912841796875,
+            143,
+            495.4787292480469
+        ],
+        "page_size": [
+            612.0,
+            792.0
+        ]
+    },
+    {
+        "type": "image",
+        "page_idx": 6,
+        "img_path": "images/ffe9f65bfc9b56c66b76c6c2278eb89222f0cbd66374e0bfc2e0fca35b1484c2.jpg",
+        "index": 61,
+        "bbox": [
+            100,
+            521,
+            145,
+            567
+        ],
+        "page_size": [
+            612.0,
+            792.0
+        ]
+    },
+    {
+        "type": "text",
+        "text": "Updater ",
+        "page_idx": 6,
+        "index": 62,
+        "bbox": [
+            102,
+            573.5502319335938,
+            143,
+            584.837646484375
+        ],
+        "page_size": [
+            612.0,
+            792.0
+        ]
+    },
+    {
+        "type": "image",
+        "page_idx": 6,
+        "img_path": "images/a8ed084f109123e88f18a0173b5bc2e5169e9da19858d01714fbfaa58f8b4d71.jpg",
+        "index": 63,
+        "bbox": [
+            101,
+            613,
+            144,
+            655
+        ],
+        "page_size": [
+            612.0,
+            792.0
+        ]
+    },
+    {
+        "type": "text",
+        "text": "The Security and Privacy functions allow you to set how you\u2019d like to  lock and unlock your phone. The MIUI supports application encryption.  Using MIUI virus scan and block-list features could prevent your phone  from virus attacks, spam calls and junk SMS. ",
+        "page_idx": 6,
+        "index": 64,
+        "bbox": [
+            171,
+            431.5165710449219,
+            525,
+            482.31005859375
+        ],
+        "page_size": [
+            612.0,
+            792.0
+        ]
+    },
+    {
+        "type": "text",
+        "text": "Keep your updated to latest MIUI version. ",
+        "page_idx": 6,
+        "index": 65,
+        "bbox": [
+            171,
+            540.6285400390625,
+            378.7079772949219,
+            551.9159545898438
+        ],
+        "page_size": [
+            612.0,
+            792.0
+        ]
+    },
+    {
+        "type": "text",
+        "text": "Customize your alarm clock setting and tag each of the alarm. ",
+        "page_idx": 6,
+        "index": 66,
+        "bbox": [
+            171,
+            629.9874267578125,
+            480.3310241699219,
+            641.2748413085938
+        ],
+        "page_size": [
+            612.0,
+            792.0
+        ]
+    },
+    {
+        "type": "text",
+        "text": "Clock You can take down notes and share via SMS, Bluetooth, mail and etc. ",
+        "page_idx": 6,
+        "index": 67,
+        "bbox": [
+            108.9445571899414,
+            662.9091186523438,
+            137.16993713378906,
+            674.196533203125
+        ],
+        "page_size": [
+            612.0,
+            792.0
+        ]
+    },
+    {
+        "type": "text",
+        "text": "",
+        "page_idx": 7,
+        "index": 68,
+        "bbox": [
+            171.02548217773438,
+            93.8339614868164,
+            519.49169921875,
+            105.12140655517578
+        ],
+        "page_size": [
+            612.0,
+            792.0
+        ]
+    },
+    {
+        "type": "text",
+        "text": "Notes ",
+        "text_level": 1,
+        "page_idx": 7,
+        "index": 69,
+        "bbox": [
+            106,
+            125,
+            138,
+            138
+        ],
+        "page_size": [
+            612.0,
+            792.0
+        ]
+    },
+    {
+        "type": "text",
+        "text": "",
+        "text_level": 1,
+        "page_idx": 7,
+        "index": 70,
+        "bbox": [
+            110,
+            174,
+            136,
+            189
+        ],
+        "page_size": [
+            612.0,
+            792.0
+        ]
+    },
+    {
+        "type": "text",
+        "text": "Radio ",
+        "text_level": 1,
+        "page_idx": 7,
+        "index": 71,
+        "bbox": [
+            107,
+            214,
+            138,
+            226
+        ],
+        "page_size": [
+            612.0,
+            792.0
+        ]
+    },
+    {
+        "type": "image",
+        "page_idx": 7,
+        "img_path": "images/9f201f8d889fe354035be6ae6dc1c191e9cb6bda0c0435a8ae509338f5559115.jpg",
+        "index": 72,
+        "bbox": [
+            100,
+            255,
+            144,
+            299
+        ],
+        "page_size": [
+            612.0,
+            792.0
+        ]
+    },
+    {
+        "type": "text",
+        "text": "Recorder ",
+        "text_level": 1,
+        "page_idx": 7,
+        "index": 73,
+        "bbox": [
+            99,
+            304,
+            145,
+            316
+        ],
+        "page_size": [
+            612.0,
+            792.0
+        ]
+    },
+    {
+        "type": "text",
+        "text": "",
+        "text_level": 1,
+        "page_idx": 7,
+        "index": 74,
+        "bbox": [
+            108,
+            350,
+            140,
+            382
+        ],
+        "page_size": [
+            612.0,
+            792.0
+        ]
+    },
+    {
+        "type": "text",
+        "text": "Radio supports auto scan and lets you listen to local FM radio stations. ",
+        "page_idx": 7,
+        "index": 75,
+        "bbox": [
+            171,
+            183.1929168701172,
+            524,
+            194.4803466796875
+        ],
+        "page_size": [
+            612.0,
+            792.0
+        ]
+    },
+    {
+        "type": "text",
+        "text": "Recorder lets you use Mi Phone as a portable recording device. ",
+        "page_idx": 7,
+        "index": 76,
+        "bbox": [
+            171,
+            272.5517883300781,
+            489.1420593261719,
+            283.8392333984375
+        ],
+        "page_size": [
+            612.0,
+            792.0
+        ]
+    },
+    {
+        "type": "text",
+        "text": "Check out all the dates and public holidays. Calendar also supports  lunar calendar. ",
+        "page_idx": 7,
+        "index": 77,
+        "bbox": [
+            171,
+            355.3263244628906,
+            510.49560546875,
+            379.782470703125
+        ],
+        "page_size": [
+            612.0,
+            792.0
+        ]
+    },
+    {
+        "type": "text",
+        "text": "Calendar ",
+        "page_idx": 7,
+        "index": 78,
+        "bbox": [
+            99.53836059570312,
+            394.8323669433594,
+            145.34739685058594,
+            406.11981201171875
+        ],
+        "page_size": [
+            612.0,
+            792.0
+        ]
+    },
+    {
+        "type": "image",
+        "page_idx": 7,
+        "img_path": "images/2df76e9cd06c066570461224ace7c53c513ed753834ed1df5ad4d0fc9b1e33a0.jpg",
+        "index": 79,
+        "bbox": [
+            100,
+            434,
+            145,
+            476
+        ],
+        "page_size": [
+            612.0,
+            792.0
+        ]
+    },
+    {
+        "type": "text",
+        "text": "Find a direction, see your latitude and longitude, nd level, or match a  slope. ",
+        "page_idx": 7,
+        "index": 80,
+        "bbox": [
+            171,
+            444.68524169921875,
+            515,
+            469.141357421875
+        ],
+        "page_size": [
+            612.0,
+            792.0
+        ]
+    },
+    {
+        "type": "text",
+        "text": "Compass ",
+        "page_idx": 7,
+        "index": 81,
+        "bbox": [
+            97,
+            484.1912841796875,
+            148,
+            495.4787292480469
+        ],
+        "page_size": [
+            612.0,
+            792.0
+        ]
+    },
+    {
+        "type": "text",
+        "text": "Manage all your download contents. ",
+        "page_idx": 7,
+        "index": 82,
+        "bbox": [
+            171,
+            540.6285400390625,
+            351.7490539550781,
+            551.9159545898438
+        ],
+        "page_size": [
+            612.0,
+            792.0
+        ]
+    },
+    {
+        "type": "text",
+        "text": "Downloads ",
+        "text_level": 1,
+        "page_idx": 7,
+        "index": 83,
+        "bbox": [
+            94,
+            572,
+            151,
+            584
+        ],
+        "page_size": [
+            612.0,
+            792.0
+        ]
+    },
+    {
+        "type": "text",
+        "text": "Calculator provides simple and complex calculation function. ",
+        "page_idx": 7,
+        "index": 84,
+        "bbox": [
+            171,
+            629.9874267578125,
+            472.818115234375,
+            641.2748413085938
+        ],
+        "page_size": [
+            612.0,
+            792.0
+        ]
+    },
+    {
+        "type": "text",
+        "text": "Calculator ",
+        "page_idx": 7,
+        "index": 85,
+        "bbox": [
+            97,
+            662.9091186523438,
+            148,
+            674.196533203125
+        ],
+        "page_size": [
+            612.0,
+            792.0
+        ]
+    },
+    {
+        "type": "text",
+        "text": "Get the latest whether information online. ",
+        "page_idx": 8,
+        "index": 86,
+        "bbox": [
+            171,
+            93.8339614868164,
+            376.8297119140625,
+            105.12140655517578
+        ],
+        "page_size": [
+            612.0,
+            792.0
+        ]
+    },
+    {
+        "type": "text",
+        "text": "Weather ",
+        "text_level": 1,
+        "page_idx": 8,
+        "index": 87,
+        "bbox": [
+            100,
+            125,
+            144,
+            137
+        ],
+        "page_size": [
+            612.0,
+            792.0
+        ]
+    },
+    {
+        "type": "text",
+        "text": "Portable QR code, bar code scanner. ",
+        "page_idx": 8,
+        "index": 88,
+        "bbox": [
+            171,
+            183.1929168701172,
+            356.76177978515625,
+            194.4803466796875
+        ],
+        "page_size": [
+            612.0,
+            792.0
+        ]
+    },
+    {
+        "type": "text",
+        "text": "Status Bar Icons ",
+        "text_level": 1,
+        "page_idx": 9,
+        "index": 89,
+        "bbox": [
+            79,
+            54,
+            184,
+            68
+        ],
+        "page_size": [
+            612.0,
+            792.0
+        ]
+    },
+    {
+        "type": "text",
+        "text": "Not i cation bar will show below icons to indicate different status. ",
+        "page_idx": 9,
+        "index": 90,
+        "bbox": [
+            79.78533935546875,
+            76.9028091430664,
+            400.1943054199219,
+            88.19025421142578
+        ],
+        "page_size": [
+            612.0,
+            792.0
+        ]
+    },
+    {
+        "type": "table",
+        "page_idx": 9,
+        "img_path": "images/c2242c84ee6b84795d00c2aaf9697845267daab66245970f56c28d48b8161500.jpg",
+        "index": 91,
+        "bbox": [
+            77,
+            100,
+            531,
+            715
+        ],
+        "page_size": [
+            612.0,
+            792.0
+        ]
+    },
+    {
+        "type": "image",
+        "page_idx": 10,
+        "img_path": "images/b79ec53e809722d1900d1efbc21d276a5922c32a25630a5a08b40947ecbb26f2.jpg",
+        "index": 92,
+        "bbox": [
+            77,
+            54,
+            530,
+            328
+        ],
+        "page_size": [
+            612.0,
+            792.0
+        ]
+    },
+    {
+        "type": "text",
+        "text": "Chapter 2: Get Started  ",
+        "text_level": 1,
+        "page_idx": 11,
+        "index": 93,
+        "bbox": [
+            79,
+            55,
+            262,
+            73
+        ],
+        "page_size": [
+            612.0,
+            792.0
+        ]
+    },
+    {
+        "type": "text",
+        "text": "Important Information ",
+        "text_level": 1,
+        "page_idx": 11,
+        "index": 94,
+        "bbox": [
+            79,
+            89,
+            218,
+            103
+        ],
+        "page_size": [
+            612.0,
+            792.0
+        ]
+    },
+    {
+        "type": "text",
+        "text": "To avoid injury, please read following critical information before using Mi phone.\n\n ",
+        "page_idx": 11,
+        "index": 95,
+        "bbox": [
+            79,
+            111.7057876586914,
+            475.4974060058594,
+            122.99323272705078
+        ],
+        "page_size": [
+            612.0,
+            792.0
+        ]
+    },
+    {
+        "type": "text",
+        "text": "\u2022 Please do not switch on your Mi phone in the place where wireless device is prohibited,  for instance, plane, hospital and medical equipment with \u201cNo Mobile Phone\u201d sign\n\n \u2022 Please do not switch on your Mi phone where RF and cellular signal could possibly  cause danger or interference, for instance, gas station, fuel, chemical solution and ex- plosive article.\n\n \u2022 Please use authentic Mi branded accessories and batteries. Do not use unauthorised  accessories.\n\n \u2022 Please keep your phone in dry condition\n\n \u2022 Repair job should be operated by authorised professionals.\n\n \u2022 For external plugged-in accessories, please read the user guide and handle with care.\n\n \u2022 Xiaomi Communications Co., Ltd. and its af\ufb01liates (\u201cXiaomi\u201d) will not be liable for any  injuries, loss or damages due to unauthorised modi cations or modes of operations of  Xiaomi products. ",
+        "page_idx": 11,
+        "index": 96,
+        "bbox": [
+            79,
+            151.2118377685547,
+            531.5392456054688,
+            320.5234069824219
+        ],
+        "page_size": [
+            612.0,
+            792.0
+        ]
+    },
+    {
+        "type": "text",
+        "text": "Correct Disposal of this product.This marking indicates that this product should not be dis- posed with other household wastes throughout the EU. To prevent possible harm to the  environment or human health from uncontrolled waste disposal, recycle it responsibly to  promote the sustainable reuse of material resources. To return your used device, please  use the return and collection systems or contact the retailer where the product was pur- chased. They can take this product for environmental safe recycling. ",
+        "page_idx": 11,
+        "index": 97,
+        "bbox": [
+            79,
+            335.5733337402344,
+            528.4573974609375,
+            412.70416259765625
+        ],
+        "page_size": [
+            612.0,
+            792.0
+        ]
+    },
+    {
+        "type": "text",
+        "text": "Caution ",
+        "text_level": 1,
+        "page_idx": 11,
+        "index": 98,
+        "bbox": [
+            79,
+            427,
+            130,
+            441
+        ],
+        "page_size": [
+            612.0,
+            792.0
+        ]
+    },
+    {
+        "type": "text",
+        "text": "RISK OF EXPLOSION IF BATTERY IS REPLACED BY AN INCORRECT TYPE. DIS- POSE OF USED BATTERIES ACCORDING TO THE INSTRUCTIONS. ",
+        "page_idx": 11,
+        "index": 99,
+        "bbox": [
+            79,
+            456.9132995605469,
+            505.882568359375,
+            481.3694152832031
+        ],
+        "page_size": [
+            612.0,
+            792.0
+        ]
+    },
+    {
+        "type": "text",
+        "text": "To prevent possible hearing damage, do not listen at high volume levels for long periods. Temperature:   $\\mathsf{0^{\\circ}C}\\mathrm{-}\\mathrm{40^{\\circ}C}$  Adapter shall be installed near the equipment and shall be easily accessible. ",
+        "page_idx": 11,
+        "index": 100,
+        "bbox": [
+            79,
+            496.4193420410156,
+            461.3057861328125,
+            547.2128295898438
+        ],
+        "page_size": [
+            612.0,
+            792.0
+        ]
+    },
+    {
+        "type": "text",
+        "text": "Battery and Charging ",
+        "text_level": 1,
+        "page_idx": 11,
+        "index": 101,
+        "bbox": [
+            79,
+            561,
+            215,
+            576
+        ],
+        "page_size": [
+            612.0,
+            792.0
+        ]
+    },
+    {
+        "type": "text",
+        "text": "The battery icon in the upper-right corner shows the battery level or charging status. To  display the percentage of battery charge remaining, go to Settings  $>$   Additional settings  $>$  Battery  $\\&$   performance  $>$   Battery indicator. When syncing or using Mi phone, it may take  longer to charge the battery. ",
+        "page_idx": 11,
+        "index": 102,
+        "bbox": [
+            79,
+            583.8970336914062,
+            524,
+            634.6904907226562
+        ],
+        "page_size": [
+            612.0,
+            792.0
+        ]
+    },
+    {
+        "type": "text",
+        "text": "USB Connectivity ",
+        "text_level": 1,
+        "page_idx": 11,
+        "index": 103,
+        "bbox": [
+            79,
+            648,
+            191,
+            663
+        ],
+        "page_size": [
+            612.0,
+            792.0
+        ]
+    },
+    {
+        "type": "text",
+        "text": "With the supplied USB cable, you can transfer data from other devices. You can choose  the connection mode in the not i cation panel. ",
+        "page_idx": 11,
+        "index": 104,
+        "bbox": [
+            79,
+            671.3746948242188,
+            524,
+            695.830810546875
+        ],
+        "page_size": [
+            612.0,
+            792.0
+        ]
+    },
+    {
+        "type": "text",
+        "text": "Headset Quick Guide ",
+        "text_level": 1,
+        "page_idx": 12,
+        "index": 105,
+        "bbox": [
+            79,
+            54,
+            213,
+            68
+        ],
+        "page_size": [
+            612.0,
+            792.0
+        ]
+    },
+    {
+        "type": "text",
+        "text": "Pause \u0488 Play Press the button in the middle of the remote control. Next Song Press the next button. Previous Song Press the previous button. Answer calls Press the middle button when someone dial in. Finish calls Press the middle button during a call. Reject calls Press and hold the middle button for 2 seconds. ",
+        "page_idx": 12,
+        "index": 106,
+        "bbox": [
+            81,
+            88.73228454589844,
+            457.43634033203125,
+            192.59906005859375
+        ],
+        "page_size": [
+            612.0,
+            792.0
+        ]
+    },
+    {
+        "type": "text",
+        "text": "Chapter 3: Basic Function  ",
+        "text_level": 1,
+        "page_idx": 13,
+        "index": 107,
+        "bbox": [
+            79,
+            56,
+            289,
+            73
+        ],
+        "page_size": [
+            612.0,
+            792.0
+        ]
+    },
+    {
+        "type": "text",
+        "text": "Applications ",
+        "text_level": 1,
+        "page_idx": 13,
+        "index": 108,
+        "bbox": [
+            80,
+            90,
+            159,
+            103
+        ],
+        "page_size": [
+            612.0,
+            792.0
+        ]
+    },
+    {
+        "type": "image",
+        "page_idx": 13,
+        "img_path": "images/87c74a2567622ac2d31afa0b1cc6c2a9a0b5d42a2c32795374f40f301be1add2.jpg",
+        "index": 109,
+        "bbox": [
+            218,
+            117,
+            407,
+            453
+        ],
+        "page_size": [
+            612.0,
+            792.0
+        ]
+    },
+    {
+        "type": "text",
+        "text": "\u2022 If you need to launch an APP, just tap the icon in the home screen.\n\n \u2022 Return to home screen \u0493 Press the home button.\n\n \u2022 Switch to other home screens \u0493 Swipe left/right on the screen, or tap the white dot.\n\n \u2022 Switch to recent used APPs: Press the menu button. ",
+        "page_idx": 13,
+        "index": 110,
+        "bbox": [
+            79,
+            466.3194885253906,
+            499.2071838378906,
+            523.6343994140625
+        ],
+        "page_size": [
+            612.0,
+            792.0
+        ]
+    },
+    {
+        "type": "text",
+        "text": "Gestures ",
+        "text_level": 1,
+        "page_idx": 13,
+        "index": 111,
+        "bbox": [
+            79,
+            537,
+            137,
+            550
+        ],
+        "page_size": [
+            612.0,
+            792.0
+        ]
+    },
+    {
+        "type": "text",
+        "text": "You can operate icon, button, menu, and input keypad via gesture function.\n\n ",
+        "page_idx": 13,
+        "index": 112,
+        "bbox": [
+            79,
+            559.44091796875,
+            454.009521484375,
+            570.7283325195312
+        ],
+        "page_size": [
+            612.0,
+            792.0
+        ]
+    },
+    {
+        "type": "text",
+        "text": "\u2022 Tapping: To open an APP, to select a menu item, to press an on-screen button, or to en- ter a character using the keypad on the screen, tap it with your \ufb01nger.\n\n \u2022 Tapping and holding: Tap and hold an item or screen or more than 2 seconds to access  available options.\n\n \u2022 Swiping: Swipe to the left or right on the Home screen or Apps screen to view other pan- els. Swipe upwards or downwards to scroll through a webpage or a list of items, such as  contacts.\n\n \u2022 Spreading and pinching: Spread two \ufb01ngers apart on a webpage, map, or image to zoom  in a part. Pinch to zoom out.\n\n \u2022 Dragging: To move an item, tap and hold it and drag it to the target position. ",
+        "page_idx": 13,
+        "index": 113,
+        "bbox": [
+            79,
+            585.7782592773438,
+            535.01904296875,
+            716.4615478515625
+        ],
+        "page_size": [
+            612.0,
+            792.0
+        ]
+    },
+    {
+        "type": "text",
+        "text": "\u2022 Double-tapping: Double-tap on a webpage or image to zoom in. Double-tap again to re- turn. ",
+        "page_idx": 14,
+        "index": 114,
+        "bbox": [
+            79,
+            55.268592834472656,
+            524,
+            79.72467803955078
+        ],
+        "page_size": [
+            612.0,
+            792.0
+        ]
+    },
+    {
+        "type": "image",
+        "page_idx": 14,
+        "img_path": "images/29f5c975266119c5b2fb95303b1dfeab8042c01fcc4a725fcd0f5dc981ae9dbc.jpg",
+        "index": 115,
+        "bbox": [
+            214,
+            101,
+            397,
+            425
+        ],
+        "page_size": [
+            612.0,
+            792.0
+        ]
+    },
+    {
+        "type": "text",
+        "text": "Not i cation Panel ",
+        "text_level": 1,
+        "page_idx": 14,
+        "index": 116,
+        "bbox": [
+            79,
+            437,
+            192,
+            452
+        ],
+        "page_size": [
+            612.0,
+            792.0
+        ]
+    },
+    {
+        "type": "text",
+        "text": "When there are icons shown in the not i cation bar, please drag down from the not i cation  bar to open the not i cation panel and check the details of the information. ",
+        "page_idx": 14,
+        "index": 117,
+        "bbox": [
+            79,
+            460.67578125,
+            529.683837890625,
+            485.13189697265625
+        ],
+        "page_size": [
+            612.0,
+            792.0
+        ]
+    },
+    {
+        "type": "text",
+        "text": "Text Input ",
+        "text_level": 1,
+        "page_idx": 14,
+        "index": 118,
+        "bbox": [
+            80,
+            499,
+            143,
+            513
+        ],
+        "page_size": [
+            612.0,
+            792.0
+        ]
+    },
+    {
+        "type": "text",
+        "text": "Virtual keypad is available for text input purpose. ",
+        "page_idx": 14,
+        "index": 119,
+        "bbox": [
+            79,
+            521.8161010742188,
+            322.4137268066406,
+            533.103515625
+        ],
+        "page_size": [
+            612.0,
+            792.0
+        ]
+    },
+    {
+        "type": "text",
+        "text": "Below is an example showing how to use the input keypad. Detailed interface layout and  operations depends on the keypad which you set by default. ",
+        "page_idx": 14,
+        "index": 120,
+        "bbox": [
+            79,
+            548.1534423828125,
+            524,
+            572.6095581054688
+        ],
+        "page_size": [
+            612.0,
+            792.0
+        ]
+    },
+    {
+        "type": "text",
+        "text": "Opening the keypad\n\n 1. Type the input \ufb01eld( such as typing a message) to open the keypad. There is cursor  \ufb02ashing in the input \ufb01eld. \n\n 2. Type the letter on the keypad. ",
+        "page_idx": 14,
+        "index": 121,
+        "bbox": [
+            79,
+            587.6595458984375,
+            511.5684814453125,
+            638.4529418945312
+        ],
+        "page_size": [
+            612.0,
+            792.0
+        ]
+    },
+    {
+        "type": "image",
+        "page_idx": 15,
+        "img_path": "images/7ea48e5948796feb797c2a754d3ee8f1ce932f12e5c12ecb1afa67dbadeb2217.jpg",
+        "index": 122,
+        "bbox": [
+            81,
+            149,
+            528,
+            493
+        ],
+        "page_size": [
+            612.0,
+            792.0
+        ]
+    },
+    {
+        "type": "text",
+        "text": "Chapter 4: Introduction of Detailed Functions  ",
+        "text_level": 1,
+        "page_idx": 16,
+        "index": 123,
+        "bbox": [
+            78,
+            56,
+            445,
+            73
+        ],
+        "page_size": [
+            612.0,
+            792.0
+        ]
+    },
+    {
+        "type": "text",
+        "text": "Phone ",
+        "text_level": 1,
+        "page_idx": 16,
+        "index": 124,
+        "bbox": [
+            79,
+            89,
+            121,
+            103
+        ],
+        "page_size": [
+            612.0,
+            792.0
+        ]
+    },
+    {
+        "type": "text",
+        "text": "Making A Call and Answering a Call ",
+        "page_idx": 16,
+        "index": 125,
+        "bbox": [
+            79,
+            124.15013122558594,
+            285.6781005859375,
+            136.37818908691406
+        ],
+        "page_size": [
+            612.0,
+            792.0
+        ]
+    },
+    {
+        "type": "image",
+        "page_idx": 16,
+        "img_path": "images/afc2336d16b6ae5d6e6f13ec562f7303d727b5d629eab2a983426287f5ef8ffb.jpg",
+        "index": 126,
+        "bbox": [
+            212,
+            145,
+            399,
+            474
+        ],
+        "page_size": [
+            612.0,
+            792.0
+        ]
+    },
+    {
+        "type": "text",
+        "text": "Making A Call ",
+        "text_level": 1,
+        "page_idx": 16,
+        "index": 127,
+        "bbox": [
+            78,
+            488,
+            161,
+            502
+        ],
+        "page_size": [
+            612.0,
+            792.0
+        ]
+    },
+    {
+        "type": "text",
+        "text": "Using the dial key Dial the phone number: input the numbers directly, press the calling button to start calling. Type the symbol\u201d  $^+$   \u201c : Tap and hold number key   $\"0\"$   for seconds. Type the pause symbol \u201c , \u201c: Tap and hold key \\* for seconds. Enter the voice mail box: Tap and hold number key \u201c 1 \u201c for seconds. ",
+        "page_idx": 16,
+        "index": 128,
+        "bbox": [
+            79,
+            509.5879821777344,
+            526,
+            573.5501708984375
+        ],
+        "page_size": [
+            612.0,
+            792.0
+        ]
+    },
+    {
+        "type": "text",
+        "text": "Making A Fast Call via T9 Dial Key ",
+        "text_level": 1,
+        "page_idx": 16,
+        "index": 129,
+        "bbox": [
+            78,
+            586,
+            263,
+            600
+        ],
+        "page_size": [
+            612.0,
+            792.0
+        ]
+    },
+    {
+        "type": "text",
+        "text": "Search via T9 dial key support: Search a contact via any letter of his / her English name; Search a contact via any number of his / her phone numbers; It will show the matched results with highlighted remark. You can make the call via typing  the highlighted parts.\u2029 ",
+        "page_idx": 16,
+        "index": 130,
+        "bbox": [
+            79,
+            609.2937622070312,
+            526,
+            673.2559204101562
+        ],
+        "page_size": [
+            612.0,
+            792.0
+        ]
+    },
+    {
+        "type": "text",
+        "text": "Calling via \u201cRecents\u201d ",
+        "text_level": 1,
+        "page_idx": 17,
+        "index": 131,
+        "bbox": [
+            79,
+            54,
+            195,
+            67
+        ],
+        "page_size": [
+            612.0,
+            792.0
+        ]
+    },
+    {
+        "type": "text",
+        "text": "Latest calls will be found in \u201cRecents\u201d. You can make the same call via typing his/her name  or phone numbers in the call log. ",
+        "page_idx": 17,
+        "index": 132,
+        "bbox": [
+            79,
+            75.96219635009766,
+            535.3050537109375,
+            100.41834259033203
+        ],
+        "page_size": [
+            612.0,
+            792.0
+        ]
+    },
+    {
+        "type": "text",
+        "text": "The arrow icon on the right is used to access the interface of detailed information. Missed calls will be remarked in red with calling times. It will show the attribution of strangers\u2019 numbers. ",
+        "page_idx": 17,
+        "index": 133,
+        "bbox": [
+            79,
+            115.4682388305664,
+            486.3661193847656,
+            153.093017578125
+        ],
+        "page_size": [
+            612.0,
+            792.0
+        ]
+    },
+    {
+        "type": "text",
+        "text": "Calling via the \u201cContacts\u201d ",
+        "text_level": 1,
+        "page_idx": 17,
+        "index": 134,
+        "bbox": [
+            78,
+            179,
+            219,
+            193
+        ],
+        "page_size": [
+            612.0,
+            792.0
+        ]
+    },
+    {
+        "type": "text",
+        "text": "If you want to call someone via \u201cContacts\u201d please swipe to the left to access \u201cContacts\u201d  interface. You can choose the person\u2019s name and press to dial his/her numbers. ",
+        "page_idx": 17,
+        "index": 135,
+        "bbox": [
+            79,
+            202.0052947998047,
+            516.4447631835938,
+            226.46142578125
+        ],
+        "page_size": [
+            612.0,
+            792.0
+        ]
+    },
+    {
+        "type": "text",
+        "text": "Emergency call ",
+        "text_level": 1,
+        "page_idx": 17,
+        "index": 136,
+        "bbox": [
+            79,
+            239,
+            164,
+            253
+        ],
+        "page_size": [
+            612.0,
+            792.0
+        ]
+    },
+    {
+        "type": "text",
+        "text": "You can make emergency call without SIM card or register to local network under the sup- port of the network operator. For example: Type 112, type the calling button to make a  emergency call. ",
+        "page_idx": 17,
+        "index": 137,
+        "bbox": [
+            79,
+            263.1455993652344,
+            528.4573974609375,
+            300.7703857421875
+        ],
+        "page_size": [
+            612.0,
+            792.0
+        ]
+    },
+    {
+        "type": "text",
+        "text": "\\*You can access the calling interface via typing the icon of the emergency call when the screen is locked by password  number or PIN number. ",
+        "page_idx": 17,
+        "index": 138,
+        "bbox": [
+            79,
+            315.17132568359375,
+            522.2966918945312,
+            333.9837341308594
+        ],
+        "page_size": [
+            612.0,
+            792.0
+        ]
+    },
+    {
+        "type": "text",
+        "text": "Operations During A Call ",
+        "page_idx": 18,
+        "index": 139,
+        "bbox": [
+            79,
+            56.4255256652832,
+            224.2810516357422,
+            68.6535873413086
+        ],
+        "page_size": [
+            612.0,
+            792.0
+        ]
+    },
+    {
+        "type": "image",
+        "page_idx": 18,
+        "img_path": "images/a2a666d8de14d02f18dbd3cadfcb3be8c966b3189a27a4d287c5f8f67306f769.jpg",
+        "index": 140,
+        "bbox": [
+            211,
+            108,
+            400,
+            446
+        ],
+        "page_size": [
+            612.0,
+            792.0
+        ]
+    },
+    {
+        "type": "text",
+        "text": "Speaker Mode ",
+        "text_level": 1,
+        "page_idx": 18,
+        "index": 141,
+        "bbox": [
+            79,
+            457,
+            158,
+            471
+        ],
+        "page_size": [
+            612.0,
+            792.0
+        ]
+    },
+    {
+        "type": "text",
+        "text": "Use hands-free function to make a call. When blue-tooth is connected, \u201cHands-free\u201d will be  changed to \u201cConnect to the device\u201d which is used to switch the communication device dur- ing a call. ",
+        "page_idx": 18,
+        "index": 142,
+        "bbox": [
+            79,
+            480.4288024902344,
+            535.2881469726562,
+            518.0536499023438
+        ],
+        "page_size": [
+            612.0,
+            792.0
+        ]
+    },
+    {
+        "type": "text",
+        "text": "Keypad ",
+        "text_level": 1,
+        "page_idx": 18,
+        "index": 143,
+        "bbox": [
+            79,
+            532,
+            122,
+            545
+        ],
+        "page_size": [
+            612.0,
+            792.0
+        ]
+    },
+    {
+        "type": "text",
+        "text": "Open keypad to dial phone numbers. ",
+        "page_idx": 18,
+        "index": 144,
+        "bbox": [
+            79,
+            553.7971801757812,
+            264.9034423828125,
+            565.0845947265625
+        ],
+        "page_size": [
+            612.0,
+            792.0
+        ]
+    },
+    {
+        "type": "text",
+        "text": "Mute ",
+        "page_idx": 18,
+        "index": 145,
+        "bbox": [
+            79,
+            580.134521484375,
+            106.11840057373047,
+            591.4219360351562
+        ],
+        "page_size": [
+            612.0,
+            792.0
+        ]
+    },
+    {
+        "type": "text",
+        "text": "Mute your line. ",
+        "page_idx": 18,
+        "index": 146,
+        "bbox": [
+            79,
+            601.768798828125,
+            153.81777954101562,
+            613.0562133789062
+        ],
+        "page_size": [
+            612.0,
+            792.0
+        ]
+    },
+    {
+        "type": "text",
+        "text": "Record ",
+        "text_level": 1,
+        "page_idx": 18,
+        "index": 147,
+        "bbox": [
+            79,
+            627,
+            120,
+            639
+        ],
+        "page_size": [
+            612.0,
+            792.0
+        ]
+    },
+    {
+        "type": "text",
+        "text": "You can save a talk on the phone by tapping \u201cRecord\u201d button. ",
+        "page_idx": 18,
+        "index": 148,
+        "bbox": [
+            79,
+            648.7998046875,
+            386.2256164550781,
+            660.0872192382812
+        ],
+        "page_size": [
+            612.0,
+            792.0
+        ]
+    },
+    {
+        "type": "text",
+        "text": "Notes ",
+        "text_level": 1,
+        "page_idx": 18,
+        "index": 149,
+        "bbox": [
+            79,
+            674,
+            112,
+            686
+        ],
+        "page_size": [
+            612.0,
+            792.0
+        ]
+    },
+    {
+        "type": "text",
+        "text": "Tap \u201dNotes\u201d button to open the note and manually type text. The note will be saved auto- matically. ",
+        "page_idx": 18,
+        "index": 150,
+        "bbox": [
+            79,
+            695.830810546875,
+            519.9918212890625,
+            720.2869262695312
+        ],
+        "page_size": [
+            612.0,
+            792.0
+        ]
+    },
+    {
+        "type": "text",
+        "text": "Contacts ",
+        "text_level": 1,
+        "page_idx": 19,
+        "index": 151,
+        "bbox": [
+            79,
+            54,
+            129,
+            66
+        ],
+        "page_size": [
+            612.0,
+            792.0
+        ]
+    },
+    {
+        "type": "text",
+        "text": "Tap \u201dContacts\u201c to open \u201cContacts\u201d interface and view contacts\u2019 information. ",
+        "page_idx": 19,
+        "index": 152,
+        "bbox": [
+            79,
+            75.96219635009766,
+            452.6653137207031,
+            87.24964141845703
+        ],
+        "page_size": [
+            612.0,
+            792.0
+        ]
+    },
+    {
+        "type": "text",
+        "text": "Calling from The Third Party ",
+        "text_level": 1,
+        "page_idx": 19,
+        "index": 153,
+        "bbox": [
+            79,
+            99,
+            233,
+            114
+        ],
+        "page_size": [
+            612.0,
+            792.0
+        ]
+    },
+    {
+        "type": "text",
+        "text": "When you receive a third party call during an on-going call, your phone will beep and show  detailed contact information of the third party caller to remind you to decide \u201dAnswer\u201d or \n\n \u201cIgnore\u201d.\n\n ",
+        "page_idx": 19,
+        "index": 154,
+        "bbox": [
+            79,
+            122.99320220947266,
+            535,
+            160.61798095703125
+        ],
+        "page_size": [
+            612.0,
+            792.0
+        ]
+    },
+    {
+        "type": "text",
+        "text": "\\* Calling the third party or receiving a call from the third party is optional service. Please contact your network operator  for more information. ",
+        "page_idx": 19,
+        "index": 155,
+        "bbox": [
+            79,
+            175.9595489501953,
+            523.9728393554688,
+            194.77198791503906
+        ],
+        "page_size": [
+            612.0,
+            792.0
+        ]
+    },
+    {
+        "type": "text",
+        "text": "Hold ",
+        "text_level": 1,
+        "page_idx": 19,
+        "index": 156,
+        "bbox": [
+            78,
+            212,
+            106,
+            224
+        ],
+        "page_size": [
+            612.0,
+            792.0
+        ]
+    },
+    {
+        "type": "text",
+        "text": "When you want answer a call from the third party during on-going calling you can press  \u201chold\u201d to let current call wait. When you \ufb01nish the call with the third party you can type \u201dRe- sume call\u201d to retrieve the held call. ",
+        "page_idx": 19,
+        "index": 157,
+        "bbox": [
+            79,
+            234.92698669433594,
+            535,
+            272.5517578125
+        ],
+        "page_size": [
+            612.0,
+            792.0
+        ]
+    },
+    {
+        "type": "text",
+        "text": "Adding Call ",
+        "text_level": 1,
+        "page_idx": 19,
+        "index": 158,
+        "bbox": [
+            79,
+            285,
+            144,
+            299
+        ],
+        "page_size": [
+            612.0,
+            792.0
+        ]
+    },
+    {
+        "type": "text",
+        "text": "You can jump to \u201cContacts\u201d interface to add the other contact when you are calling on the  phone. When the other call is answered your on-going calling will be held. In this situation  you can choose \u201cSwitch\u201d or \u201cMerge call\u201d. When you choose \u201cMerge call\u201d your phone will be  change to \u201cConference call\u201d mode. ",
+        "page_idx": 19,
+        "index": 159,
+        "bbox": [
+            79,
+            308.29534912109375,
+            535,
+            359.0888366699219
+        ],
+        "page_size": [
+            612.0,
+            792.0
+        ]
+    },
+    {
+        "type": "text",
+        "text": "Conference Call ",
+        "text_level": 1,
+        "page_idx": 19,
+        "index": 160,
+        "bbox": [
+            79,
+            372,
+            168,
+            385
+        ],
+        "page_size": [
+            612.0,
+            792.0
+        ]
+    },
+    {
+        "type": "text",
+        "text": "If your network operator can support Multi-user talk you can set up a conference call with no  more than 5 people.  ",
+        "page_idx": 19,
+        "index": 161,
+        "bbox": [
+            79,
+            392.79864501953125,
+            535,
+            419.2003479003906
+        ],
+        "page_size": [
+            612.0,
+            792.0
+        ]
+    },
+    {
+        "type": "text",
+        "text": "Create conference call: Firstly make a call. Secondly type \u201cAdd calls\u201d to call the other contact.  The Birst call will be held in this situation. Thirdly type \u201cMerge call\u201d to Merge all the contacts to  the same line where all the people can hear each other and talk with each other. Repeat the  second and the third step to add more calls. During the conference call you can type the but- tons on the calling interface to edit conference call: there will be listed all the contacts on the  conference call; You can stop calling with anyone or only talk with someone of the contacts.  ",
+        "page_idx": 19,
+        "index": 162,
+        "bbox": [
+            79,
+            419.1360168457031,
+            535,
+            498.2124328613281
+        ],
+        "page_size": [
+            612.0,
+            792.0
+        ]
+    },
+    {
+        "type": "text",
+        "text": "Making A Call During Calling ",
+        "text_level": 1,
+        "page_idx": 19,
+        "index": 163,
+        "bbox": [
+            79,
+            511,
+            235,
+            525
+        ],
+        "page_size": [
+            612.0,
+            792.0
+        ]
+    },
+    {
+        "type": "text",
+        "text": "Tap\u201d Add calls\u201d and call the other contact. Your \ufb01rst call will be held. Tap\u201d Merge call\u201d . All the calls will be merged to the same line so that all the people on the  call will hear each other. Repeat the second and third step to add more contacts. ",
+        "page_idx": 19,
+        "index": 164,
+        "bbox": [
+            79,
+            534.044189453125,
+            535,
+            584.837646484375
+        ],
+        "page_size": [
+            612.0,
+            792.0
+        ]
+    },
+    {
+        "type": "text",
+        "text": "Answering A Call ",
+        "text_level": 1,
+        "page_idx": 19,
+        "index": 165,
+        "bbox": [
+            79,
+            603,
+            180,
+            617
+        ],
+        "page_size": [
+            612.0,
+            792.0
+        ]
+    },
+    {
+        "type": "text",
+        "text": "Answering ",
+        "text_level": 1,
+        "page_idx": 19,
+        "index": 166,
+        "bbox": [
+            79,
+            649,
+            139,
+            662
+        ],
+        "page_size": [
+            612.0,
+            792.0
+        ]
+    },
+    {
+        "type": "text",
+        "text": "Swipe upwards \u201cAnswer\u201d button to answer a phone. ",
+        "page_idx": 19,
+        "index": 167,
+        "bbox": [
+            79,
+            671.3746948242188,
+            338.29290771484375,
+            682.662109375
+        ],
+        "page_size": [
+            612.0,
+            792.0
+        ]
+    },
+    {
+        "type": "image",
+        "page_idx": 20,
+        "img_path": "images/8cc365e6fdee85aaa25e85050cf7536e1b27671d8bc3c60ed473c0f016f978c1.jpg",
+        "index": 168,
+        "bbox": [
+            204,
+            67,
+            407,
+            425
+        ],
+        "page_size": [
+            612.0,
+            792.0
+        ]
+    },
+    {
+        "type": "text",
+        "text": "Swipe upwards \u201dReject\u201d button to reject a call. You can swipe upwards \u201c Message \u201c button  to reject the call and send a message instead. ",
+        "page_idx": 20,
+        "index": 169,
+        "bbox": [
+            79,
+            443.74462890625,
+            530.9119873046875,
+            468.20074462890625
+        ],
+        "page_size": [
+            612.0,
+            792.0
+        ]
+    },
+    {
+        "type": "text",
+        "text": "Changing the Gesture of Answering A Phone ",
+        "text_level": 1,
+        "page_idx": 20,
+        "index": 170,
+        "bbox": [
+            79,
+            481,
+            321,
+            495
+        ],
+        "page_size": [
+            612.0,
+            792.0
+        ]
+    },
+    {
+        "type": "text",
+        "text": "Mute the ringtone of the calling: Press\u201d Power\u201d button or any \u201cVoice\u201d button, the ringtone  will be mute, but you can still decide to answer the phone. ",
+        "page_idx": 20,
+        "index": 171,
+        "bbox": [
+            79,
+            503.9443054199219,
+            524,
+            528.4004516601562
+        ],
+        "page_size": [
+            612.0,
+            792.0
+        ]
+    },
+    {
+        "type": "text",
+        "text": "Recognising Strangers\u2019 Phone Numbers ",
+        "page_idx": 20,
+        "index": 172,
+        "bbox": [
+            79,
+            543.4503784179688,
+            295.5521240234375,
+            554.73779296875
+        ],
+        "page_size": [
+            612.0,
+            792.0
+        ]
+    },
+    {
+        "type": "text",
+        "text": "The phone numbers of the sellers will be recognised as the name of the seller. For exam- ple: 10010 will be recognised as \u201cChina Unicom\u201d automatically. ",
+        "page_idx": 20,
+        "index": 173,
+        "bbox": [
+            79,
+            564.14404296875,
+            524,
+            588.60009765625
+        ],
+        "page_size": [
+            612.0,
+            792.0
+        ]
+    },
+    {
+        "type": "text",
+        "text": "Sending An SMS ",
+        "text_level": 1,
+        "page_idx": 21,
+        "index": 174,
+        "bbox": [
+            78,
+            54,
+            178,
+            69
+        ],
+        "page_size": [
+            612.0,
+            792.0
+        ]
+    },
+    {
+        "type": "image",
+        "page_idx": 21,
+        "img_path": "images/71092dcbd747b224d23a6f3a7569d4a0dbfbc482d52c6019c452cba16886d8e1.jpg",
+        "index": 175,
+        "bbox": [
+            213,
+            78,
+            399,
+            406
+        ],
+        "page_size": [
+            612.0,
+            792.0
+        ]
+    },
+    {
+        "type": "text",
+        "text": "Editing An SMS ",
+        "text_level": 1,
+        "page_idx": 21,
+        "index": 176,
+        "bbox": [
+            79,
+            442,
+            164,
+            456
+        ],
+        "page_size": [
+            612.0,
+            792.0
+        ]
+    },
+    {
+        "type": "text",
+        "text": "1. Tap \u201cCompose\u201d button.\n\n 2. Add a recipient  ",
+        "page_idx": 21,
+        "index": 177,
+        "bbox": [
+            79,
+            465.3788757324219,
+            206.95391845703125,
+            489.8349914550781
+        ],
+        "page_size": [
+            612.0,
+            792.0
+        ]
+    },
+    {
+        "type": "text",
+        "text": "Directly type a contact\u2019s phone numbers; Type any letters or phone numbers of a contact,  select the result from below speed search bar and press the icon \u201cAdd contacts\u201d on the  right to select which one you want from contacts list. If you choose contacts by mistake  you can delete the wrong contacts by pressing the added contacts preview. ",
+        "page_idx": 21,
+        "index": 178,
+        "bbox": [
+            79,
+            491.71624755859375,
+            532,
+            542.5097045898438
+        ],
+        "page_size": [
+            612.0,
+            792.0
+        ]
+    },
+    {
+        "type": "text",
+        "text": "There is a remind of text\u2019s capacity above \u201cSend\u201d button (It will appear if there is enough  space). When there is more than 1 message in the mailbox it will show current messages\u2019  quantity. If you attach picture, video or PPT. the message will be switched to MMS directly.  Besides that it can support attaching emoticon, contacts\u2019 information, mass name, every- day expressions. ",
+        "page_idx": 21,
+        "index": 179,
+        "bbox": [
+            79,
+            557.5596923828125,
+            532,
+            621.5217895507812
+        ],
+        "page_size": [
+            612.0,
+            792.0
+        ]
+    },
+    {
+        "type": "text",
+        "text": "4. Tap \u201cSend\u201d button. ",
+        "page_idx": 21,
+        "index": 180,
+        "bbox": [
+            79,
+            623.403076171875,
+            185.00660705566406,
+            634.6904907226562
+        ],
+        "page_size": [
+            612.0,
+            792.0
+        ]
+    },
+    {
+        "type": "text",
+        "text": "Reading An SMS ",
+        "text_level": 1,
+        "page_idx": 21,
+        "index": 181,
+        "bbox": [
+            79,
+            648,
+            171,
+            661
+        ],
+        "page_size": [
+            612.0,
+            792.0
+        ]
+    },
+    {
+        "type": "text",
+        "text": "When you receive a message there will be a remind with sender\u2019s name, preview and re- ceive time in the message list. You can read the completed message by typing the list. Af- ter reading the message you can also reply it to the sender immediately. ",
+        "page_idx": 21,
+        "index": 182,
+        "bbox": [
+            79,
+            670.43408203125,
+            532,
+            708.058837890625
+        ],
+        "page_size": [
+            612.0,
+            792.0
+        ]
+    },
+    {
+        "type": "text",
+        "text": "Reading MMS ",
+        "text_level": 1,
+        "page_idx": 22,
+        "index": 183,
+        "bbox": [
+            78,
+            53,
+            155,
+            67
+        ],
+        "page_size": [
+            612.0,
+            792.0
+        ]
+    },
+    {
+        "type": "text",
+        "text": "When you receive MMS it will remind you to download the MMS via tapping \u201cDownload\u201d  button. If MMS has a image or video attachment: Read the attachment through the \u201cGallery\u201d. If MMS has an audio attachment: It will be played through the system\u2019s media player ",
+        "page_idx": 22,
+        "index": 184,
+        "bbox": [
+            79,
+            75.96219635009766,
+            521,
+            126.75568389892578
+        ],
+        "page_size": [
+            612.0,
+            792.0
+        ]
+    },
+    {
+        "type": "text",
+        "text": "Sending A Group SMS ",
+        "text_level": 1,
+        "page_idx": 22,
+        "index": 185,
+        "bbox": [
+            79,
+            153,
+            201,
+            167
+        ],
+        "page_size": [
+            612.0,
+            792.0
+        ]
+    },
+    {
+        "type": "text",
+        "text": "It will show the sending progress such as \u201csending the message to which number  contact\u201d If it failed to send a message to someone there will be a remind to ask the user to select  retry or give up. ",
+        "page_idx": 22,
+        "index": 186,
+        "bbox": [
+            79,
+            175.66795349121094,
+            534,
+            213.292724609375
+        ],
+        "page_size": [
+            612.0,
+            792.0
+        ]
+    },
+    {
+        "type": "text",
+        "text": "When all messages are sent you can check every sent message by pressing message list  of the group. ",
+        "page_idx": 22,
+        "index": 187,
+        "bbox": [
+            79,
+            215.1739959716797,
+            534,
+            239.63006591796875
+        ],
+        "page_size": [
+            612.0,
+            792.0
+        ]
+    },
+    {
+        "type": "text",
+        "text": "Deleting An SMS Dialogue or A Message ",
+        "text_level": 1,
+        "page_idx": 22,
+        "index": 188,
+        "bbox": [
+            78,
+            252,
+            298,
+            266
+        ],
+        "page_size": [
+            612.0,
+            792.0
+        ]
+    },
+    {
+        "type": "text",
+        "text": "You can access \u201cedit mode\u201d by tap and hold a message in the message list or message  dialogue for seconds. In this situation you can select the message which you want to re- move. ",
+        "page_idx": 22,
+        "index": 189,
+        "bbox": [
+            79,
+            276.31427001953125,
+            521,
+            313.9390563964844
+        ],
+        "page_size": [
+            612.0,
+            792.0
+        ]
+    },
+    {
+        "type": "text",
+        "text": "Manage Preview and Not i cations ",
+        "text_level": 1,
+        "page_idx": 22,
+        "index": 190,
+        "bbox": [
+            78,
+            327,
+            264,
+            340
+        ],
+        "page_size": [
+            612.0,
+            792.0
+        ]
+    },
+    {
+        "type": "text",
+        "text": "You can enable preview and light up the screen in the message\u2019s settings. If you enable the preview you can view it from locked screen, not i cations bar, pop-up  windows when you receive a new message. If you enable light screen function the screen will be lighted automatically when you re- ceive a new message so that you can read, reply, delete the message fast. ",
+        "page_idx": 22,
+        "index": 191,
+        "bbox": [
+            79,
+            349.6826171875,
+            511,
+            413.644775390625
+        ],
+        "page_size": [
+            612.0,
+            792.0
+        ]
+    },
+    {
+        "type": "text",
+        "text": "Search An SMS ",
+        "text_level": 1,
+        "page_idx": 22,
+        "index": 192,
+        "bbox": [
+            79,
+            426,
+            165,
+            440
+        ],
+        "page_size": [
+            612.0,
+            792.0
+        ]
+    },
+    {
+        "type": "text",
+        "text": "You can click search bar to access search mode. You can search all messages\u2019 text here. ",
+        "page_idx": 22,
+        "index": 193,
+        "bbox": [
+            79,
+            449.3883361816406,
+            534,
+            460.67578125
+        ],
+        "page_size": [
+            612.0,
+            792.0
+        ]
+    },
+    {
+        "type": "text",
+        "text": "Adding A Message to \u201cFavorite\u201d ",
+        "text_level": 1,
+        "page_idx": 22,
+        "index": 194,
+        "bbox": [
+            79,
+            473,
+            253,
+            487
+        ],
+        "page_size": [
+            612.0,
+            792.0
+        ]
+    },
+    {
+        "type": "text",
+        "text": "Tap any message in the message list for seconds to \ufb01nd \u201cMore\u201d at the bottom of the menu.  If you tap \u201cStarred\u201d it will add the message to favourites. The  message in the favourite list  will be remarked with a heart icon. If you tap the \u201cStarred\u201d icon again the message will be  removed from favourite list. ",
+        "page_idx": 22,
+        "index": 195,
+        "bbox": [
+            79,
+            496.4193420410156,
+            534,
+            547.2128295898438
+        ],
+        "page_size": [
+            612.0,
+            792.0
+        ]
+    },
+    {
+        "type": "text",
+        "text": "All the favourite messages will be listed in the favourite list. User can forward the message  or cancel the starred icon of the message. ",
+        "page_idx": 22,
+        "index": 196,
+        "bbox": [
+            79,
+            549.0941162109375,
+            534,
+            573.5501708984375
+        ],
+        "page_size": [
+            612.0,
+            792.0
+        ]
+    },
+    {
+        "type": "text",
+        "text": "Pin An SMS Dialog to The Top ",
+        "text_level": 1,
+        "page_idx": 22,
+        "index": 197,
+        "bbox": [
+            79,
+            586,
+            242,
+            600
+        ],
+        "page_size": [
+            612.0,
+            792.0
+        ]
+    },
+    {
+        "type": "text",
+        "text": "Tap and hold any dialog in your SMS list and tap the \u201cPin\u201d button in the bottom. This SMS  dialog will be pined to the top of the SMS dialog list. ",
+        "page_idx": 22,
+        "index": 198,
+        "bbox": [
+            79,
+            609.2937622070312,
+            534,
+            633.7498779296875
+        ],
+        "page_size": [
+            612.0,
+            792.0
+        ]
+    },
+    {
+        "type": "text",
+        "text": "Manage Contacts ",
+        "text_level": 1,
+        "page_idx": 23,
+        "index": 199,
+        "bbox": [
+            78,
+            55,
+            182,
+            69
+        ],
+        "page_size": [
+            612.0,
+            792.0
+        ]
+    },
+    {
+        "type": "image",
+        "page_idx": 23,
+        "img_path": "images/80ff6519eab8656e1a0b165ab5878eaf02462ca7dbfa711cb292b0e895668b03.jpg",
+        "index": 200,
+        "bbox": [
+            208,
+            77,
+            406,
+            425
+        ],
+        "page_size": [
+            612.0,
+            792.0
+        ]
+    },
+    {
+        "type": "text",
+        "text": "Importing Contacts ",
+        "text_level": 1,
+        "page_idx": 23,
+        "index": 201,
+        "bbox": [
+            79,
+            459,
+            184,
+            472
+        ],
+        "page_size": [
+            612.0,
+            792.0
+        ]
+    },
+    {
+        "type": "text",
+        "text": "MIUI offers 4 ways to mass import contacts or add single contact information. ",
+        "page_idx": 23,
+        "index": 202,
+        "bbox": [
+            79,
+            481.3694152832031,
+            464.7785339355469,
+            492.6568603515625
+        ],
+        "page_size": [
+            612.0,
+            792.0
+        ]
+    },
+    {
+        "type": "text",
+        "text": "Sync with your Mi account By tapping it you can set the cloud-based account to synchronise the contacts data. ",
+        "page_idx": 23,
+        "index": 203,
+        "bbox": [
+            79,
+            507.7067565917969,
+            497.0642395019531,
+            532.1629028320312
+        ],
+        "page_size": [
+            612.0,
+            792.0
+        ]
+    },
+    {
+        "type": "text",
+        "text": "Import contacts from a vCard \ufb01le  By tapping it you can search vCard \ufb01les in the phone and select one or more vCard \ufb01les to  import. You can view details of the vCard by tapping arrow icon on the right. ",
+        "page_idx": 23,
+        "index": 204,
+        "bbox": [
+            79,
+            547.2128295898438,
+            534.05322265625,
+            584.837646484375
+        ],
+        "page_size": [
+            612.0,
+            792.0
+        ]
+    },
+    {
+        "type": "text",
+        "text": "Import using Mi mover By using Mi mover you will get an instruction to guide you to import data from the other  phone step by step. ",
+        "page_idx": 23,
+        "index": 205,
+        "bbox": [
+            79,
+            599.8875732421875,
+            515.1942749023438,
+            637.5123291015625
+        ],
+        "page_size": [
+            612.0,
+            792.0
+        ]
+    },
+    {
+        "type": "text",
+        "text": "Create A New Contact By tapping it you can create a new contact manually.  ",
+        "page_idx": 23,
+        "index": 206,
+        "bbox": [
+            79,
+            665.73095703125,
+            345.6194152832031,
+            690.1870727539062
+        ],
+        "page_size": [
+            612.0,
+            792.0
+        ]
+    },
+    {
+        "type": "text",
+        "text": "Viewing Contacts ",
+        "text_level": 1,
+        "page_idx": 24,
+        "index": 207,
+        "bbox": [
+            79,
+            54,
+            174,
+            67
+        ],
+        "page_size": [
+            612.0,
+            792.0
+        ]
+    },
+    {
+        "type": "text",
+        "text": "Contacts list ",
+        "page_idx": 24,
+        "index": 208,
+        "bbox": [
+            79,
+            75.96219635009766,
+            141.26162719726562,
+            87.24964141845703
+        ],
+        "page_size": [
+            612.0,
+            792.0
+        ]
+    },
+    {
+        "type": "text",
+        "text": "Contact list is set to simple mode by default. It can only show names of contact. If you want to show more information you can enable \u201cDisplay photos and info\u201d Tap alphabetical Index and choose a letter. If the letter is matched in the contacts\u2019 names it  will show the related contacts\u2019 names. ",
+        "page_idx": 24,
+        "index": 209,
+        "bbox": [
+            79,
+            102.2995376586914,
+            535,
+            153.093017578125
+        ],
+        "page_size": [
+            612.0,
+            792.0
+        ]
+    },
+    {
+        "type": "text",
+        "text": "Contacts card You can do below when you view the contacts card: \u0493 Make a call Send an SMS Set a birthday reminder of the contacts Send an e-mail if you already saved e-mail address of contacts Open the Browser to visit website Find the location of contact\u2019 address and get driving path to reach there Add a note Set contacts by groups Set a ringtone Set contact\u2019s photo of calling Check all the calling logs with a contact Place on Home screen (Menu) Send contact\u2019s information (Menu) Favorite (Menu) ",
+        "page_idx": 24,
+        "index": 210,
+        "bbox": [
+            79,
+            168.1429901123047,
+            435.14801025390625,
+            379.782470703125
+        ],
+        "page_size": [
+            612.0,
+            792.0
+        ]
+    },
+    {
+        "type": "text",
+        "text": "When a contact have more than 1 phone numbers you can type one of them for seconds  and press \u201cSet default\u201d.  ",
+        "page_idx": 24,
+        "index": 211,
+        "bbox": [
+            79,
+            394.8323669433594,
+            525.2940673828125,
+            419.28851318359375
+        ],
+        "page_size": [
+            612.0,
+            792.0
+        ]
+    },
+    {
+        "type": "text",
+        "text": "Searching Contacts ",
+        "text_level": 1,
+        "page_idx": 24,
+        "index": 212,
+        "bbox": [
+            79,
+            432,
+            187,
+            446
+        ],
+        "page_size": [
+            612.0,
+            792.0
+        ]
+    },
+    {
+        "type": "text",
+        "text": "You can \ufb01nd the contacts by searching his/her name, any letter of his/her name, nick name  or company name. ",
+        "page_idx": 24,
+        "index": 213,
+        "bbox": [
+            79,
+            455.0320739746094,
+            535,
+            479.4881896972656
+        ],
+        "page_size": [
+            612.0,
+            792.0
+        ]
+    },
+    {
+        "type": "text",
+        "text": "Creating  A New Contact ",
+        "text_level": 1,
+        "page_idx": 24,
+        "index": 214,
+        "bbox": [
+            79,
+            492,
+            212,
+            506
+        ],
+        "page_size": [
+            612.0,
+            792.0
+        ]
+    },
+    {
+        "type": "text",
+        "text": "Use dials to create new contacts: Type numbers on the T9 dial key. If it is phone numbers of strangers you can press new  contact or add to contacts. ",
+        "page_idx": 24,
+        "index": 215,
+        "bbox": [
+            79,
+            516.17236328125,
+            521,
+            553.7971801757812
+        ],
+        "page_size": [
+            612.0,
+            792.0
+        ]
+    },
+    {
+        "type": "text",
+        "text": "Add new contacts via call log: Tap arrow icon behind strangers\u2019 phone numbers to move to next interface, tap new con- tact at the bottom and select \u201cNew contact\u201d or \u201cAdd to contacts\u201d. ",
+        "page_idx": 24,
+        "index": 216,
+        "bbox": [
+            79,
+            568.8471069335938,
+            521,
+            606.4718627929688
+        ],
+        "page_size": [
+            612.0,
+            792.0
+        ]
+    },
+    {
+        "type": "text",
+        "text": "Add new contacts via message: Tap \u201cNew contact\u201d on the contacts list. ",
+        "page_idx": 24,
+        "index": 217,
+        "bbox": [
+            79,
+            621.5218505859375,
+            270,
+            645.9779052734375
+        ],
+        "page_size": [
+            612.0,
+            792.0
+        ]
+    },
+    {
+        "type": "text",
+        "text": "Editing Contacts ",
+        "text_level": 1,
+        "page_idx": 24,
+        "index": 218,
+        "bbox": [
+            79,
+            672,
+            170,
+            686
+        ],
+        "page_size": [
+            612.0,
+            792.0
+        ]
+    },
+    {
+        "type": "text",
+        "text": "Choose any contact and tap \u201cEdit\u201d Edit the information of the contact and save the information. ",
+        "page_idx": 24,
+        "index": 219,
+        "bbox": [
+            79,
+            694.8901977539062,
+            377.8305358886719,
+            719.3462524414062
+        ],
+        "page_size": [
+            612.0,
+            792.0
+        ]
+    },
+    {
+        "type": "text",
+        "text": "Modifying the information of contacts Tap and hold a contact for seconds and tap edit to change the information. When every- thing is ok tap ok to save it. ",
+        "page_idx": 25,
+        "index": 220,
+        "bbox": [
+            79,
+            68.4372329711914,
+            517.169921875,
+            106.06208038330078
+        ],
+        "page_size": [
+            612.0,
+            792.0
+        ]
+    },
+    {
+        "type": "text",
+        "text": "Adding more information Tap and hold a contact for seconds and type edit to access contact cards interface. Tap   \u201cAdd another \ufb01eld \u201cto choose more information to add. ",
+        "page_idx": 25,
+        "index": 221,
+        "bbox": [
+            79,
+            121.11197662353516,
+            520.68408203125,
+            158.73675537109375
+        ],
+        "page_size": [
+            612.0,
+            792.0
+        ]
+    },
+    {
+        "type": "text",
+        "text": "Deleting information of contacts Tap delete button on the right to remove information. ",
+        "page_idx": 25,
+        "index": 222,
+        "bbox": [
+            79,
+            173.7866668701172,
+            341.4443664550781,
+            198.2427978515625
+        ],
+        "page_size": [
+            612.0,
+            792.0
+        ]
+    },
+    {
+        "type": "text",
+        "text": "Creating a group Tap \u201cMy groups\u201d to create a contact group. ",
+        "page_idx": 25,
+        "index": 223,
+        "bbox": [
+            79,
+            213.29270935058594,
+            292.4720153808594,
+            237.74884033203125
+        ],
+        "page_size": [
+            612.0,
+            792.0
+        ]
+    },
+    {
+        "type": "text",
+        "text": "Add new contact to the group Open the group and tap \u201cAdd\u201d button to select contacts from the list. ",
+        "page_idx": 25,
+        "index": 224,
+        "bbox": [
+            79,
+            252.7987518310547,
+            419.23248291015625,
+            277.2548828125
+        ],
+        "page_size": [
+            612.0,
+            792.0
+        ]
+    },
+    {
+        "type": "text",
+        "text": "Removing contacts from a group Tap a contact which you want to remove for seconds. Tap delete from menu to remove the  contact from the group. Removing contact will not delete the contact information from con- tacts list. ",
+        "page_idx": 25,
+        "index": 225,
+        "bbox": [
+            79,
+            292.3048095703125,
+            532.576416015625,
+            343.0982971191406
+        ],
+        "page_size": [
+            612.0,
+            792.0
+        ]
+    },
+    {
+        "type": "text",
+        "text": "Adding a contact to the favourite list Open the contact card and tap \u201cFavourite\u201d button. ",
+        "page_idx": 25,
+        "index": 226,
+        "bbox": [
+            79,
+            358.148193359375,
+            327.0077209472656,
+            382.60430908203125
+        ],
+        "page_size": [
+            612.0,
+            792.0
+        ]
+    },
+    {
+        "type": "text",
+        "text": "Removing a contact from favourite list Open the contact card and tap \u201cFavourite\u201d to change it from \u201cFavourite\u201d to \u201cUnfavorite\u201d. ",
+        "page_idx": 25,
+        "index": 227,
+        "bbox": [
+            79,
+            397.65423583984375,
+            512.0517578125,
+            422.1103515625
+        ],
+        "page_size": [
+            612.0,
+            792.0
+        ]
+    },
+    {
+        "type": "text",
+        "text": "Take Photos and Videos ",
+        "text_level": 1,
+        "page_idx": 26,
+        "index": 228,
+        "bbox": [
+            80,
+            54,
+            231,
+            68
+        ],
+        "page_size": [
+            612.0,
+            792.0
+        ]
+    },
+    {
+        "type": "image",
+        "page_idx": 26,
+        "img_path": "images/115d60727d5f4bff45a69478098d2db5b25dcaae69049de97a017d841bfed457.jpg",
+        "index": 229,
+        "bbox": [
+            218,
+            82,
+            392,
+            391
+        ],
+        "page_size": [
+            612.0,
+            792.0
+        ]
+    },
+    {
+        "type": "text",
+        "text": "Launch camera to take high quality photos, quick focal length adjustment supported while  burst shooting, timer, special effect, panorama and other professional photo modes are  supported as well. Switching recording mode through the action bar at the bottom of page  to record videos, it supports recording of 1080p high quality videos. ",
+        "page_idx": 26,
+        "index": 230,
+        "bbox": [
+            79,
+            418.3478698730469,
+            529,
+            469.141357421875
+        ],
+        "page_size": [
+            612.0,
+            792.0
+        ]
+    },
+    {
+        "type": "text",
+        "text": "Taking Photos ",
+        "text_level": 1,
+        "page_idx": 26,
+        "index": 231,
+        "bbox": [
+            79,
+            500,
+            164,
+            514
+        ],
+        "page_size": [
+            612.0,
+            792.0
+        ]
+    },
+    {
+        "type": "text",
+        "text": "Focusing ",
+        "text_level": 1,
+        "page_idx": 26,
+        "index": 232,
+        "bbox": [
+            79,
+            528,
+            131,
+            541
+        ],
+        "page_size": [
+            612.0,
+            792.0
+        ]
+    },
+    {
+        "type": "text",
+        "text": "Users tap any position of framing area to trigger focus frame, the location of frame will be  changed depends on the location being tapped by user, ",
+        "page_idx": 26,
+        "index": 233,
+        "bbox": [
+            79,
+            550.0347290039062,
+            529,
+            574.4907836914062
+        ],
+        "page_size": [
+            612.0,
+            792.0
+        ]
+    },
+    {
+        "type": "text",
+        "text": "Focus frame has three statuses, which are focus preparation/ focus failed/ focus succeed, Focus failed and focus succeed are the consequences of auto-judgment by app when  users press the shutter, ",
+        "page_idx": 26,
+        "index": 234,
+        "bbox": [
+            79,
+            576.3720703125,
+            529,
+            613.996826171875
+        ],
+        "page_size": [
+            612.0,
+            792.0
+        ]
+    },
+    {
+        "type": "text",
+        "text": "Exposure can be adjusted rapidly by rotating focus frame horizontally after focus success. ",
+        "page_idx": 26,
+        "index": 235,
+        "bbox": [
+            79,
+            615.8781127929688,
+            529,
+            627.16552734375
+        ],
+        "page_size": [
+            612.0,
+            792.0
+        ]
+    },
+    {
+        "type": "text",
+        "text": "Flash ",
+        "text_level": 1,
+        "page_idx": 26,
+        "index": 236,
+        "bbox": [
+            80,
+            641,
+            109,
+            652
+        ],
+        "page_size": [
+            612.0,
+            792.0
+        ]
+    },
+    {
+        "type": "text",
+        "text": "Multiple taps on \ufb02ash button to switch between three \ufb02ash modes: auto/ turn on/ turn off. ",
+        "page_idx": 26,
+        "index": 237,
+        "bbox": [
+            79,
+            662.9091186523438,
+            520.0623779296875,
+            674.196533203125
+        ],
+        "page_size": [
+            612.0,
+            792.0
+        ]
+    },
+    {
+        "type": "text",
+        "text": "Burst Shooting ",
+        "text_level": 1,
+        "page_idx": 27,
+        "index": 238,
+        "bbox": [
+            79,
+            54,
+            162,
+            67
+        ],
+        "page_size": [
+            612.0,
+            792.0
+        ]
+    },
+    {
+        "type": "text",
+        "text": "Users to long press the shutter to take photos continuously, the number of photos taken  will be shown at the center of screen. ",
+        "page_idx": 27,
+        "index": 239,
+        "bbox": [
+            79,
+            75.96219635009766,
+            519.4348754882812,
+            100.41834259033203
+        ],
+        "page_size": [
+            612.0,
+            792.0
+        ]
+    },
+    {
+        "type": "text",
+        "text": "Operation Panel ",
+        "text_level": 1,
+        "page_idx": 27,
+        "index": 240,
+        "bbox": [
+            79,
+            114,
+            167,
+            127
+        ],
+        "page_size": [
+            612.0,
+            792.0
+        ]
+    },
+    {
+        "type": "text",
+        "text": "Swipe left to enter \u201c\ufb01lters\u201d interface, various \ufb01lter effects are selectable, Swipe right to enter \u201coptions\u201d interface, there are a variety of photo modes to choose and  modifying camera settings. Under video recording mode, tap record button to start  recording, tap again to stop. Tap camera button of operation bar at the bottom to return to camera mode, Video recording mode supports slow motion, quick motion and HDR. ",
+        "page_idx": 27,
+        "index": 241,
+        "bbox": [
+            79,
+            149.33055114746094,
+            525.9058837890625,
+            226.46142578125
+        ],
+        "page_size": [
+            612.0,
+            792.0
+        ]
+    },
+    {
+        "type": "text",
+        "text": "There is a video quality setting for video recording It\u2019s allowed to switch between 1080p/ 720p/ 480p. ",
+        "page_idx": 27,
+        "index": 242,
+        "bbox": [
+            79,
+            241.51133728027344,
+            328,
+            265.96746826171875
+        ],
+        "page_size": [
+            612.0,
+            792.0
+        ]
+    },
+    {
+        "type": "text",
+        "text": "Listening to Music ",
+        "text_level": 1,
+        "page_idx": 28,
+        "index": 243,
+        "bbox": [
+            78,
+            87,
+            189,
+            101
+        ],
+        "page_size": [
+            612.0,
+            792.0
+        ]
+    },
+    {
+        "type": "image",
+        "page_idx": 28,
+        "img_path": "images/2045f823dde6176cc63c354469e1a50844634f9f6d8e907105541d99226c240c.jpg",
+        "index": 244,
+        "bbox": [
+            208,
+            111,
+            403,
+            279
+        ],
+        "page_size": [
+            612.0,
+            792.0
+        ]
+    },
+    {
+        "type": "text",
+        "text": "Music app supports playing local music. It supports to play music in different modes ac- cording to song titles, singers, albums, and playlists. It also features a warm-hearted  sleeping mode. ",
+        "page_idx": 28,
+        "index": 245,
+        "bbox": [
+            79,
+            477.60693359375,
+            514.34814453125,
+            515.2317504882812
+        ],
+        "page_size": [
+            612.0,
+            792.0
+        ]
+    },
+    {
+        "type": "text",
+        "text": "My Music ",
+        "text_level": 1,
+        "page_idx": 28,
+        "index": 246,
+        "bbox": [
+            78,
+            528,
+            132,
+            541
+        ],
+        "page_size": [
+            612.0,
+            792.0
+        ]
+    },
+    {
+        "type": "text",
+        "text": "View/manage local song, categorised music within favourite list; Sync music list to cloud by login Xiaomi account. ",
+        "page_idx": 28,
+        "index": 247,
+        "bbox": [
+            79,
+            550.975341796875,
+            397.6806945800781,
+            575.4314575195312
+        ],
+        "page_size": [
+            612.0,
+            792.0
+        ]
+    },
+    {
+        "type": "text",
+        "text": "Play music ",
+        "text_level": 1,
+        "page_idx": 28,
+        "index": 248,
+        "bbox": [
+            79,
+            589,
+            140,
+            602
+        ],
+        "page_size": [
+            612.0,
+            792.0
+        ]
+    },
+    {
+        "type": "text",
+        "text": "Interface of playing music. ",
+        "page_idx": 28,
+        "index": 249,
+        "bbox": [
+            79,
+            624.3436889648438,
+            210.9119110107422,
+            635.631103515625
+        ],
+        "page_size": [
+            612.0,
+            792.0
+        ]
+    },
+    {
+        "type": "text",
+        "text": "Display album cover/lyric of current playing song, swipe left to switch to lyric interface,  swipe right to current play list page; Tap song album cover to call out advance functions: controller of song playing order, Milian  etc. ",
+        "page_idx": 28,
+        "index": 250,
+        "bbox": [
+            79,
+            663.8497314453125,
+            535.3231201171875,
+            714.6431884765625
+        ],
+        "page_size": [
+            612.0,
+            792.0
+        ]
+    },
+    {
+        "type": "text",
+        "text": "Viewing Images ",
+        "text_level": 1,
+        "page_idx": 29,
+        "index": 251,
+        "bbox": [
+            80,
+            99,
+            171,
+            111
+        ],
+        "page_size": [
+            612.0,
+            792.0
+        ]
+    },
+    {
+        "type": "image",
+        "page_idx": 29,
+        "img_path": "images/2395741bf5f8bd4a8ecd24b6c8b88fd32b544477eaec689b90c035f86591d12f.jpg",
+        "index": 252,
+        "bbox": [
+            211,
+            124,
+            393,
+            447
+        ],
+        "page_size": [
+            612.0,
+            792.0
+        ]
+    },
+    {
+        "type": "text",
+        "text": "Viewing Mode ",
+        "text_level": 1,
+        "page_idx": 29,
+        "index": 253,
+        "bbox": [
+            79,
+            484,
+            156,
+            498
+        ],
+        "page_size": [
+            612.0,
+            792.0
+        ]
+    },
+    {
+        "type": "text",
+        "text": "You may view photos captured and photo album or \ufb01le directory in internal storage by  gallery. Wherein camera photos including photos taken by local device, gallery is a form of  various photos of phone being organised based on certain organisation method.\n\n ",
+        "page_idx": 29,
+        "index": 254,
+        "bbox": [
+            79,
+            506.7662048339844,
+            532.5779418945312,
+            544.3909301757812
+        ],
+        "page_size": [
+            612.0,
+            792.0
+        ]
+    },
+    {
+        "type": "text",
+        "text": "Viewing A Single Photo ",
+        "text_level": 1,
+        "page_idx": 29,
+        "index": 255,
+        "bbox": [
+            79,
+            557,
+            206,
+            571
+        ],
+        "page_size": [
+            612.0,
+            792.0
+        ]
+    },
+    {
+        "type": "text",
+        "text": "1. Tap on the folder which wanted to browse,\n\n 2. Tap the photo to view among thumbnails, viewing a photo or video in full screen. ",
+        "page_idx": 29,
+        "index": 256,
+        "bbox": [
+            79,
+            580.134521484375,
+            491.8371276855469,
+            604.5906372070312
+        ],
+        "page_size": [
+            612.0,
+            792.0
+        ]
+    },
+    {
+        "type": "text",
+        "text": "Show or hide control bar Tap on centre area of photo or video to call out the control bar, tap again to hide. ",
+        "page_idx": 29,
+        "index": 257,
+        "bbox": [
+            79,
+            619.640625,
+            480,
+            644.0966796875
+        ],
+        "page_size": [
+            612.0,
+            792.0
+        ]
+    },
+    {
+        "type": "text",
+        "text": "Bottom control bar including Send: user may select any kind of services that able to receive photo via pop-out system  menu. Edit: crop and horizontal rotation supported. Delete: delete current photo. ",
+        "page_idx": 29,
+        "index": 258,
+        "bbox": [
+            79,
+            659.1466064453125,
+            524.6259765625,
+            723.1087646484375
+        ],
+        "page_size": [
+            612.0,
+            792.0
+        ]
+    },
+    {
+        "type": "text",
+        "text": "More: map position, add to album, add to hidden album, set as wallpaper, set as contact  photo, start swipe show. ",
+        "page_idx": 30,
+        "index": 259,
+        "bbox": [
+            79,
+            55.268592834472656,
+            522.15283203125,
+            79.72467803955078
+        ],
+        "page_size": [
+            612.0,
+            792.0
+        ]
+    },
+    {
+        "type": "text",
+        "text": "Upper control bar including Photo details: viewing photo detailed parameters. ",
+        "page_idx": 30,
+        "index": 260,
+        "bbox": [
+            79,
+            121.11197662353516,
+            326.3891296386719,
+            145.56805419921875
+        ],
+        "page_size": [
+            612.0,
+            792.0
+        ]
+    },
+    {
+        "type": "text",
+        "text": "Control bar will be hidden automatically if not operating for 3 seconds. ",
+        "page_idx": 30,
+        "index": 261,
+        "bbox": [
+            79,
+            160.61802673339844,
+            428.0235900878906,
+            171.90545654296875
+        ],
+        "page_size": [
+            612.0,
+            792.0
+        ]
+    },
+    {
+        "type": "text",
+        "text": "Partial zoom in or zoom out Spread two \ufb01ngers apart or pinch to zoom in or zoom out, you may also double tap to  zoom in, double tap again to zoom out. ",
+        "page_idx": 30,
+        "index": 262,
+        "bbox": [
+            79,
+            186.9553680419922,
+            508.3292236328125,
+            224.58013916015625
+        ],
+        "page_size": [
+            612.0,
+            792.0
+        ]
+    },
+    {
+        "type": "text",
+        "text": "Viewing next or previous photo Swipe your \ufb01nger to the left or right. ",
+        "page_idx": 30,
+        "index": 263,
+        "bbox": [
+            79,
+            239.63011169433594,
+            257.96923828125,
+            264.086181640625
+        ],
+        "page_size": [
+            612.0,
+            792.0
+        ]
+    },
+    {
+        "type": "text",
+        "text": "Hide Pictures Folder ",
+        "page_idx": 30,
+        "index": 264,
+        "bbox": [
+            79,
+            279.1361083984375,
+            189.54605102539062,
+            290.4235534667969
+        ],
+        "page_size": [
+            612.0,
+            792.0
+        ]
+    },
+    {
+        "type": "text",
+        "text": "If there is picture in a picture folder doesn't wants to be seen during browsing, you may  long press the folder and select \u201chide\u201d. To show hidden albums, get into settings-gallery- turn on \u201cshow hidden albums\u201d.  ",
+        "page_idx": 30,
+        "index": 265,
+        "bbox": [
+            79,
+            299.82977294921875,
+            518.80029296875,
+            337.4545593261719
+        ],
+        "page_size": [
+            612.0,
+            792.0
+        ]
+    },
+    {
+        "type": "text",
+        "text": "Browse the Web ",
+        "text_level": 1,
+        "page_idx": 31,
+        "index": 266,
+        "bbox": [
+            79,
+            54,
+            183,
+            68
+        ],
+        "page_size": [
+            612.0,
+            792.0
+        ]
+    },
+    {
+        "type": "image",
+        "page_idx": 31,
+        "img_path": "images/c7909470af34c700101a31bcab34f5bfd583440ddc639ddcb67818b0c94dff60.jpg",
+        "index": 267,
+        "bbox": [
+            210,
+            80,
+            401,
+            412
+        ],
+        "page_size": [
+            612.0,
+            792.0
+        ]
+    },
+    {
+        "type": "text",
+        "text": "Browser supports double tap or spread/pinch two \ufb01ngers to zoom webpage. Get into use- ful websites rapidly via website navigation. Multiple windows supported, swipe from edge of the screen to switch between tabs. Smart full screen, best \ufb01tted browsing area. Reading mode, eliminating all elements that might affect reading, restoring the most es- sential reading appeal. ",
+        "page_idx": 31,
+        "index": 268,
+        "bbox": [
+            79,
+            441.8633728027344,
+            525,
+            518.9942016601562
+        ],
+        "page_size": [
+            612.0,
+            792.0
+        ]
+    },
+    {
+        "type": "text",
+        "text": "Multi-Tasks ",
+        "text_level": 1,
+        "page_idx": 31,
+        "index": 269,
+        "bbox": [
+            79,
+            533,
+            153,
+            547
+        ],
+        "page_size": [
+            612.0,
+            792.0
+        ]
+    },
+    {
+        "type": "text",
+        "text": "Mi phones support running multi-tasks simultaneously, all you have to do is just tap \u201cmenu  button\u201d under unlock status and select the application you would like to switch. \u201cOne tap removal\u201d button is helping you to close all ongoing applications instantly, in order  to release memory space quickly. ",
+        "page_idx": 31,
+        "index": 270,
+        "bbox": [
+            79,
+            555.678466796875,
+            532,
+            606.4718627929688
+        ],
+        "page_size": [
+            612.0,
+            792.0
+        ]
+    },
+    {
+        "type": "text",
+        "text": "Add Widgets, Change the Wallpaper and Home Screen Thumbnail ",
+        "text_level": 1,
+        "page_idx": 31,
+        "index": 271,
+        "bbox": [
+            79,
+            620,
+            492,
+            635
+        ],
+        "page_size": [
+            612.0,
+            792.0
+        ]
+    },
+    {
+        "type": "text",
+        "text": "You may pinch or tap and hold \u201cmenu button\u201d to get into edit mode to add widgets, select  \u201cwidgets\u201d; Select \u201cmove apps\u201d in the menu to move in bulk, delete application on desktop, it supports  create new folder rapidly; Select \u201cwallpaper\u201d in the menu to change lock screen and wallpaper; ",
+        "page_idx": 31,
+        "index": 272,
+        "bbox": [
+            79,
+            643.1561279296875,
+            532,
+            707.1182250976562
+        ],
+        "page_size": [
+            612.0,
+            792.0
+        ]
+    },
+    {
+        "type": "text",
+        "text": "Pinch on desktop by using three \ufb01ngers to get into \u201cthumbnail mode\u201d, able to add, delete  and adjust screen sequence, setting a home screen is supported and able to jump into a  screen immediately. ",
+        "page_idx": 32,
+        "index": 273,
+        "bbox": [
+            79,
+            55.268592834472656,
+            523,
+            92.89337921142578
+        ],
+        "page_size": [
+            612.0,
+            792.0
+        ]
+    },
+    {
+        "type": "image",
+        "page_idx": 32,
+        "img_path": "images/8bfd0697fbf366a28211f072ef49e4bebe20cdfde5c000eb196ba754d8008ba2.jpg",
+        "index": 274,
+        "bbox": [
+            212,
+            137,
+            399,
+            471
+        ],
+        "page_size": [
+            612.0,
+            792.0
+        ]
+    },
+    {
+        "type": "text",
+        "text": "Using themes application to change the theme of system global area, supports customise  partially, including wallpaper, home screen, icons, lock screen, ringtone etc. Moreover,  there are online resources of constantly updated themes so it\u2019s much more easier to  change a theme. ",
+        "page_idx": 32,
+        "index": 275,
+        "bbox": [
+            79,
+            501.1224365234375,
+            529.0325927734375,
+            551.9159545898438
+        ],
+        "page_size": [
+            612.0,
+            792.0
+        ]
+    },
+    {
+        "type": "text",
+        "text": "System Tools ",
+        "text_level": 1,
+        "page_idx": 33,
+        "index": 276,
+        "bbox": [
+            79,
+            54,
+            165,
+            68
+        ],
+        "page_size": [
+            612.0,
+            792.0
+        ]
+    },
+    {
+        "type": "image",
+        "page_idx": 33,
+        "img_path": "images/0f93dcfe987f59dcad2657aaa814ece2506407579966ed1c2301b6dca1a24bed.jpg",
+        "index": 277,
+        "bbox": [
+            217,
+            81,
+            393,
+            391
+        ],
+        "page_size": [
+            612.0,
+            792.0
+        ]
+    },
+    {
+        "type": "text",
+        "text": "File Explorer ",
+        "text_level": 1,
+        "page_idx": 33,
+        "index": 278,
+        "bbox": [
+            79,
+            404,
+            154,
+            418
+        ],
+        "page_size": [
+            612.0,
+            792.0
+        ]
+    },
+    {
+        "type": "text",
+        "text": "Get to know the current usage of phone storage via \ufb01le explorer, it supports quick viewing  documents through category and managing documents based on routes. Furthermore,  there is FTP function that enables remote manage phone\u2019s document via WLAN from PC  ",
+        "page_idx": 33,
+        "index": 279,
+        "bbox": [
+            79,
+            425.8728332519531,
+            529,
+            463.4976501464844
+        ],
+        "page_size": [
+            612.0,
+            792.0
+        ]
+    },
+    {
+        "type": "text",
+        "text": "Security ",
+        "text_level": 1,
+        "page_idx": 33,
+        "index": 280,
+        "bbox": [
+            79,
+            482,
+            129,
+            495
+        ],
+        "page_size": [
+            612.0,
+            792.0
+        ]
+    },
+    {
+        "type": "text",
+        "text": "There is nothing to worry when using MIUI. Security is a part of the system, runs under  system level, more secure and stable. Integrating rubbish cleaner, block list, virus scan,  data usage monitor, battery utiliser, permission manager in one app, comprehensive pro- tection of phone safety and privacy.  ",
+        "page_idx": 33,
+        "index": 281,
+        "bbox": [
+            79,
+            503.0036926269531,
+            521.873046875,
+            553.7971801757812
+        ],
+        "page_size": [
+            612.0,
+            792.0
+        ]
+    },
+    {
+        "type": "text",
+        "text": "Backup ",
+        "text_level": 1,
+        "page_idx": 33,
+        "index": 282,
+        "bbox": [
+            79,
+            572,
+            125,
+            585
+        ],
+        "page_size": [
+            612.0,
+            792.0
+        ]
+    },
+    {
+        "type": "text",
+        "text": "It supports backup of contacts, call logs, messages, system settings etc., partly or fully  restored is selectable after backup done.  ",
+        "page_idx": 33,
+        "index": 283,
+        "bbox": [
+            79,
+            593.30322265625,
+            515,
+            617.7593383789062
+        ],
+        "page_size": [
+            612.0,
+            792.0
+        ]
+    },
+    {
+        "type": "text",
+        "text": "Updater ",
+        "text_level": 1,
+        "page_idx": 33,
+        "index": 284,
+        "bbox": [
+            79,
+            636,
+            126,
+            650
+        ],
+        "page_size": [
+            612.0,
+            792.0
+        ]
+    },
+    {
+        "type": "text",
+        "text": "Keeping MIUI the latest version, restore to a nearest historical version is supported.  ",
+        "page_idx": 33,
+        "index": 285,
+        "bbox": [
+            79,
+            657.265380859375,
+            498.8929138183594,
+            668.5527954101562
+        ],
+        "page_size": [
+            612.0,
+            792.0
+        ]
+    },
+    {
+        "type": "text",
+        "text": "Other Util is at ions ",
+        "text_level": 1,
+        "page_idx": 34,
+        "index": 286,
+        "bbox": [
+            79,
+            54,
+            190,
+            68
+        ],
+        "page_size": [
+            612.0,
+            792.0
+        ]
+    },
+    {
+        "type": "text",
+        "text": "Clock ",
+        "text_level": 1,
+        "page_idx": 34,
+        "index": 287,
+        "bbox": [
+            79,
+            88,
+            114,
+            101
+        ],
+        "page_size": [
+            612.0,
+            792.0
+        ]
+    },
+    {
+        "type": "text",
+        "text": "Clock is a great helper of reminding the time for you, it supports repetition reminder, cus- tom tag. ",
+        "page_idx": 34,
+        "index": 288,
+        "bbox": [
+            79,
+            108.8838882446289,
+            520.9324340820312,
+            133.34002685546875
+        ],
+        "page_size": [
+            612.0,
+            792.0
+        ]
+    },
+    {
+        "type": "text",
+        "text": "Weather ",
+        "text_level": 1,
+        "page_idx": 34,
+        "index": 289,
+        "bbox": [
+            79,
+            151,
+            129,
+            165
+        ],
+        "page_size": [
+            612.0,
+            792.0
+        ]
+    },
+    {
+        "type": "text",
+        "text": "Weather forecast of the next three days, real time display of weather condition, reminder of  sudden weather, family weather, quick share of weather forecast to family is supported.  ",
+        "page_idx": 34,
+        "index": 290,
+        "bbox": [
+            79,
+            172.84605407714844,
+            535,
+            197.30218505859375
+        ],
+        "page_size": [
+            612.0,
+            792.0
+        ]
+    },
+    {
+        "type": "text",
+        "text": "Notes ",
+        "text_level": 1,
+        "page_idx": 34,
+        "index": 291,
+        "bbox": [
+            79,
+            216,
+            114,
+            229
+        ],
+        "page_size": [
+            612.0,
+            792.0
+        ]
+    },
+    {
+        "type": "text",
+        "text": "Notes helps you to take down text messages fast and sharing via email or other ap- proaches, it supports synchronisation with Google task.  ",
+        "page_idx": 34,
+        "index": 292,
+        "bbox": [
+            79,
+            236.80821228027344,
+            496.4763488769531,
+            261.26434326171875
+        ],
+        "page_size": [
+            612.0,
+            792.0
+        ]
+    },
+    {
+        "type": "text",
+        "text": "Calendar ",
+        "text_level": 1,
+        "page_idx": 34,
+        "index": 293,
+        "bbox": [
+            79,
+            280,
+            133,
+            292
+        ],
+        "page_size": [
+            612.0,
+            792.0
+        ]
+    },
+    {
+        "type": "text",
+        "text": "Allow you to view date, festival and holidays. ",
+        "page_idx": 34,
+        "index": 294,
+        "bbox": [
+            79,
+            300.7703857421875,
+            302.5274963378906,
+            312.0578308105469
+        ],
+        "page_size": [
+            612.0,
+            792.0
+        ]
+    },
+    {
+        "type": "text",
+        "text": "Flashlight ",
+        "text_level": 1,
+        "page_idx": 34,
+        "index": 295,
+        "bbox": [
+            79,
+            330,
+            139,
+            344
+        ],
+        "page_size": [
+            612.0,
+            792.0
+        ]
+    },
+    {
+        "type": "text",
+        "text": "Flashlight application can be used quickly by long pressing \u201cmenu button\u201d after lighting up  the screen, it can also be used via the not i cation bar after unlocked the screen.  ",
+        "page_idx": 34,
+        "index": 296,
+        "bbox": [
+            79,
+            351.5638732910156,
+            529,
+            376.0199890136719
+        ],
+        "page_size": [
+            612.0,
+            792.0
+        ]
+    },
+    {
+        "type": "text",
+        "text": "Radio ",
+        "text_level": 1,
+        "page_idx": 34,
+        "index": 297,
+        "bbox": [
+            79,
+            394,
+            115,
+            407
+        ],
+        "page_size": [
+            612.0,
+            792.0
+        ]
+    },
+    {
+        "type": "text",
+        "text": "Radio supports automatic search for radio stations, adding a radio station to favourite and  loudspeaker.  ",
+        "page_idx": 34,
+        "index": 298,
+        "bbox": [
+            79,
+            415.5260314941406,
+            529,
+            439.9821472167969
+        ],
+        "page_size": [
+            612.0,
+            792.0
+        ]
+    },
+    {
+        "type": "text",
+        "text": "Recorder ",
+        "text_level": 1,
+        "page_idx": 34,
+        "index": 299,
+        "bbox": [
+            79,
+            459,
+            134,
+            471
+        ],
+        "page_size": [
+            612.0,
+            792.0
+        ]
+    },
+    {
+        "type": "text",
+        "text": "Recorder helps you to quick save voice notes, it may records uninterrupted ly up to 7 days.  ",
+        "page_idx": 34,
+        "index": 300,
+        "bbox": [
+            79,
+            479.4881896972656,
+            535,
+            490.775634765625
+        ],
+        "page_size": [
+            612.0,
+            792.0
+        ]
+    },
+    {
+        "type": "text",
+        "text": "Compass ",
+        "text_level": 1,
+        "page_idx": 34,
+        "index": 301,
+        "bbox": [
+            79,
+            510,
+            135,
+            522
+        ],
+        "page_size": [
+            612.0,
+            792.0
+        ]
+    },
+    {
+        "type": "text",
+        "text": "Compass helps you to \ufb01nd direction rapidly. ",
+        "page_idx": 34,
+        "index": 302,
+        "bbox": [
+            79,
+            530.2816772460938,
+            297.2980041503906,
+            541.569091796875
+        ],
+        "page_size": [
+            612.0,
+            792.0
+        ]
+    },
+    {
+        "type": "text",
+        "text": "Hotline service ",
+        "text_level": 1,
+        "page_idx": 35,
+        "index": 303,
+        "bbox": [
+            79,
+            55,
+            168,
+            69
+        ],
+        "page_size": [
+            612.0,
+            792.0
+        ]
+    },
+    {
+        "type": "text",
+        "text": "Please call customer service hotline as below if customer service is needed: Singapore:   $+65$   6761 6088 Malaysia: 1 800 281 182 / 015 4840 7777 India: 1800 103 6286 Indonesia: 0800 1 401558 Hong Kong: 3001 1888 Taiwan: 02 2192 1023 ",
+        "page_idx": 35,
+        "index": 304,
+        "bbox": [
+            79,
+            75.96219635009766,
+            459.3552551269531,
+            166.26171875
+        ],
+        "page_size": [
+            612.0,
+            792.0
+        ]
+    },
+    {
+        "type": "text",
+        "text": "Online support ",
+        "text_level": 1,
+        "page_idx": 35,
+        "index": 305,
+        "bbox": [
+            78,
+            185,
+            168,
+            199
+        ],
+        "page_size": [
+            612.0,
+            792.0
+        ]
+    },
+    {
+        "type": "text",
+        "text": "Online chatting, get to know various customer service details in real time, please visit links  as below for more tips of using Xiaomi. Singapore: http://www.mi.com/sg/service/online/ Malaysia: http://www.mi.com/my/service/online/ India: http://www.mi.com/in/service/online/ Indonesia: http://www.mi.com/id/service/online/ Philippines: http://www.mi.com/ph/service/online/ Hong Kong: http://www.mi.com/hk/service/online/ Taiwan: http://www.mi.com/tw/service/online/ ",
+        "page_idx": 35,
+        "index": 306,
+        "bbox": [
+            79,
+            205.7677459716797,
+            532,
+            322.4046325683594
+        ],
+        "page_size": [
+            612.0,
+            792.0
+        ]
+    },
+    {
+        "type": "text",
+        "text": "Learn more ",
+        "text_level": 1,
+        "page_idx": 35,
+        "index": 307,
+        "bbox": [
+            79,
+            354,
+            148,
+            367
+        ],
+        "page_size": [
+            612.0,
+            792.0
+        ]
+    },
+    {
+        "type": "text",
+        "text": "For more information pertaining to Xiaomi and splendid original accessories and products,  please visit our of\ufb01cial website: United States:  http://www.mi.com/en/ Europe: http://www.mi.com/en/ Singapore: www.mi.com/sg Malaysia: www.mi.com/my India: www.mi.com/in Indonesia: www.mi.com/id Philippines: www.mi.com/ph Hong Kong: www.mi.com/hk Taiwan: www.mi.com/tw ",
+        "page_idx": 35,
+        "index": 308,
+        "bbox": [
+            79,
+            375.079345703125,
+            532,
+            518.0536499023438
+        ],
+        "page_size": [
+            612.0,
+            792.0
+        ]
+    },
+    {
+        "type": "text",
+        "text": "Feel free to join the base camp of MIUI, your opinions help us shape the future of MIUI. en.miui.com ",
+        "page_idx": 35,
+        "index": 309,
+        "bbox": [
+            79,
+            533.103515625,
+            514.5936889648438,
+            557.5596313476562
+        ],
+        "page_size": [
+            612.0,
+            792.0
+        ]
+    },
+    {
+        "type": "text",
+        "text": "http://www.mi.com  is the only of\ufb01cial website of Xiaomi Inc. mi.com domain is under the  protection of PRC law. ",
+        "page_idx": 36,
+        "index": 310,
+        "bbox": [
+            78,
+            101.35892486572266,
+            518.3013916015625,
+            125.81507110595703
+        ],
+        "page_size": [
+            612.0,
+            792.0
+        ]
+    },
+    {
+        "type": "text",
+        "text": "                                                   and  MIUI etc. are trademarks of Xiaomi Inc. MIUI is the Mi smart phone built in operation system. All rights reserved by Xiaomi Inc. ",
+        "page_idx": 36,
+        "index": 311,
+        "bbox": [
+            78,
+            140.86497497558594,
+            509.5222473144531,
+            178.48980712890625
+        ],
+        "page_size": [
+            612.0,
+            792.0
+        ]
+    },
+    {
+        "type": "text",
+        "text": "This user guide is applicable to following Models :  ",
+        "page_idx": 36,
+        "index": 312,
+        "bbox": [
+            78,
+            201.83242797851562,
+            333.2523193359375,
+            214.98228454589844
+        ],
+        "page_size": [
+            612.0,
+            792.0
+        ]
+    },
+    {
+        "type": "text",
+        "text": "2013023 / 2013029 / 2013062 / 2013121 / 2014715 / 2014817 / 2014818 / 2014819  2014215 / 2014817 / 2015015 / 2015011 / 2015051 / 2015105 / 2015816 / 2015116  2015161 / 2016001 / 2016002 / 2016031 / 2016032 / 2016037  ",
+        "page_idx": 36,
+        "index": 313,
+        "bbox": [
+            78,
+            235.69473266601562,
+            503,
+            283.6475830078125
+        ],
+        "page_size": [
+            612.0,
+            792.0
+        ]
+    }
+]

@@ -1,0 +1,63 @@
+Sample path:  /Users/aehus/Downloads/pipline/output/aipqa/SG-AIP_validated_sample200.jsonl
+Results path: output/aipqa/retrieval_only_gemini-flash-latest_top20.jsonl
+Loaded 200 samples, 200 results
+
+============================================================
+OVERALL RETRIEVAL METRICS
+============================================================
+Gold evidence items: 591
+Found in retrieved:  242
+Total retrieved:     3874
+Precision:           6.2%
+Recall:              40.9%
+F1:                  10.8%
+
+============================================================
+METRICS BY EVIDENCE TYPE
+============================================================
+  type             P       R      F1  found/gold  retr
+  image         7.6%   10.6%    8.9%   20/188       262
+  text          6.1%   55.1%   11.1%  222/403       3612
+
+============================================================
+METRICS BY QUESTION TYPE
+============================================================
+  type                            P       R      F1
+  Analytical                   6.5%   37.1%   11.1%
+  Application-based            6.2%   47.6%   11.0%
+  Comparative                  7.2%   45.8%   12.5%
+  Descriptive                  5.1%   38.5%    9.0%
+  Inferential                  6.7%   50.0%   11.8%
+  Interpretative               0.0%    0.0%    0.0%
+  Procedural                   6.8%   50.0%   12.0%
+
+============================================================
+LOW-RECALL QUESTIONS (183 of 200 with recall < 100%)
+============================================================
+  q_id= 511  P=0%  R=0%  F1=0%  (0/2)  [Application-based]  What ATIS frequency is used for Singapore/Seletar operations?
+  q_id= 196  P=0%  R=0%  F1=0%  (0/2)  [Descriptive]  What is the required slope for the inner approach surface?
+  q_id= 936  P=0%  R=0%  F1=0%  (0/3)  [Descriptive]  What is the required minimum altitude at the BEQOP waypoint?
+  q_id= 332  P=0%  R=0%  F1=0%  (0/2)  [Descriptive]  What is the minimum rate of climb (fpm) at 150 knots ground speed for a 3.3% gra
+  q_id= 324  P=0%  R=0%  F1=0%  (0/2)  [Descriptive]  What is the required V/V (fpm) for a 5% climb gradient at 200 knots ground speed
+  q_id= 553  P=0%  R=0%  F1=0%  (0/2)  [Comparative]  What regulatory requirement mandates minimum thrust on the Changi East Cargo Apr
+  q_id= 957  P=0%  R=0%  F1=0%  (0/2)  [Descriptive]  What is the minimum safe altitude within 11 NM on the 100° radial from TEKONG DV
+  q_id=  94  P=0%  R=0%  F1=0%  (0/3)  [Comparative]  How does the airspace structure differ for ATS units providing services in the T
+  q_id= 475  P=0%  R=0%  F1=0%  (0/3)  [Comparative]  How do the visual approach requirements differ for aircraft landing on RWY 20C/R
+  q_id= 945  P=0%  R=0%  F1=0%  (0/3)  [Descriptive]  What is the minimum sector altitude within 11 NM on the 100 degree radial from t
+  q_id= 339  P=0%  R=0%  F1=0%  (0/3)  [Analytical]  What is the minimum altitude at the AKOMA waypoint?
+  q_id= 741  P=0%  R=0%  F1=0%  (0/2)  [Comparative]  What is the required separation between the Centre-Line Profile and the Deviatio
+  q_id= 340  P=0%  R=0%  F1=0%  (0/2)  [Comparative]  How do the climb gradient requirements differ between 6% V/V and 3.3% V/V at 250
+  q_id= 457  P=0%  R=0%  F1=0%  (0/4)  [Analytical]  What is the minimum altitude restriction at the ERVOT waypoint for both SAMKO an
+  q_id= 837  P=0%  R=0%  F1=0%  (0/2)  [Comparative]  How does the minimum obstacle clearance altitude for the 3.3% V/V climb compare 
+  q_id= 438  P=0%  R=0%  F1=0%  (0/2)  [Descriptive]  What is the maximum speed permitted during the initial segment of the ILS approa
+  q_id=1027  P=0%  R=0%  F1=0%  (0/2)  [Descriptive]  What warning applies to RWY excursions near Taxiway E3?
+  q_id= 230  P=0%  R=0%  F1=0%  (0/2)  [Descriptive]  What is the required minimum radar separation distance from TEKONG for aircraft 
+  q_id= 797  P=0%  R=0%  F1=0%  (0/3)  [Analytical]  What is the required obstacle clearance altitude for the initial segment up to 7
+  q_id= 946  P=0%  R=0%  F1=0%  (0/2)  [Analytical]  What is the maximum indicated airspeed (IAS) for crossing the GUMPU waypoint?
+  ... and 163 more
+
+============================================================
+QUESTION-LEVEL SUMMARY
+============================================================
+  Questions with 100% recall: 17/200
+  Questions with   0% recall: 55/200

@@ -1,0 +1,157 @@
+[
+    {
+        "img_path": "testdata/mi_phone/images/3997f1ff2a40dfdf6a171db2d9142a8fabba9463e0239c1e99d7b2475145595b.jpg",
+        "path2": "testdata/mi_phone/new_images/mi_phone_image0.jpg",
+        "layout": 22
+    },
+    {
+        "img_path": "testdata/mi_phone/images/31efc295fe6e1b5d57d37a937343665445f1081eb77987b6e17c8ce634993ae3.jpg",
+        "path2": "testdata/mi_phone/new_images/mi_phone_image1.jpg",
+        "layout": 23
+    },
+    {
+        "img_path": "testdata/mi_phone/images/ddb3403c832c3f8729093cb8318d1f470597c8761c7c292e650fee84ab7306c8.jpg",
+        "path2": "testdata/mi_phone/new_images/mi_phone_image2.jpg",
+        "layout": 30
+    },
+    {
+        "img_path": "testdata/mi_phone/images/800313204f291a2236f54bbff618c36eeca43a155ba924bf8b5df8fb01024587.jpg",
+        "path2": "testdata/mi_phone/new_images/mi_phone_image3.jpg",
+        "layout": 32
+    },
+    {
+        "img_path": "testdata/mi_phone/images/8a186734983021b7dfe1c71c8e07425b9a47b5bd74ae9ffa8920e17e9e26378d.jpg",
+        "path2": "testdata/mi_phone/new_images/mi_phone_image4.jpg",
+        "layout": 34
+    },
+    {
+        "img_path": "testdata/mi_phone/images/3c51115b12f32f2406dee88d2be0c27c3e49b459792d143946f9093892768a19.jpg",
+        "path2": "testdata/mi_phone/new_images/mi_phone_image5.jpg",
+        "layout": 36
+    },
+    {
+        "img_path": "testdata/mi_phone/images/8734fb3da67083c227768fc37476cd03ab0349a2b240c8eac4c8ec3adb88d75f.jpg",
+        "path2": "testdata/mi_phone/new_images/mi_phone_image6.jpg",
+        "layout": 38
+    },
+    {
+        "img_path": "testdata/mi_phone/images/18243467b0251399c2cf4681c5b7db716f2e027ef13bbefe5c07fe4998909ac6.jpg",
+        "path2": "testdata/mi_phone/new_images/mi_phone_image7.jpg",
+        "layout": 40
+    },
+    {
+        "img_path": "testdata/mi_phone/images/82213bf196e3733b25c5cefaf1ed6fdeb3ae99bf2cb13ec31b964b2e34beefd6.jpg",
+        "path2": "testdata/mi_phone/new_images/mi_phone_image8.jpg",
+        "layout": 50
+    },
+    {
+        "img_path": "testdata/mi_phone/images/986558297e6f3b2f4c0875a3b86fafcf5e8893fb18c998369d80b93568b3c331.jpg",
+        "path2": "testdata/mi_phone/new_images/mi_phone_image9.jpg",
+        "layout": 52
+    },
+    {
+        "img_path": "testdata/mi_phone/images/a5c0806d76299e4f01ae8b0834071661730becc80b4b84b973ecbaf5c6b3eb8d.jpg",
+        "path2": "testdata/mi_phone/new_images/mi_phone_image10.jpg",
+        "layout": 58
+    },
+    {
+        "img_path": "testdata/mi_phone/images/ffe9f65bfc9b56c66b76c6c2278eb89222f0cbd66374e0bfc2e0fca35b1484c2.jpg",
+        "path2": "testdata/mi_phone/new_images/mi_phone_image11.jpg",
+        "layout": 60
+    },
+    {
+        "img_path": "testdata/mi_phone/images/a8ed084f109123e88f18a0173b5bc2e5169e9da19858d01714fbfaa58f8b4d71.jpg",
+        "path2": "testdata/mi_phone/new_images/mi_phone_image12.jpg",
+        "layout": 62
+    },
+    {
+        "img_path": "testdata/mi_phone/images/9f201f8d889fe354035be6ae6dc1c191e9cb6bda0c0435a8ae509338f5559115.jpg",
+        "path2": "testdata/mi_phone/new_images/mi_phone_image13.jpg",
+        "layout": 71
+    },
+    {
+        "img_path": "testdata/mi_phone/images/2df76e9cd06c066570461224ace7c53c513ed753834ed1df5ad4d0fc9b1e33a0.jpg",
+        "path2": "testdata/mi_phone/new_images/mi_phone_image14.jpg",
+        "layout": 78
+    },
+    {
+        "img_path": "testdata/mi_phone/images/c2242c84ee6b84795d00c2aaf9697845267daab66245970f56c28d48b8161500.jpg",
+        "path2": "testdata/mi_phone/new_images/mi_phone_image15.jpg",
+        "layout": 90
+    },
+    {
+        "img_path": "testdata/mi_phone/images/b79ec53e809722d1900d1efbc21d276a5922c32a25630a5a08b40947ecbb26f2.jpg",
+        "path2": "testdata/mi_phone/new_images/mi_phone_image16.jpg",
+        "layout": 91
+    },
+    {
+        "img_path": "testdata/mi_phone/images/87c74a2567622ac2d31afa0b1cc6c2a9a0b5d42a2c32795374f40f301be1add2.jpg",
+        "path2": "testdata/mi_phone/new_images/mi_phone_image17.jpg",
+        "layout": 108
+    },
+    {
+        "img_path": "testdata/mi_phone/images/29f5c975266119c5b2fb95303b1dfeab8042c01fcc4a725fcd0f5dc981ae9dbc.jpg",
+        "path2": "testdata/mi_phone/new_images/mi_phone_image18.jpg",
+        "layout": 114
+    },
+    {
+        "img_path": "testdata/mi_phone/images/7ea48e5948796feb797c2a754d3ee8f1ce932f12e5c12ecb1afa67dbadeb2217.jpg",
+        "path2": "testdata/mi_phone/new_images/mi_phone_image19.jpg",
+        "layout": 121
+    },
+    {
+        "img_path": "testdata/mi_phone/images/afc2336d16b6ae5d6e6f13ec562f7303d727b5d629eab2a983426287f5ef8ffb.jpg",
+        "path2": "testdata/mi_phone/new_images/mi_phone_image20.jpg",
+        "layout": 125
+    },
+    {
+        "img_path": "testdata/mi_phone/images/a2a666d8de14d02f18dbd3cadfcb3be8c966b3189a27a4d287c5f8f67306f769.jpg",
+        "path2": "testdata/mi_phone/new_images/mi_phone_image21.jpg",
+        "layout": 139
+    },
+    {
+        "img_path": "testdata/mi_phone/images/8cc365e6fdee85aaa25e85050cf7536e1b27671d8bc3c60ed473c0f016f978c1.jpg",
+        "path2": "testdata/mi_phone/new_images/mi_phone_image22.jpg",
+        "layout": 167
+    },
+    {
+        "img_path": "testdata/mi_phone/images/71092dcbd747b224d23a6f3a7569d4a0dbfbc482d52c6019c452cba16886d8e1.jpg",
+        "path2": "testdata/mi_phone/new_images/mi_phone_image23.jpg",
+        "layout": 174
+    },
+    {
+        "img_path": "testdata/mi_phone/images/80ff6519eab8656e1a0b165ab5878eaf02462ca7dbfa711cb292b0e895668b03.jpg",
+        "path2": "testdata/mi_phone/new_images/mi_phone_image24.jpg",
+        "layout": 199
+    },
+    {
+        "img_path": "testdata/mi_phone/images/115d60727d5f4bff45a69478098d2db5b25dcaae69049de97a017d841bfed457.jpg",
+        "path2": "testdata/mi_phone/new_images/mi_phone_image25.jpg",
+        "layout": 228
+    },
+    {
+        "img_path": "testdata/mi_phone/images/2045f823dde6176cc63c354469e1a50844634f9f6d8e907105541d99226c240c.jpg",
+        "path2": "testdata/mi_phone/new_images/mi_phone_image26.jpg",
+        "layout": 243
+    },
+    {
+        "img_path": "testdata/mi_phone/images/2395741bf5f8bd4a8ecd24b6c8b88fd32b544477eaec689b90c035f86591d12f.jpg",
+        "path2": "testdata/mi_phone/new_images/mi_phone_image27.jpg",
+        "layout": 251
+    },
+    {
+        "img_path": "testdata/mi_phone/images/c7909470af34c700101a31bcab34f5bfd583440ddc639ddcb67818b0c94dff60.jpg",
+        "path2": "testdata/mi_phone/new_images/mi_phone_image28.jpg",
+        "layout": 266
+    },
+    {
+        "img_path": "testdata/mi_phone/images/8bfd0697fbf366a28211f072ef49e4bebe20cdfde5c000eb196ba754d8008ba2.jpg",
+        "path2": "testdata/mi_phone/new_images/mi_phone_image29.jpg",
+        "layout": 273
+    },
+    {
+        "img_path": "testdata/mi_phone/images/0f93dcfe987f59dcad2657aaa814ece2506407579966ed1c2301b6dca1a24bed.jpg",
+        "path2": "testdata/mi_phone/new_images/mi_phone_image30.jpg",
+        "layout": 276
+    }
+]

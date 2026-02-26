@@ -1,0 +1,63 @@
+Sample path:  /Users/aehus/Downloads/pipline/output/aipqa/SG-AIP_validated_sample200.jsonl
+Results path: output/aipqa/retrieval_only_gemini-2.5-flash-lite_top10.jsonl
+Loaded 200 samples, 200 results
+
+============================================================
+OVERALL RETRIEVAL METRICS
+============================================================
+Gold evidence items: 591
+Found in retrieved:  219
+Total retrieved:     1898
+Precision:           11.5%
+Recall:              37.1%
+F1:                  17.6%
+
+============================================================
+METRICS BY EVIDENCE TYPE
+============================================================
+  type             P       R      F1  found/gold  retr
+  image        11.1%   11.7%   11.4%   22/188       198
+  text         11.6%   48.9%   18.7%  197/403       1700
+
+============================================================
+METRICS BY QUESTION TYPE
+============================================================
+  type                            P       R      F1
+  Analytical                  11.9%   31.7%   17.3%
+  Application-based           11.4%   42.9%   18.0%
+  Comparative                 12.8%   40.4%   19.5%
+  Descriptive                 10.0%   37.9%   15.9%
+  Inferential                 13.3%   50.0%   21.1%
+  Interpretative               0.0%    0.0%    0.0%
+  Procedural                  12.7%   46.7%   20.0%
+
+============================================================
+LOW-RECALL QUESTIONS (184 of 200 with recall < 100%)
+============================================================
+  q_id= 511  P=0%  R=0%  F1=0%  (0/2)  [Application-based]  What ATIS frequency is used for Singapore/Seletar operations?
+  q_id= 215  P=0%  R=0%  F1=0%  (0/4)  [Analytical]  What is the required climb gradient for 100 knots ground speed?
+  q_id= 196  P=0%  R=0%  F1=0%  (0/2)  [Descriptive]  What is the required slope for the inner approach surface?
+  q_id= 486  P=0%  R=0%  F1=0%  (0/2)  [Comparative]  What is the required bearing strength for taxiways?
+  q_id= 936  P=0%  R=0%  F1=0%  (0/3)  [Descriptive]  What is the required minimum altitude at the BEQOP waypoint?
+  q_id= 332  P=0%  R=0%  F1=0%  (0/2)  [Descriptive]  What is the minimum rate of climb (fpm) at 150 knots ground speed for a 3.3% gra
+  q_id= 553  P=0%  R=0%  F1=0%  (0/2)  [Comparative]  What regulatory requirement mandates minimum thrust on the Changi East Cargo Apr
+  q_id= 166  P=0%  R=0%  F1=0%  (0/2)  [Descriptive]  What is the maintenance schedule for the SINJON DVOR/DME?
+  q_id=  94  P=0%  R=0%  F1=0%  (0/3)  [Comparative]  How does the airspace structure differ for ATS units providing services in the T
+  q_id= 475  P=0%  R=0%  F1=0%  (0/3)  [Comparative]  How do the visual approach requirements differ for aircraft landing on RWY 20C/R
+  q_id= 945  P=0%  R=0%  F1=0%  (0/3)  [Descriptive]  What is the minimum sector altitude within 11 NM on the 100 degree radial from t
+  q_id= 339  P=0%  R=0%  F1=0%  (0/3)  [Analytical]  What is the minimum altitude at the AKOMA waypoint?
+  q_id= 741  P=0%  R=0%  F1=0%  (0/2)  [Comparative]  What is the required separation between the Centre-Line Profile and the Deviatio
+  q_id= 340  P=0%  R=0%  F1=0%  (0/2)  [Comparative]  How do the climb gradient requirements differ between 6% V/V and 3.3% V/V at 250
+  q_id= 963  P=0%  R=0%  F1=0%  (0/2)  [Descriptive]  What is the minimum altitude within 11 NM of TEKONG DVOR?
+  q_id= 457  P=0%  R=0%  F1=0%  (0/4)  [Analytical]  What is the minimum altitude restriction at the ERVOT waypoint for both SAMKO an
+  q_id= 115  P=0%  R=0%  F1=0%  (0/3)  [Comparative]  Compare the radio frequencies for Singapore Approach Control Departures versus A
+  q_id= 837  P=0%  R=0%  F1=0%  (0/2)  [Comparative]  How does the minimum obstacle clearance altitude for the 3.3% V/V climb compare 
+  q_id= 438  P=0%  R=0%  F1=0%  (0/2)  [Descriptive]  What is the maximum speed permitted during the initial segment of the ILS approa
+  q_id= 826  P=0%  R=0%  F1=0%  (0/2)  [Comparative]  How do the required minimum climb gradients differ for 75 knots versus 300 knots
+  ... and 164 more
+
+============================================================
+QUESTION-LEVEL SUMMARY
+============================================================
+  Questions with 100% recall: 16/200
+  Questions with   0% recall: 60/200

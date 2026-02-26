@@ -1,0 +1,31 @@
+Error Log Created: 2026-02-03 11:08:28
+================================================================================
+
+Time: 2026-02-03 11:13:27
+Document: SG-AIP
+Question ID: 126
+Error Type: ERROR
+Message: Invalid control character at: line 1 column 689 (char 688) (Attempt 1)
+--------------------------------------------------------------------------------
+
+Time: 2026-02-03 11:13:36
+Document: SG-AIP
+Question ID: 126
+Error Type: ERROR
+Message: Invalid control character at: line 6 column 646 (char 711) (Attempt 2)
+--------------------------------------------------------------------------------
+
+Time: 2026-02-03 11:13:45
+Document: SG-AIP
+Question ID: 126
+Error Type: ERROR
+Message: Invalid control character at: line 4 column 646 (char 695) (Attempt 3)
+--------------------------------------------------------------------------------
+
+Time: 2026-02-03 11:13:46
+Document: SG-AIP
+Question ID: 126
+Error Type: FAILED
+Message: Failed to process after 3 attempts (Attempt 3)
+--------------------------------------------------------------------------------
+

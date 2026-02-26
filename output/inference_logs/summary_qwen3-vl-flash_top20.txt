@@ -1,0 +1,1 @@
+internvl3-5-1b                  Fl=2.67  CQ=0.42  TI=0.00  RL=1.17  Fa=0.50  Avg=0.95

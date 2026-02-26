@@ -1,0 +1,59 @@
+Error Log Created: 2025-04-07 23:09:21
+================================================================================
+
+Time: 2025-04-07 23:09:59
+Document: mi_phone
+Question ID: 6
+Error Type: ERROR
+Message: No text passages found for document mi_phone (Attempt 1)
+--------------------------------------------------------------------------------
+
+Time: 2025-04-07 23:10:00
+Document: mi_phone
+Question ID: 6
+Error Type: ERROR
+Message: No text passages found for document mi_phone (Attempt 2)
+--------------------------------------------------------------------------------
+
+Time: 2025-04-07 23:10:01
+Document: mi_phone
+Question ID: 6
+Error Type: ERROR
+Message: No text passages found for document mi_phone (Attempt 3)
+--------------------------------------------------------------------------------
+
+Time: 2025-04-07 23:10:02
+Document: mi_phone
+Question ID: 6
+Error Type: FAILED
+Message: Failed to process after 3 attempts (Attempt 3)
+--------------------------------------------------------------------------------
+
+Time: 2025-04-07 23:10:16
+Document: mi_phone
+Question ID: 9
+Error Type: ERROR
+Message: No text passages found for document mi_phone (Attempt 1)
+--------------------------------------------------------------------------------
+
+Time: 2025-04-07 23:10:17
+Document: mi_phone
+Question ID: 9
+Error Type: ERROR
+Message: No text passages found for document mi_phone (Attempt 2)
+--------------------------------------------------------------------------------
+
+Time: 2025-04-07 23:10:18
+Document: mi_phone
+Question ID: 9
+Error Type: ERROR
+Message: No text passages found for document mi_phone (Attempt 3)
+--------------------------------------------------------------------------------
+
+Time: 2025-04-07 23:10:19
+Document: mi_phone
+Question ID: 9
+Error Type: FAILED
+Message: Failed to process after 3 attempts (Attempt 3)
+--------------------------------------------------------------------------------
+

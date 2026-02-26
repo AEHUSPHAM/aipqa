@@ -1,0 +1,17 @@
+# Large vector store files
+**/default__vector_store.json
+
+# Large PDF files (>100MB)
+SG-AIP.pdf
+SG-AIP.pdf_origin.pdf
+test/SG-AIP/hybrid_auto/SG-AIP_layout.pdf
+test/SG-AIP/hybrid_auto/SG-AIP_origin.pdf
+
+# Python cache
+__pycache__/
+*.pyc
+*.pyo
+
+# IDE
+.idea/
+.DS_Store

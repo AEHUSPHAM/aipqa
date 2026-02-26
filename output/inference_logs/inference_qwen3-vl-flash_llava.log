@@ -1,0 +1,23 @@
+`torch_dtype` is deprecated! Use `dtype` instead!
+Using a slow image processor as `use_fast` is unset and a slow processor was saved with this model. `use_fast=True` will be the default behavior in v4.52, even if the model was saved with a slow processor. This will result in minor differences in outputs. You'll still be able to use a slow processor with `use_fast=False`.
+Config:
+  DATA_PATH:        /Users/aehus/Downloads/pipline/description/SG-AIP_content_list_qwen3-vl-flash.json
+  IMAGES_DIR:       /Users/aehus/Downloads/pipline/test/SG-AIP/hybrid_auto
+  STORAGE_DIR:      /Users/aehus/Downloads/pipline/aip_storage_qwen3-vl-flash
+  SAMPLE_PATH:      /Users/aehus/Downloads/pipline/output/aipqa/SG-AIP_validated_sample200.jsonl
+  OUTPUT_PATH:      /Users/aehus/Downloads/pipline/output/aipqa/AIPQA_results200_qwen3-vl-flash_llava.jsonl
+  INFERENCE_MODEL:  llava
+
+Loading index from storage...
+Loading llava-hf/llava-onevision-qwen2-0.5b-ov-hf on mps...
+Inference provider: LLAVA  model: llava-hf/llava-onevision-qwen2-0.5b-ov-hf
+Loaded 200 samples from /Users/aehus/Downloads/pipline/output/aipqa/SG-AIP_validated_sample200.jsonl
+
+Using standard retrieval with top_k=20
+Running inference on 200 samples...
+
+RAG inference:   0%|          | 0/200 [00:00<?, ?it/s]Setting `pad_token_id` to `eos_token_id`:151645 for open-end generation.
+RAG inference:   0%|          | 1/200 [00:02<08:05,  2.44s/it]Setting `pad_token_id` to `eos_token_id`:151645 for open-end generation.
+RAG inference:   1%|          | 2/200 [00:44<1:24:10, 25.51s/it]Token indices sequence length is longer than the specified maximum sequence length for this model (56853 > 32768). Running this sequence through the model will result in indexing errors
+Setting `pad_token_id` to `eos_token_id`:151645 for open-end generation.
+RAG inference:   2%|▏         | 3/200 [01:39<2:09:16, 39.37s/it]Setting `pad_token_id` to `eos_token_id`:151645 for open-end generation.

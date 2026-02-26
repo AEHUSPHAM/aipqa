@@ -1,0 +1,1527 @@
+[
+    {
+        "type": "text",
+        "text": "Corpus Creation for Sentiment Analysis in Code-Mixed Tamil-English Text ",
+        "text_level": 1,
+        "page_idx": 0,
+        "index": 0,
+        "bbox": [
+            64,
+            86,
+            527,
+            105
+        ],
+        "page_size": [
+            595.2760009765625,
+            841.8900146484375
+        ]
+    },
+    {
+        "type": "text",
+        "text": "Bharathi Raja Chakravarthi 1 ,Vigneshwaran Muralidaran 2 , Ruba Priyadharshini 3 , John P. McCrae 1 ",
+        "page_idx": 0,
+        "index": 1,
+        "bbox": [
+            143.68499755859375,
+            121.06805419921875,
+            448.1888122558594,
+            150.56976318359375
+        ],
+        "page_size": [
+            595.2760009765625,
+            841.8900146484375
+        ]
+    },
+    {
+        "type": "text",
+        "text": "1 Insight SFI Research Centre for Data Analytics, Data Science Institute, National University of Ireland Galway,  { bharathi.raja, john.mccrae } @insight-ce re.org 2 School of English, Communication and Philosophy, Cardiff University, muralidaranV@cardiff.ac.uk 3 Saraswathi Narayanan College, Madurai, India, rub a pri yad harsh in i.a  $@$  gmail.com ",
+        "page_idx": 0,
+        "index": 2,
+        "bbox": [
+            93.35501098632812,
+            149.839599609375,
+            498.5205993652344,
+            197.71055603027344
+        ],
+        "page_size": [
+            595.2760009765625,
+            841.8900146484375
+        ]
+    },
+    {
+        "type": "text",
+        "text": "Abstract ",
+        "text_level": 1,
+        "page_idx": 0,
+        "index": 3,
+        "bbox": [
+            277,
+            214,
+            316,
+            224
+        ],
+        "page_size": [
+            595.2760009765625,
+            841.8900146484375
+        ]
+    },
+    {
+        "type": "text",
+        "text": "Understanding the sentiment of a comment from a video or an image is an essential task in many applications. Sentiment analysis of a text can be useful for various decision-making processes. One such application is to analyse the popular sentiments of videos on social media based on viewer comments. However, comments from social media do not follow strict rules of grammar, and they contain mixing of more than one language, often written in non-native scripts. Non-availability of annotated code-mixed data for a low-resourced language like Tamil also adds dif\ufb01culty to this problem. To overcome this, we created a gold standard Tamil-English code-switched, sentiment-annotated corpus containing 15,744 comment posts from YouTube. In this paper, we describe the process of creating the corpus and assigning polarities. We present inter-annotator agreement and show the results of sentiment analysis trained on this corpus as a benchmark. ",
+        "page_idx": 0,
+        "index": 4,
+        "bbox": [
+            52,
+            225.93714904785156,
+            539,
+            313.4535827636719
+        ],
+        "page_size": [
+            595.2760009765625,
+            841.8900146484375
+        ]
+    },
+    {
+        "type": "text",
+        "text": "Keywords:  code mixed, Tamil, sentiment, corpus, dataset ",
+        "page_idx": 0,
+        "index": 5,
+        "bbox": [
+            52,
+            324.2442626953125,
+            258.9373474121094,
+            335.9095764160156
+        ],
+        "page_size": [
+            595.2760009765625,
+            841.8900146484375
+        ]
+    },
+    {
+        "type": "text",
+        "text": "1. Introduction ",
+        "text_level": 1,
+        "page_idx": 0,
+        "index": 6,
+        "bbox": [
+            127,
+            350,
+            213,
+            362
+        ],
+        "page_size": [
+            595.2760009765625,
+            841.8900146484375
+        ]
+    },
+    {
+        "type": "text",
+        "text": "Sentiment analysis has become important in social media research (Yang and Eisenstein, 2017). Until recently these applications were created for high-resourced languages which analysed monolingual utterances. But social media in multilingual communities contains more code-mixed text (Barman et al., 2014; Chanda et al., 2016; Pratapa et al., 2018a; Winata et al., 2019a). Our study focuses on sentiment analysis in Tamil, which has little annotated data for code-mixed scenarios (Phani et al., 2016; Jose et al., 2020). Features based on the lexical properties such as a dictionary of words and parts of speech tagging have less performance compared to the supervised learning (Kannan et al., 2016) approaches using annotated data. However, an annotated corpus developed for monolingual data cannot deal with code-mixed usage and therefore it fails to yield good results (AlGhamdi et al., 2016; Aguilar et al., 2018) due to mixture of languages at different levels of linguistic analysis. ",
+        "page_idx": 0,
+        "index": 7,
+        "bbox": [
+            52,
+            365.82757568359375,
+            287,
+            581.0703125
+        ],
+        "page_size": [
+            595.2760009765625,
+            841.8900146484375
+        ]
+    },
+    {
+        "type": "text",
+        "text": "Code-mixing is common among speakers in a bilingual speech community. As English is seen as the language of prestige and education, the in\ufb02uence of lexicon, con- nectives and phrases from English language is common in spoken Tamil. It is largely observed in educated speakers although not completely absent amongst less educated and uneducated speakers (Krishnasamy, 2015). Due to their pervasiveness of English online, code-mixed Tamil-English (Tanglish) sentences are often typed in Roman script (Suryawanshi et al., 2020a; Suryawanshi et al., 2020b). ",
+        "page_idx": 0,
+        "index": 8,
+        "bbox": [
+            52,
+            592.975341796875,
+            287,
+            724.5322875976562
+        ],
+        "page_size": [
+            595.2760009765625,
+            841.8900146484375
+        ]
+    },
+    {
+        "type": "text",
+        "text": "We present Tamil Mix Sentiment   1 , a dataset of YouTube video comments in Tanglish. Tamil Mix Sentiment was de- veloped with guidelines following the work of Mohammad (2016) and without annotating the word level language tag. The instructions enabled light and speedy annotation while maintaining consistency. The overall inter-annotator agreement in terms of Kripendorffs\u2019s    $\\alpha$   (Krippendorff, 1970) stands at 0.6. In total, 15,744 comments were annotated; this makes the largest general domain sentiment dataset for this relatively low-resource language with code-mixing phenomenon. ",
+        "page_idx": 0,
+        "index": 9,
+        "bbox": [
+            52,
+            735.5840454101562,
+            287,
+            772.3523559570312
+        ],
+        "page_size": [
+            595.2760009765625,
+            841.8900146484375
+        ]
+    },
+    {
+        "type": "text",
+        "text": "",
+        "page_idx": 0,
+        "index": 10,
+        "bbox": [
+            304,
+            351.18255615234375,
+            539,
+            446.8734130859375
+        ],
+        "page_size": [
+            595.2760009765625,
+            841.8900146484375
+        ]
+    },
+    {
+        "type": "text",
+        "text": "We observed all the three types of code-mixed sentences - - Inter-Sentential switch, Intra-Sentential switch and Tag switching. Most comments were written in Roman script with either Tamil grammar with English lexicon or English grammar with Tamil lexicon. Some comments were written in Tamil script with English expressions in between. The following examples illustrate the point. ",
+        "page_idx": 0,
+        "index": 11,
+        "bbox": [
+            304,
+            458.8914794921875,
+            539,
+            542.6273803710938
+        ],
+        "page_size": [
+            595.2760009765625,
+            841.8900146484375
+        ]
+    },
+    {
+        "type": "text",
+        "text": "\u2022  Intha padam vantha piragu yellarum Thala ya kondaduvanga.  -  After the movie release, everybody will celebrate the hero.  Tamil words written in Roman script with no English switch. \u2022  Trailer late  ah parthavanga  like  podunga.  -  Those who watched the trailer late, please like it.  Tag switch- ing with English words. \u2022  Omg .. use head phones.  Enna  bgm  da saami ..  - -  OMG! Use your headphones. Good Lord, What a background score!  Inter-sentential switch \u2022  I think  sivakarthickku  hero getup set  aagala.  -  I think the hero role does not suit Sivakarthick.  Intra- sentential switch between clauses. ",
+        "page_idx": 0,
+        "index": 12,
+        "bbox": [
+            314,
+            552.634765625,
+            539,
+            733.7283325195312
+        ],
+        "page_size": [
+            595.2760009765625,
+            841.8900146484375
+        ]
+    },
+    {
+        "type": "text",
+        "text": "In this work we present our dataset, annotation scheme and investigate the properties and statistics of the dataset and information about the annotators. We also present baseline classi\ufb01cation results on the new dataset with ten models to establish a baseline for future comparisons. The best results were achieved with models that use logistic regression and random forest. ",
+        "page_idx": 0,
+        "index": 13,
+        "bbox": [
+            304,
+            744.0944213867188,
+            539,
+            791.96435546875
+        ],
+        "page_size": [
+            595.2760009765625,
+            841.8900146484375
+        ]
+    },
+    {
+        "type": "text",
+        "text": "",
+        "page_idx": 1,
+        "index": 14,
+        "bbox": [
+            52,
+            69.92254638671875,
+            287,
+            105.83751678466797
+        ],
+        "page_size": [
+            595.2760009765625,
+            841.8900146484375
+        ]
+    },
+    {
+        "type": "text",
+        "text": "The contribution of this paper is two-fold: ",
+        "text_level": 1,
+        "page_idx": 1,
+        "index": 15,
+        "bbox": [
+            52,
+            118,
+            219,
+            129
+        ],
+        "page_size": [
+            595.2760009765625,
+            841.8900146484375
+        ]
+    },
+    {
+        "type": "text",
+        "text": "1. We present the \ufb01rst gold standard code-mixed Tamil- ",
+        "page_idx": 1,
+        "index": 16,
+        "bbox": [
+            59,
+            136.69757080078125,
+            287,
+            148.70249938964844
+        ],
+        "page_size": [
+            595.2760009765625,
+            841.8900146484375
+        ]
+    },
+    {
+        "type": "text",
+        "text": "2. We provide an experimental analysis of logistic re- gression, naive Bayes, decision tree, random forest, SVM, dynamic meta-embedding, contextualized dy- namic meta-embedding, 1DConv-LSTM and BERT on our code-mixed data for sentiment classi\ufb01cation. ",
+        "page_idx": 1,
+        "index": 17,
+        "bbox": [
+            59,
+            168.09259033203125,
+            287,
+            227.91758728027344
+        ],
+        "page_size": [
+            595.2760009765625,
+            841.8900146484375
+        ]
+    },
+    {
+        "type": "text",
+        "text": "2. Related Work ",
+        "text_level": 1,
+        "page_idx": 1,
+        "index": 18,
+        "bbox": [
+            122,
+            237,
+            216,
+            250
+        ],
+        "page_size": [
+            595.2760009765625,
+            841.8900146484375
+        ]
+    },
+    {
+        "type": "text",
+        "text": "Recently, there has been a considerable amount of work and effort to collect resources for code-switched text. However, code-switched datasets and lexicons for sentiment analy- sis are still limited in number, size and availability. For monolingual analysis, there exist various corpora for En- glish (Hu and Liu, 2004; Wiebe et al., 2005; Jiang et al., 2019), Russian (Rogers et al., 2018), German (Cieliebak et al., 2017), Norwegian (M\u00e6hlum et al., 2019) and Indian languages (Agrawal et al., 2018; Rani et al., 2020). When it comes to code-mixing, an English-Hindi corpus was created by (Sitaram et al., 2015; Joshi et al., 2016; Pa- tra et al., 2018), an English-Spanish corpus was introduced by (Solorio et al., 2014; Vilares et al., 2015; Vilares et al., 2016), and a Chinese-English one (Lee and Wang, 2015) was collected from Weibo.com and English-Bengali data were released by Patra et al. (Patra et al., 2018). Tamil is a Dravidian language spoken by Tamil people in India, Sri Lanka and by the Tamil diaspora around the world, with of\ufb01cial recognition in India, Sri Lanka and Singapore (Chakravarthi et al., 2018; Chakravarthi et al., 2019a; Chakravarthi et al., 2019b; Chakravarthi et al., 2019c). Several research activities on sentiment analysis in Tamil (Padmamala and Prema, 2017) and other Indian languages (Ranjan et al., 2016; Das and Bandyopadhyay, 2010; A.R. et al., 2012; Phani et al., 2016; Prasad et al., 2016; Priyadharshini et al., 2020; Chakravarthi et al., 2020) are happening because the sheer number of native speakers are a potential market for commercial NLP applications. However, sentiment analysis on Tamil-English code-mixed data (Patra et al., 2018) is under-developed and data tare not readily available for research. ",
+        "page_idx": 1,
+        "index": 19,
+        "bbox": [
+            52,
+            253.93267822265625,
+            287,
+            624.5924072265625
+        ],
+        "page_size": [
+            595.2760009765625,
+            841.8900146484375
+        ]
+    },
+    {
+        "type": "text",
+        "text": "Until recently, word-level annotations were used for research in code-mixed corpora. Almost all the previous systems proposed were based on data annotated at the word-level. This is not only time-consuming but also expensive to create. However, neural networks and meta- embeddings (Kiela et al., 2018) have shown great promise in code-switched research without the need for word-level annotation. In particular, work by Winata et al. (2019a) learns to utilise information from pre-trained embeddings without explicit word-level language tags. A recent work by Winata et al. (2019b) utilised the subword-level information from closely related languages to improve the performance on the code-mixed text. ",
+        "page_idx": 1,
+        "index": 20,
+        "bbox": [
+            52,
+            624.54248046875,
+            287,
+            780.0094604492188
+        ],
+        "page_size": [
+            595.2760009765625,
+            841.8900146484375
+        ]
+    },
+    {
+        "type": "text",
+        "text": "As there was no previous dataset available for Tamil- English (Tanglish) sentiment annotation, we create a sen- timent dataset for Tanglish with voluntary annotators. We also show the baseline results with a few models explained in Section 5. ",
+        "page_idx": 1,
+        "index": 21,
+        "bbox": [
+            304,
+            69.92254638671875,
+            539,
+            129.74851989746094
+        ],
+        "page_size": [
+            595.2760009765625,
+            841.8900146484375
+        ]
+    },
+    {
+        "type": "image",
+        "page_idx": 1,
+        "img_path": "images/733c65a50afe4129ced4afe3e25a763870fdd6d69e87a4e8d8bd719f34cbf2dd.jpg",
+        "img_caption": "(a) Example 1 ",
+        "index": 22,
+        "bbox": [
+            326,
+            160,
+            519,
+            517
+        ],
+        "page_size": [
+            595.2760009765625,
+            841.8900146484375
+        ]
+    },
+    {
+        "type": "image",
+        "page_idx": 1,
+        "img_path": "images/05fe43e2c7294ad0ffe1b3ae57ff2d1e7effe011bdd12d0e2d2cf533bfc9a253.jpg",
+        "img_caption": "(b) Example 2 ",
+        "index": 23,
+        "bbox": [
+            327,
+            529,
+            520,
+            742
+        ],
+        "page_size": [
+            595.2760009765625,
+            841.8900146484375
+        ]
+    },
+    {
+        "type": "text",
+        "text": "3. Corpus Creation and Annotation ",
+        "text_level": 1,
+        "page_idx": 2,
+        "index": 24,
+        "bbox": [
+            73,
+            69,
+            266,
+            82
+        ],
+        "page_size": [
+            595.2760009765625,
+            841.8900146484375
+        ]
+    },
+    {
+        "type": "text",
+        "text": "Our goal was to create a code-mixed dataset for Tamil to ensure that enough data are available for research purposes. We used the  YouTube Comment Scraper tool 2   and collected 184,573 sentences for Tamil from YouTube comments. We collected the comments from the trailers of a movies re- leased in 2019. Many of the them contained sentences that were either entirely written in English or code-mixed Tamil-English or fully written in Tamil. So we \ufb01ltered out a non-code-mixed corpus based on language identi\ufb01cation at comment level using the  langdetect library   3 . Thus if the comment is written fully in Tamil or English, we dis- carded that comment since monolingual resources are avail- able for these languages. We also identi\ufb01ed if the sentences were written in other languages such as Hindi, Malayalam, Urdu, Telugu, and Kannada. We preprocessed the com- ments by removing the emoticons and applying a sentence length \ufb01lter. We want to create a code-mixed corpus of reasonable size with sentences that have fairly de\ufb01ned sen- timents which will be useful for future research. Thus our \ufb01lter removed sentences with less than \ufb01ve words and more than 15 words after cleaning the data. In the end we got 15,744 Tanglish sentences. ",
+        "page_idx": 2,
+        "index": 25,
+        "bbox": [
+            52,
+            85.70452880859375,
+            287,
+            348.7687072753906
+        ],
+        "page_size": [
+            595.2760009765625,
+            841.8900146484375
+        ]
+    },
+    {
+        "type": "text",
+        "text": "3.1. Annotation Setup ",
+        "text_level": 1,
+        "page_idx": 2,
+        "index": 26,
+        "bbox": [
+            52,
+            357,
+            163,
+            370
+        ],
+        "page_size": [
+            595.2760009765625,
+            841.8900146484375
+        ]
+    },
+    {
+        "type": "text",
+        "text": "For annotation, we adopted the approach taken by Moham- mad (2016), and a minimum of three annotators annotated each sentence in the dataset according to the following schema shown in the Figure 1. We added new category Other language:  If the sentence is written in some other language other than Tamil or English. Examples for this are the comments written in other Indian languages using the Roman script. The annotation guidelines are given in English and Tamil. ",
+        "page_idx": 2,
+        "index": 27,
+        "bbox": [
+            52,
+            372.85675048828125,
+            287,
+            480.5025939941406
+        ],
+        "page_size": [
+            595.2760009765625,
+            841.8900146484375
+        ]
+    },
+    {
+        "type": "text",
+        "text": "As we have collected data from YouTube we anonymized to keep the privacy of the users who commented on it. As the voluntary annotators\u2019 personal information were collected to know about the them, this gives rise to both ethical, pri- vacy and legal concerns. Therefore, the annotators were informed in the beginning that their data is being recorded and they can choose to withdraw from the process at any stage of annotation. The annotators should actively agree to being recorded. We created Google Forms in which we collected the annotators\u2019 email addresses which we used to ensure that an annotator was allowed to label a given sentence only once. We collected the information on gen- der, education and medium of instruction in school to know the diversity of annotators. Each Google form has been set to contain a maximum of 100 sentences. Example of the Google form is given in the Figure 1. The annotators have to agree that they understood the scheme; otherwise, they cannot proceed further. Three steps complete the an- notation setup. First, each sentence was annotated by two people. In the second step, the data were collected if both of them agreed. In the case of con\ufb02ict, a third person an- notated the sentence. In the third step, if all the three of them did not agree, then two more annotators annotated the sentences. ",
+        "page_idx": 2,
+        "index": 28,
+        "bbox": [
+            52,
+            492.5106506347656,
+            287,
+            755.5735473632812
+        ],
+        "page_size": [
+            595.2760009765625,
+            841.8900146484375
+        ]
+    },
+    {
+        "type": "text",
+        "text": "",
+        "page_idx": 2,
+        "index": 29,
+        "bbox": [
+            304,
+            69.922607421875,
+            539,
+            93.88256072998047
+        ],
+        "page_size": [
+            595.2760009765625,
+            841.8900146484375
+        ]
+    },
+    {
+        "type": "table",
+        "page_idx": 2,
+        "img_path": "images/79adaae1b1245f25ab29a7db3097de36447b4420ad0d2b3e70ce8a6907ebb5b7.jpg",
+        "table_caption": "Table 1: Annotators ",
+        "index": 30,
+        "bbox": [
+            331,
+            102,
+            514,
+            223
+        ],
+        "page_size": [
+            595.2760009765625,
+            841.8900146484375
+        ]
+    },
+    {
+        "type": "text",
+        "text": "3.2. Annotators ",
+        "text_level": 1,
+        "page_idx": 2,
+        "index": 31,
+        "bbox": [
+            304,
+            258,
+            386,
+            271
+        ],
+        "page_size": [
+            595.2760009765625,
+            841.8900146484375
+        ]
+    },
+    {
+        "type": "text",
+        "text": "To control the quality of annotation, we removed the an- notator who did not annotate well in the \ufb01rst form. For example, if the annotators showed unreasonable delay in responding or if they labelled all sentences with the same sentiment or if more than \ufb01fty annotations in a form were wrong, we removed those contributions. Eleven volun- teers were involved in the process. All of them were na- tive speakers of Tamil with diversity in gender, educational level and medium of instruction in their school education. Table 1 shows information about the annotators. The vol- unteers were instructed to \ufb01ll up the Google form, and 100 sentences were sent to them. If an annotator offers to vol- unteer more, the next Google form is sent to them with an- other set of 100 sentences and in this way each volunteer chooses to annotate as many sentences from the corpus as they want. We send the forms to an equal number of male and female annotators. However, from Table 1, we can see that only two female annotators volunteered to contribute. ",
+        "page_idx": 2,
+        "index": 32,
+        "bbox": [
+            304,
+            274.4305419921875,
+            539,
+            489.67333984375
+        ],
+        "page_size": [
+            595.2760009765625,
+            841.8900146484375
+        ]
+    },
+    {
+        "type": "text",
+        "text": "3.3. Corpus Statistics ",
+        "text_level": 1,
+        "page_idx": 2,
+        "index": 33,
+        "bbox": [
+            304,
+            499,
+            413,
+            512
+        ],
+        "page_size": [
+            595.2760009765625,
+            841.8900146484375
+        ]
+    },
+    {
+        "type": "text",
+        "text": "Corpus statistics is given in the Table 2. The distribution of released data is shown in Table 3. The entire dataset of 15,744 sentences was randomly shuf\ufb02ed and split into three parts as follows: 11,335 sentences were used for training, 1,260 sentences form the validation set and 3,149 sentences were used for testing. The machine learning models were applied to this subset of data rather than k-fold cross valida- tion. The only other code-mixed dataset of reasonable size that we could \ufb01nd was an earlier work by Remmiya Devi et al. (2016) on code-mix entity extraction for Hindi-English and Tamil-English tweets, released as a part of the shared task in FIRE 2016. The dataset consisted of 3,200 Tanglish tweets used for training and 1,376 tweets for testing. ",
+        "page_idx": 2,
+        "index": 34,
+        "bbox": [
+            304,
+            515.2404174804688,
+            539,
+            670.7073364257812
+        ],
+        "page_size": [
+            595.2760009765625,
+            841.8900146484375
+        ]
+    },
+    {
+        "type": "text",
+        "text": "3.4. Inter Annotator Agreement ",
+        "text_level": 1,
+        "page_idx": 2,
+        "index": 35,
+        "bbox": [
+            304,
+            680,
+            463,
+            693
+        ],
+        "page_size": [
+            595.2760009765625,
+            841.8900146484375
+        ]
+    },
+    {
+        "type": "text",
+        "text": "We used  Krippendorff\u2019s alpha    $(\\alpha)$   (Krippendorff, 1970) to measure inter-annotator agreement because of the nature of our annotation setup. This is a robust statistical measure that accounts for incomplete data and, therefore, does not require every annotator to annotate every sentence. It is also a measure that takes into account the degree of disagree- ment between the predicted classes, which is crucial in our annotation scheme. For instance, if the annotators disagree ",
+        "page_idx": 2,
+        "index": 36,
+        "bbox": [
+            304,
+            695.9147338867188,
+            539,
+            791.9642944335938
+        ],
+        "page_size": [
+            595.2760009765625,
+            841.8900146484375
+        ]
+    },
+    {
+        "type": "table",
+        "page_idx": 3,
+        "img_path": "images/bb3b4bbef93e7b138791885a3476252fe210c8d31c4bd8069b95c5de130277a2.jpg",
+        "table_caption": "Table 2: Corpus statistic of and Tamil-English ",
+        "index": 37,
+        "bbox": [
+            181,
+            67,
+            410,
+            175
+        ],
+        "page_size": [
+            595.2760009765625,
+            841.8900146484375
+        ]
+    },
+    {
+        "type": "table",
+        "page_idx": 3,
+        "img_path": "images/7a7af0c65d540f1204d7d0c5f46c60cf1b4a68f28d9011233b36cba45f5c7a0e.jpg",
+        "table_caption": "Table 3: Data Distribution ",
+        "index": 38,
+        "bbox": [
+            99,
+            204,
+            239,
+            312
+        ],
+        "page_size": [
+            595.2760009765625,
+            841.8900146484375
+        ]
+    },
+    {
+        "type": "text",
+        "text": "between  Positive  and  Negative  class, this disagreement is more serious than when they disagree between  Mixed feel- ings  and  Neutral .    $\\alpha$   can handle such disagreements.    $\\alpha$   is de\ufb01ned as: ",
+        "page_idx": 3,
+        "index": 39,
+        "bbox": [
+            51,
+            343.462890625,
+            287,
+            391.69244384765625
+        ],
+        "page_size": [
+            595.2760009765625,
+            841.8900146484375
+        ]
+    },
+    {
+        "type": "equation",
+        "text": "\n$$\n\\alpha=1-\\frac{D_{o}}{D_{e}}\n$$\n ",
+        "text_format": "latex",
+        "page_idx": 3,
+        "index": 40,
+        "bbox": [
+            142,
+            388.25,
+            197,
+            413
+        ],
+        "page_size": [
+            595.2760009765625,
+            841.8900146484375
+        ]
+    },
+    {
+        "type": "text",
+        "text": " $D_{o}$   is the observed disagreement between sentiment la- bels by the annotators and    $D_{e}$   is the disagreement expected when the coding of sentiments can be attributed to chance rather than due to the inherent property of the sentiment itself. ",
+        "page_idx": 3,
+        "index": 41,
+        "bbox": [
+            51,
+            416.83453369140625,
+            287,
+            476.659423828125
+        ],
+        "page_size": [
+            595.2760009765625,
+            841.8900146484375
+        ]
+    },
+    {
+        "type": "equation",
+        "text": "\n$$\nD_{o}=\\frac{1}{n}\\sum_{c}\\sum_{k}o_{c k\\;m e t r i c}\\;\\delta_{c k}^{2}\n$$\n ",
+        "text_format": "latex",
+        "page_idx": 3,
+        "index": 42,
+        "bbox": [
+            105,
+            473.25,
+            232,
+            502
+        ],
+        "page_size": [
+            595.2760009765625,
+            841.8900146484375
+        ]
+    },
+    {
+        "type": "equation",
+        "text": "\n$$\nD_{e}=\\frac{1}{n(n-1)}\\sum_{c}\\sum_{k}n_{c}\\cdot\\,n_{k\\;m e t r i c}\\,\\delta_{c k}^{2}\n$$\n ",
+        "text_format": "latex",
+        "page_idx": 3,
+        "index": 43,
+        "bbox": [
+            83,
+            506,
+            255,
+            537
+        ],
+        "page_size": [
+            595.2760009765625,
+            841.8900146484375
+        ]
+    },
+    {
+        "type": "text",
+        "text": "Here  $o_{c k}\\ n_{c}\\ n_{k}$  and  $n$   refer to the frequencies of values in coincidence matrices and  metric  refers to any metric or level of measurement such as nominal, ordinal, inter- val, ratio and others. Krippendorff\u2019s alpha applies to all these metrics. We used nominal and interval metric to cal- culate annotator agreement. The range of  $\\alpha$   is between 0 and 1,  $1\\geq\\alpha\\geq0$  . When    $\\alpha$   is 1 there is perfect agreement between annotators and when 0 the agreement is entirely due to chance. Our annotation produced an agreement of 0.6585 using nominal metric and 0.6799 using interval met- ric. ",
+        "page_idx": 3,
+        "index": 44,
+        "bbox": [
+            51,
+            540.6025390625,
+            287,
+            672.158447265625
+        ],
+        "page_size": [
+            595.2760009765625,
+            841.8900146484375
+        ]
+    },
+    {
+        "type": "text",
+        "text": "4. Dif\ufb01cult Examples ",
+        "text_level": 1,
+        "page_idx": 3,
+        "index": 45,
+        "bbox": [
+            111,
+            683,
+            228,
+            697
+        ],
+        "page_size": [
+            595.2760009765625,
+            841.8900146484375
+        ]
+    },
+    {
+        "type": "text",
+        "text": "In this section we talk about some examples that were dif- \ufb01cult to annotate. ",
+        "page_idx": 3,
+        "index": 46,
+        "bbox": [
+            51,
+            700.0695190429688,
+            287,
+            724.0294799804688
+        ],
+        "page_size": [
+            595.2760009765625,
+            841.8900146484375
+        ]
+    },
+    {
+        "type": "text",
+        "text": "1.  Enakku iru mugan  trailer  gnabagam than varuthu -  All it reminds me of is the trailer of the movie Irumu- gan . Not sure whether the speaker enjoyed Irumugan trailer or disliked it or simply observed the similarities between the two trailers. ",
+        "page_idx": 3,
+        "index": 47,
+        "bbox": [
+            59.62902069091797,
+            731.7808837890625,
+            287,
+            791.9644775390625
+        ],
+        "page_size": [
+            595.2760009765625,
+            841.8900146484375
+        ]
+    },
+    {
+        "type": "text",
+        "text": "2.  Rajini ah vida akshay  mass  ah irukane  -  Akshay looks more amazing than Rajini . Dif\ufb01cult to decide if it is a disappointment that the villain looks better than the hero or a positive appreciation for the villain actor. 3.  Ada dei nama sambatha da dei  -  I wonder, Is this our sampath? Hey!.  Con\ufb02ict between neutral and pos- itive. 4.  Lokesh kanagaraj movie naalae.... English Rap....Song  vandurum  -  If it is a movie of Lokesh kanagaraj, it always has an English rap song . Am- biguous sentiment. ",
+        "page_idx": 3,
+        "index": 48,
+        "bbox": [
+            312,
+            206.2518768310547,
+            539,
+            364.6865234375
+        ],
+        "page_size": [
+            595.2760009765625,
+            841.8900146484375
+        ]
+    },
+    {
+        "type": "text",
+        "text": "According to the instructions, questions about music direc- tor, movie release date and remarks about when the speaker is watching the video should be treated as neutral. However the above examples show that some comments about the ac- tors and movies can be ambiguously interpreted as neutral or positive or negative. We found annotator disagreements in such sentences. ",
+        "page_idx": 3,
+        "index": 49,
+        "bbox": [
+            304,
+            371.2315673828125,
+            539,
+            454.9674377441406
+        ],
+        "page_size": [
+            595.2760009765625,
+            841.8900146484375
+        ]
+    },
+    {
+        "type": "text",
+        "text": "5. Benchmark Systems ",
+        "text_level": 1,
+        "page_idx": 3,
+        "index": 50,
+        "bbox": [
+            358,
+            464,
+            485,
+            478
+        ],
+        "page_size": [
+            595.2760009765625,
+            841.8900146484375
+        ]
+    },
+    {
+        "type": "text",
+        "text": "In order to provide a simple baseline, we applied vari- ous machine learning algorithms for determining the senti- ments of YouTube posts in code-mixed Tamil-English lan- guage. ",
+        "page_idx": 3,
+        "index": 51,
+        "bbox": [
+            304,
+            480.3844909667969,
+            539,
+            528.2554321289062
+        ],
+        "page_size": [
+            595.2760009765625,
+            841.8900146484375
+        ]
+    },
+    {
+        "type": "text",
+        "text": "5.1. Experimental Settings ",
+        "text_level": 1,
+        "page_idx": 3,
+        "index": 52,
+        "bbox": [
+            304,
+            536,
+            438,
+            549
+        ],
+        "page_size": [
+            595.2760009765625,
+            841.8900146484375
+        ]
+    },
+    {
+        "type": "text",
+        "text": "5.1.1. Logistic Regression (LR): ",
+        "text_level": 1,
+        "page_idx": 3,
+        "index": 53,
+        "bbox": [
+            304,
+            551,
+            447,
+            562.75
+        ],
+        "page_size": [
+            595.2760009765625,
+            841.8900146484375
+        ]
+    },
+    {
+        "type": "text",
+        "text": "We evaluate the Logistic Regression model with L2 regular- ization. The input features are the Term Frequency Inverse Document Frequency (TF-IDF) values of up to 3 grams. ",
+        "page_idx": 3,
+        "index": 54,
+        "bbox": [
+            304,
+            563.157470703125,
+            539,
+            599.0723876953125
+        ],
+        "page_size": [
+            595.2760009765625,
+            841.8900146484375
+        ]
+    },
+    {
+        "type": "text",
+        "text": "5.1.2. Support Vector Machine (SVM): ",
+        "text_level": 1,
+        "page_idx": 3,
+        "index": 55,
+        "bbox": [
+            304,
+            607,
+            477,
+            619
+        ],
+        "page_size": [
+            595.2760009765625,
+            841.8900146484375
+        ]
+    },
+    {
+        "type": "text",
+        "text": "We evaluate the SVM model with L2 regularization. The features are the same as in LR. The purpose of SVM classi- \ufb01cation algorithm is to de\ufb01ne optimal hyperplane in N di- mensional space to separate the data points from each other. ",
+        "page_idx": 3,
+        "index": 56,
+        "bbox": [
+            304,
+            619.4844360351562,
+            539,
+            667.3553466796875
+        ],
+        "page_size": [
+            595.2760009765625,
+            841.8900146484375
+        ]
+    },
+    {
+        "type": "text",
+        "text": "5.1.3. K-Nearest Neighbour (K-NN): ",
+        "text_level": 1,
+        "page_idx": 3,
+        "index": 57,
+        "bbox": [
+            304,
+            676,
+            468,
+            687
+        ],
+        "page_size": [
+            595.2760009765625,
+            841.8900146484375
+        ]
+    },
+    {
+        "type": "text",
+        "text": "We use KNN for classi\ufb01cation with 3,4,5,and 9 neighbours by applying uniform weights. ",
+        "page_idx": 3,
+        "index": 58,
+        "bbox": [
+            304,
+            687.7674560546875,
+            539,
+            711.7273559570312
+        ],
+        "page_size": [
+            595.2760009765625,
+            841.8900146484375
+        ]
+    },
+    {
+        "type": "text",
+        "text": "5.1.4. Decision Tree (DT): ",
+        "text_level": 1,
+        "page_idx": 3,
+        "index": 59,
+        "bbox": [
+            304,
+            720,
+            422,
+            731.75
+        ],
+        "page_size": [
+            595.2760009765625,
+            841.8900146484375
+        ]
+    },
+    {
+        "type": "text",
+        "text": "Decision trees have been previously used in NLP tasks for classi\ufb01cation. In decision tree, the prediction is done by splitting the root training set into subsets as nodes, and each node contains output of the decision, label or condition. Af- ter sequentially choosing alternative decisions, each node ",
+        "page_idx": 3,
+        "index": 60,
+        "bbox": [
+            304,
+            732.139404296875,
+            539,
+            791.9653930664062
+        ],
+        "page_size": [
+            595.2760009765625,
+            841.8900146484375
+        ]
+    },
+    {
+        "type": "table",
+        "page_idx": 4,
+        "img_path": "images/482a8b91d47a65e0f50a51ff62308d9c04b49d2ee05f742c506b3378e9660f72.jpg",
+        "table_caption": "Table 4: Precision ",
+        "index": 61,
+        "bbox": [
+            72,
+            67,
+            521,
+            211
+        ],
+        "page_size": [
+            595.2760009765625,
+            841.8900146484375
+        ]
+    },
+    {
+        "type": "table",
+        "page_idx": 4,
+        "img_path": "images/29737a5e8abfbc0f76de1ae7cd6184735f05e63e2d6e9e5c8b56355428a36429.jpg",
+        "table_caption": "Table 5: Recall ",
+        "index": 62,
+        "bbox": [
+            72,
+            232,
+            520,
+            375
+        ],
+        "page_size": [
+            595.2760009765625,
+            841.8900146484375
+        ]
+    },
+    {
+        "type": "table",
+        "page_idx": 4,
+        "img_path": "images/02ff766ebd1268d03a6685befc1bdf321a099ab213d8c35fd0bd26c1e2e739b0.jpg",
+        "table_footnote": "Table 6: F-score ",
+        "index": 63,
+        "bbox": [
+            72,
+            397,
+            520,
+            540
+        ],
+        "page_size": [
+            595.2760009765625,
+            841.8900146484375
+        ]
+    },
+    {
+        "type": "text",
+        "text": "recursively is split again and \ufb01nally the classi\ufb01er de\ufb01nes some rules to predict the result. We used it to classify the sentiments for baseline. Maximum depth was 800 and min- imum sample splits were 5 for DT. The criterion were Gini and entropy. ",
+        "page_idx": 4,
+        "index": 64,
+        "bbox": [
+            52,
+            571.6416015625,
+            287,
+            631.4664916992188
+        ],
+        "page_size": [
+            595.2760009765625,
+            841.8900146484375
+        ]
+    },
+    {
+        "type": "text",
+        "text": "5.1.5. Random Forest (RF): ",
+        "text_level": 1,
+        "page_idx": 4,
+        "index": 65,
+        "bbox": [
+            51,
+            649,
+            177,
+            661
+        ],
+        "page_size": [
+            595.2760009765625,
+            841.8900146484375
+        ]
+    },
+    {
+        "type": "text",
+        "text": "In random forest, the classi\ufb01er randomly generates trees without de\ufb01ning rules. We evaluate the RF model with same features as in DT. ",
+        "page_idx": 4,
+        "index": 66,
+        "bbox": [
+            52,
+            663.8455810546875,
+            287,
+            699.7605590820312
+        ],
+        "page_size": [
+            595.2760009765625,
+            841.8900146484375
+        ]
+    },
+    {
+        "type": "text",
+        "text": "5.1.6. Multinominal Naive Bayes (MNB): ",
+        "text_level": 1,
+        "page_idx": 4,
+        "index": 67,
+        "bbox": [
+            50,
+            717,
+            233,
+            729
+        ],
+        "page_size": [
+            595.2760009765625,
+            841.8900146484375
+        ]
+    },
+    {
+        "type": "text",
+        "text": "Naive-Bayes classi\ufb01er is a probabilistic model, which is de- rived from Bayes Theorem that \ufb01nds the probability of hy- pothesis activity to the given evidence activity. We evaluate the MNB model with our data using  $\\alpha{=}1$   with TF-IDF vec- tors. ",
+        "page_idx": 4,
+        "index": 68,
+        "bbox": [
+            52,
+            732.1395874023438,
+            287,
+            791.9645385742188
+        ],
+        "page_size": [
+            595.2760009765625,
+            841.8900146484375
+        ]
+    },
+    {
+        "type": "text",
+        "text": "5.1.7. 1DConv-LSTM: ",
+        "text_level": 1,
+        "page_idx": 4,
+        "index": 69,
+        "bbox": [
+            303,
+            571,
+            407,
+            583
+        ],
+        "page_size": [
+            595.2760009765625,
+            841.8900146484375
+        ]
+    },
+    {
+        "type": "text",
+        "text": "The model we evaluated consists of Embedding layer, Dropout, 1DConv with activation ReLU, Max-pooling and LSTM. The embeddings are randomly initialized. ",
+        "page_idx": 4,
+        "index": 70,
+        "bbox": [
+            304,
+            583.6005859375,
+            539,
+            619.5165405273438
+        ],
+        "page_size": [
+            595.2760009765625,
+            841.8900146484375
+        ]
+    },
+    {
+        "type": "text",
+        "text": "5.1.8. BERT-Multilingual: ",
+        "text_level": 1,
+        "page_idx": 4,
+        "index": 71,
+        "bbox": [
+            304,
+            627,
+            423,
+            639
+        ],
+        "page_size": [
+            595.2760009765625,
+            841.8900146484375
+        ]
+    },
+    {
+        "type": "text",
+        "text": "Devlin et al. (2019) introduced a language representation model which is Bidirectional Encoder Representation from Transforms. It is designed to pre-train from unlabelled text and can be \ufb01ne-tuned by adding last layer. BERT has been used for many text classi\ufb01cation tasks (Tayyar Madabushi et al., 2019; Ma et al., 2019; Cohan et al., 2019). We ex- plore classi\ufb01cation of a code-mixed data into their corre- sponding sentiment categories. ",
+        "page_idx": 4,
+        "index": 72,
+        "bbox": [
+            304,
+            639.9376220703125,
+            539,
+            735.6285400390625
+        ],
+        "page_size": [
+            595.2760009765625,
+            841.8900146484375
+        ]
+    },
+    {
+        "type": "text",
+        "text": "5.1.9. DME and CDME: ",
+        "text_level": 1,
+        "page_idx": 4,
+        "index": 73,
+        "bbox": [
+            304,
+            743,
+            416,
+            755.75
+        ],
+        "page_size": [
+            595.2760009765625,
+            841.8900146484375
+        ]
+    },
+    {
+        "type": "text",
+        "text": "We also implemented the Dynamic Meta Embedding (Kiela et al., 2018) to evaluate our model. As a \ufb01rst step, we used Word2Vec and FastText to train from our dataset since dy- namic meta-embedding is an effective method for the su- pervised learning of embedding ensembles. ",
+        "page_idx": 4,
+        "index": 74,
+        "bbox": [
+            304,
+            756.0496215820312,
+            539,
+            791.9645385742188
+        ],
+        "page_size": [
+            595.2760009765625,
+            841.8900146484375
+        ]
+    },
+    {
+        "type": "text",
+        "text": "",
+        "page_idx": 5,
+        "index": 75,
+        "bbox": [
+            52,
+            69.92254638671875,
+            287,
+            93.88249969482422
+        ],
+        "page_size": [
+            595.2760009765625,
+            841.8900146484375
+        ]
+    },
+    {
+        "type": "text",
+        "text": "5.2. Experiment Results and Discussion ",
+        "text_level": 1,
+        "page_idx": 5,
+        "index": 76,
+        "bbox": [
+            50,
+            100,
+            245,
+            113
+        ],
+        "page_size": [
+            595.2760009765625,
+            841.8900146484375
+        ]
+    },
+    {
+        "type": "text",
+        "text": "The experimental results of the sentiment classi\ufb01cation task using different methods are shown in terms of precision in Table 4, recall in Table 5, and F-score in Table 6. We used sklearn   4   for evaluation. The micro-average is calculated by aggregating the contributions of all classes to compute the average metric. In a multi-class classi\ufb01cation setup, micro-average is preferable if there are class imbalances. For instance in our data, we have many more examples of positive classes than other classes. A macro-average will compute the metrics (precision, recall, F-score) independently for each class and then take the average. Thus this metric treats all classes equally and it does not take imbalance into account. A weighted average takes the metrics from each class just like macro but the contribution of each class to the average is weighted by the number of examples available for it. For our test, positive is 2,075, negative is 424, neutral is 173, mixed feelings are 377, and non-Tamil is 100. ",
+        "page_idx": 5,
+        "index": 77,
+        "bbox": [
+            52,
+            115.651611328125,
+            287,
+            330.894775390625
+        ],
+        "page_size": [
+            595.2760009765625,
+            841.8900146484375
+        ]
+    },
+    {
+        "type": "text",
+        "text": "As shown in the tables, all the classi\ufb01cation algorithms perform poorly on the code-mixed dataset. Logistic regression, random forest classi\ufb01ers and decision trees were the ones that fared comparatively better across all sentiment classes. Surprisingly, the classi\ufb01cation result by the SVM model has much worse diversity than the other methods. Applying deep learning methods also does not lead to higher scores on the three automatic metrics. We think this stems from the characteristics of the dataset. The classi\ufb01cation scores for different sentiment classes appear to be in line with the distribution of sentiments in the dataset. ",
+        "page_idx": 5,
+        "index": 78,
+        "bbox": [
+            52,
+            342.7998352050781,
+            287,
+            486.3116455078125
+        ],
+        "page_size": [
+            595.2760009765625,
+            841.8900146484375
+        ]
+    },
+    {
+        "type": "text",
+        "text": "The dataset is not a balanced distribution. Table 3 shows that out of total 15,744 sentences   $67\\%$   belong to  Positive class while the other sentiment classes share  $13\\%$  ,   $5\\%$  and   $3\\%$   respectively. The precision, recall and F-measure scores are higher for the  Positive  class while the scores for  Neutral  and  Mixed feeling  classes were disastrous. Apart from their low distribution in the dataset, these two classes are dif\ufb01cult to annotate for even human annotators as discussed in Section 4. In comparison, the  Negative and  Other language  classes were better. We suspect this is due to more explicit clues for negative and non-Tamil words and due to relatively higher distribution of negative comments in the data. ",
+        "page_idx": 5,
+        "index": 79,
+        "bbox": [
+            52,
+            498.2167053222656,
+            287,
+            653.68359375
+        ],
+        "page_size": [
+            595.2760009765625,
+            841.8900146484375
+        ]
+    },
+    {
+        "type": "text",
+        "text": "Since we collected the post from movie trailers, we got more positive sentiment than others as the people who watch trailers are more likely to be interested in movies and this skews the overall distribution. However, as the code-mixing phenomenon is not incorporated in the ear- lier models, this resource could be taken as a starting point for further research. There is signi\ufb01cant room for improve- ment in code-mixed research with our dataset. In our ex- periments, we only utilized the machine learning methods, but more information such as linguistic information or hier- archical meta-embedding can be utilized. This dataset can be used to create a multilingual embedding for code-mixed data (Pratapa et al., 2018b). ",
+        "page_idx": 5,
+        "index": 80,
+        "bbox": [
+            52,
+            665.589599609375,
+            287,
+            773.235595703125
+        ],
+        "page_size": [
+            595.2760009765625,
+            841.8900146484375
+        ]
+    },
+    {
+        "type": "text",
+        "text": "",
+        "page_idx": 5,
+        "index": 81,
+        "bbox": [
+            304,
+            69.922607421875,
+            540,
+            117.79357147216797
+        ],
+        "page_size": [
+            595.2760009765625,
+            841.8900146484375
+        ]
+    },
+    {
+        "type": "text",
+        "text": "6. Conclusion ",
+        "text_level": 1,
+        "page_idx": 5,
+        "index": 82,
+        "bbox": [
+            382,
+            129,
+            462,
+            142
+        ],
+        "page_size": [
+            595.2760009765625,
+            841.8900146484375
+        ]
+    },
+    {
+        "type": "text",
+        "text": "We presented, to the best of our knowledge, the most sub- stantial corpus for under-resourced code-mixed Tanglish with annotations for sentiment polarity. We achieved a high inter-annotator agreement in terms of Krippendorff    $\\alpha$  from voluntary annotators on contributions collected using Google form. We created baselines with gold standard an- notated data and presented our results for each class in Pre- cision, Recall, and F-Score. We expect this resource will enable the researchers to address new and exciting prob- lems in code-mixed research. ",
+        "page_idx": 5,
+        "index": 83,
+        "bbox": [
+            304,
+            146.48663330078125,
+            540,
+            266.08868408203125
+        ],
+        "page_size": [
+            595.2760009765625,
+            841.8900146484375
+        ]
+    },
+    {
+        "type": "text",
+        "text": "7. Acknowledgments ",
+        "text_level": 1,
+        "page_idx": 5,
+        "index": 84,
+        "bbox": [
+            364,
+            277,
+            481,
+            291
+        ],
+        "page_size": [
+            595.2760009765625,
+            841.8900146484375
+        ]
+    },
+    {
+        "type": "text",
+        "text": "This publication has emanated from research supported in part by a research grant from Science Founda- tion Ireland (SFI) under Grant Number SFI/12/RC/2289 (Insight), SFI/12/RC/2289 P2 (Insight 2), co-funded by the European Regional Development Fund as well as by the EU H2020 programme under grant agree- ments 731015 (ELEXIS-European Lexical Infrastruc- ture), 825182 (Pr\u02c6 et-\\` a-LLOD), and Irish Research Council grant IRCLA/2017/129 (CARDAMOM-Comparative Deep Models of Language for Minority and Historical Lan- guages). ",
+        "page_idx": 5,
+        "index": 85,
+        "bbox": [
+            304,
+            294.78173828125,
+            540,
+            426.33843994140625
+        ],
+        "page_size": [
+            595.2760009765625,
+            841.8900146484375
+        ]
+    },
+    {
+        "type": "text",
+        "text": "8. Bibliographical References ",
+        "text_level": 1,
+        "page_idx": 5,
+        "index": 86,
+        "bbox": [
+            341,
+            438,
+            503,
+            452
+        ],
+        "page_size": [
+            595.2760009765625,
+            841.8900146484375
+        ]
+    },
+    {
+        "type": "text",
+        "text": "Agrawal, R., Chenthil Kumar, V., Muralidharan, V., and Sharma, D. (2018). No more beating about the bush : A step towards idiom handling for Indian language NLP. In  Proceedings of the Eleventh International Conference on Language Resources and Evaluation (LREC 2018) , Miyazaki, Japan, May. European Language Resources Association (ELRA). Gustavo Aguilar, et al., editors. (2018).  Proceedings of the Third Workshop on Computational Approaches to Lin- guistic Code-Switching , Melbourne, Australia, July. As- sociation for Computational Linguistics. AlGhamdi, F., Molina, G., Diab, M., Solorio, T., Hawwari, A., Soto, V., and Hirschberg, J. (2016). Part of speech tagging for code switched data. In  Proceedings of the Second Workshop on Computational Approaches to Code Switching , pages 98\u2013107, Austin, Texas, Novem- ber. Association for Computational Linguistics. A.R., B., Joshi, A., and Bhattacharyya, P. (2012). Cross- lingual sentiment analysis for Indian languages using linked WordNets. In  Proceedings of COLING 2012: Posters , pages 73\u201382, Mumbai, India, December. The COLING 2012 Organizing Committee. Barman, U., Das, A., Wagner, J., and Foster, J. (2014). Code mixing: A challenge for language identi\ufb01cation in the language of social media. In  Proceedings of the First Workshop on Computational Approaches to Code Switching , pages 13\u201323, Doha, Qatar, October. Associa- tion for Computational Linguistics. ",
+        "page_idx": 5,
+        "index": 87,
+        "bbox": [
+            304,
+            454.8614807128906,
+            540,
+            791.9642944335938
+        ],
+        "page_size": [
+            595.2760009765625,
+            841.8900146484375
+        ]
+    },
+    {
+        "type": "text",
+        "text": "Chakravarthi, B. R., Arcan, M., and McCrae, J. P. (2018). Improving wordnets for under-resourced languages us- ing machine translation. In  Proceedings of the 9th Global WordNet Conference (GWC 2018) , page 78. Chakravarthi, B. R., Arcan, M., and McCrae, J. P. (2019a). Comparison of different orthographies for machine translation of under-resourced dravidian languages. In 2nd Conference on Language, Data and Knowledge (LDK 2019) . Schloss Dagstuhl-Leibniz-Zentrum fuer In- formatik. Chakravarthi, B. R., Arcan, M., and McCrae, J. P. (2019b). WordNet gloss translation for under-resourced languages using multilingual neural machine translation. In  Pro- ceedings of the Second Workshop on Multilingualism at the Intersection of Knowledge Bases and Machine Trans- lation , pages 1\u20137, Dublin, Ireland, 19 August. European Association for Machine Translation. Chakravarthi, B. R., Priyadharshini, R., Stearns, B., Jaya- pal, A., S, S., Arcan, M., Zarrouk, M., and McCrae, J. P. (2019c). Multilingual multimodal machine translation for Dravidian languages utilizing phonetic transcription. In  Proceedings of the 2nd Workshop on Technologies for MT of Low Resource Languages , pages 56\u201363, Dublin, Ireland, 20 August. European Association for Machine Translation. Chakravarthi, B. R., Jose, N., Suryawanshi, S., Sherly, E., and McCrae, J. P. (2020). A sentiment analy- sis dataset for code-mixed Malayalam-English. In  Pro- ceedings of the 1st Joint Workshop of SLTU (Spoken Language Technologies for Under-resourced languages) and CCURL (Collaboration and Computing for Under- Resourced Languages) (SLTU-CCURL 2020) , Marseille, France, May. European Language Resources Association (ELRA). Chanda, A., Das, D., and Mazumdar, C. (2016). Unrav- eling the English-Bengali code-mixing phenomenon. In Proceedings of the Second Workshop on Computational Approaches to Code Switching , pages 80\u201389, Austin, Texas, November. Association for Computational Lin- guistics. Cieliebak, M., Deriu, J. M., Egger, D., and Uzdilli, F. (2017). A Twitter corpus and benchmark resources for German sentiment analysis. In  Proceedings of the Fifth International Workshop on Natural Language Process- ing for Social Media , pages 45\u201351, Valencia, Spain, April. Association for Computational Linguistics. Cohan, A., Beltagy, I., King, D., Dalvi, B., and Weld, D. (2019). Pretrained language models for sequential sen- tence classi\ufb01cation. In  Proceedings of the 2019 Confer- ence on Empirical Methods in Natural Language Pro- cessing and the 9th International Joint Conference on Natural Language Processing (EMNLP-IJCNLP) , pages 3693\u20133699, Hong Kong, China, November. Association for Computational Linguistics. Das, A. and Bandyopadhyay, S. (2010). SentiWordNet for Indian languages. In  Proceedings of the Eighth Work- shop on Asian Language Resouces , pages 56\u201363, Bei- jing, China, August. Coling 2010 Organizing Commit- tee. Devlin, J., Chang, M.-W., Lee, K., and Toutanova, K. ",
+        "page_idx": 6,
+        "index": 88,
+        "bbox": [
+            52,
+            69.92254638671875,
+            287,
+            791.9655151367188
+        ],
+        "page_size": [
+            595.2760009765625,
+            841.8900146484375
+        ]
+    },
+    {
+        "type": "text",
+        "text": "(2019). BERT: Pre-training of deep bidirectional trans- formers for language understanding. In  Proceedings of the 2019 Conference of the North American Chapter of the Association for Computational Linguistics: Human Language Technologies, Volume 1 (Long and Short Pa- pers) , pages 4171\u20134186, Minneapolis, Minnesota, June. Association for Computational Linguistics. Hu, M. and Liu, B. (2004). Mining and summarizing customer reviews. In  Proceedings of the Tenth ACM SIGKDD International Conference on Knowledge Dis- covery and Data Mining , KDD  $^{'}04$  , page 168\u2013177, New York, NY, USA. Association for Computing Machinery. Jiang, Q., Chen, L., Xu, R., Ao, X., and Yang, M. (2019). A challenge dataset and effective models for aspect- based sentiment analysis. In  Proceedings of the 2019 Conference on Empirical Methods in Natural Language Processing and the 9th International Joint Conference on Natural Language Processing (EMNLP-IJCNLP) , pages 6279\u20136284, Hong Kong, China, November. Association for Computational Linguistics. Jose, N., Chakravarthi, B. R., Suryawanshi, S., Sherly, E., and McCrae, J. P. (2020). A survey of current datasets for code-switching research. In  2020 6th International Conference on Advanced Computing & Communication Systems (ICACCS) . Joshi, A., Prabhu, A., Shrivastava, M., and Varma, V. (2016). Towards sub-word level compositions for senti- ment analysis of Hindi-English code mixed text. In  Pro- ceedings of COLING 2016, the 26th International Con- ference on Computational Linguistics: Technical Papers , pages 2482\u20132491, Osaka, Japan, December. The COL- ING 2016 Organizing Committee. Kannan, A., Mohanty, G., and Mamidi, R. (2016). To- wards building a SentiWordNet for Tamil. In  Proceed- ings of the 13th International Conference on Natural Language Processing , pages 30\u201335, Varanasi, India, De- cember. NLP Association of India. Kiela, D., Wang, C., and Cho, K. (2018). Dynamic meta- embeddings for improved sentence representations. In Proceedings of the 2018 Conference on Empirical Meth- ods in Natural Language Processing , pages 1466\u20131477, Brussels, Belgium, October-November. Association for Computational Linguistics. Krippendorff, K. (1970). Estimating the reliability, sys- tematic error and random error of interval data.  Educa- tional and Psychological Measurement , 30(1):61\u201370. Krishnasamy, K. (2015). Code mixing among Tamil- English bilingual children.  International Journal of So- cial Science and Humanity , 5(9):788. Lee, S. and Wang, Z. (2015). Emotion in code-switching texts: Corpus construction and analysis. In  Proceedings of the Eighth SIGHAN Workshop on Chinese Language Processing , pages 91\u201399, Beijing, China, July. Associa- tion for Computational Linguistics. Ma, X., Xu, P., Wang, Z., Nallapati, R., and Xiang, B. (2019). Domain adaptation with BERT-based do- main classi\ufb01cation and data selection. In  Proceedings of the 2nd Workshop on Deep Learning Approaches for Low-Resource NLP (DeepLo 2019) , pages 76\u201383, Hong ",
+        "page_idx": 6,
+        "index": 89,
+        "bbox": [
+            304,
+            69.9224853515625,
+            539,
+            791.9654541015625
+        ],
+        "page_size": [
+            595.2760009765625,
+            841.8900146484375
+        ]
+    },
+    {
+        "type": "text",
+        "text": "Kong, China, November. Association for Computational Linguistics. M\u00e6hlum, P., Barnes, J., \u00d8vrelid, L., and Velldal, E. (2019). Annotating evaluative sentences for sentiment analy- sis: a dataset for Norwegian. In  Proceedings of the 22nd Nordic Conference on Computational Linguistics , pages 121\u2013130, Turku, Finland, September\u2013October. Link\u00a8 oping University Electronic Press. Mohammad, S. (2016). A practical guide to sentiment an- notation: Challenges and solutions. In  Proceedings of the 7th Workshop on Computational Approaches to Sub- jectivity, Sentiment and Social Media Analysis , pages 174\u2013179, San Diego, California, June. Association for Computational Linguistics. Padmamala, R. and Prema, V. (2017). Sentiment analysis of online Tamil contents using recursive neural network models approach for Tamil language. In  2017 IEEE In- ternational Conference on Smart Technologies and Man- agement for Computing, Communication, Controls, En- ergy and Materials (ICSTM) , pages 28\u201331, Aug. Patra, B. G., Das, D., and Das, A. (2018). Sentiment anal- ysis of code-mixed indian languages: An overview of sail code-mixed shared task  $@$   icon-2017.  arXiv preprint arXiv:1803.06745 . Phani, S., Lahiri, S., and Biswas, A. (2016). Sentiment analysis of Tweets in three Indian languages. In  Pro- ceedings of the 6th Workshop on South and Southeast Asian Natural Language Processing (WSSANLP2016) , pages 93\u2013102, Osaka, Japan, December. The COLING 2016 Organizing Committee. Prasad, S. S., Kumar, J., Prabhakar, D. K., and Tripathi, S. (2016). Sentiment mining: An approach for Bengali and Tamil tweets. In  2016 Ninth International Conference on Contemporary Computing (IC3) , pages 1\u20134, Aug. Pratapa, A., Bhat, G., Choudhury, M., Sitaram, S., Danda- pat, S., and Bali, K. (2018a). Language modeling for code-mixing: The role of linguistic theory based syn- thetic data. In  Proceedings of the 56th Annual Meeting of the Association for Computational Linguistics (Volume 1: Long Papers) , pages 1543\u20131553, Melbourne, Aus- tralia, July. Association for Computational Linguistics. Pratapa, A., Choudhury, M., and Sitaram, S. (2018b). Word embeddings for code-mixed language processing. In  Proceedings of the 2018 Conference on Empirical Methods in Natural Language Processing , pages 3067\u2013 3072, Brussels, Belgium, October-November. Associa- tion for Computational Linguistics. Priyadharshini, R., Chakravarthi, B. R., Vegupatti, M., and McCrae, J. P. (2020). Named entity recognition for code-mixed Indian corpus using meta embedding. In 2020 6th International Conference on Advanced Com- puting & Communication Systems (ICACCS) . Rani, P., Suryawanshi, S., Goswami, K., Chakravarthi, B. R., Fransen, T., and McCrae, J. P. (2020). A compar- ative study of different state-of-the-art hate speech de- tection methods for Hindi-English code-mixed data. In Proceedings of the Second Workshop on Trolling, Ag- gression and Cyberbullying , Marseille, France, May. Eu- ropean Language Resources Association (ELRA). ",
+        "page_idx": 7,
+        "index": 90,
+        "bbox": [
+            52,
+            69.92254638671875,
+            287,
+            791.9642944335938
+        ],
+        "page_size": [
+            595.2760009765625,
+            841.8900146484375
+        ]
+    },
+    {
+        "type": "text",
+        "text": "Ranjan, P., Raja, B., Priyadharshini, R., and Balabantaray, R. C. (2016). A comparative study on code-mixed data of Indian social media vs formal text. In  2016 2nd Inter- national Conference on Contemporary Computing and Informatics (IC3I) , pages 608\u2013611. Remmiya Devi, G., Veena, P., Anand Kumar, M., and So- man, K. (2016). Amrita-cen  $@$   \ufb01re 2016: Code-mix entity extraction for Hindi-English and Tamil-English tweets. In  CEUR workshop proceedings , volume 1737, pages 304\u2013308. Rogers, A., Romanov, A., Rumshisky, A., Volkova, S., Gronas, M., and Gribov, A. (2018). RuSentiment: An enriched sentiment analysis dataset for social media in Russian. In  Proceedings of the 27th International Con- ference on Computational Linguistics , pages 755\u2013763, Santa Fe, New Mexico, USA, August. Association for Computational Linguistics. Sitaram, D., Murthy, S., Ray, D., Sharma, D., and Dhar, K. (2015). Sentiment analysis of mixed language em- ploying hindi-english code switching. In  2015 Interna- tional Conference on Machine Learning and Cybernetics (ICMLC) , volume 1, pages 271\u2013276, July. Solorio, T., Blair, E., Maharjan, S., Bethard, S., Diab, M., Ghoneim, M., Hawwari, A., AlGhamdi, F., Hirschberg, J., Chang, A., and Fung, P. (2014). Overview for the \ufb01rst shared task on language identi\ufb01cation in code-switched data. In  Proceedings of the First Workshop on Compu- tational Approaches to Code Switching , pages 62\u201372, Doha, Qatar, October. Association for Computational Linguistics. Suryawanshi, S., Chakravarthi, B. R., Arcan, M., and Buitelaar, P. (2020a). Multimodal meme dataset (Multi- OFF) for identifying offensive content in image and text. In  Proceedings of the Second Workshop on Trolling, Ag- gression and Cyberbullying , Marseille, France, May. Eu- ropean Language Resources Association (ELRA). Suryawanshi, S., Chakravarthi, B. R., Verma, P., Arcan, M., McCrae, J. P., and Buitelaar, P. (2020b). A dataset for troll classi\ufb01cation of Tamil memes. In  Proceedings of the 5th Workshop on Indian Language Data Resource and Evaluation (WILDRE-5) , Marseille, France, May. European Language Resources Association (ELRA). Tayyar Madabushi, H., Kochkina, E., and Castelle, M. (2019). Cost-sensitive BERT for generalisable sentence classi\ufb01cation on imbalanced data. In  Proceedings of the Second Workshop on Natural Language Processing for Internet Freedom: Censorship, Disinformation, and Pro- paganda , pages 125\u2013134, Hong Kong, China, Novem- ber. Association for Computational Linguistics. Vilares, D., Alonso, M. A., and G\u00b4 omez-Rodr\u00b4 \u0131guez, C. (2015). Sentiment analysis on monolingual, multilingual and code-switching Twitter corpora. In  Proceedings of the 6th Workshop on Computational Approaches to Sub- jectivity, Sentiment and Social Media Analysis , pages 2\u2013 8, Lisboa, Portugal, September. Association for Compu- tational Linguistics. Vilares, D., Alonso, M. A., and G\u00b4 omez-Rodr\u00b4 \u0131guez, C. (2016). En-es-cs: An English-Spanish code-switching twitter corpus for multilingual sentiment analysis. In Nicoletta Calzolari (Conference Chair), et al., edi- ",
+        "page_idx": 7,
+        "index": 91,
+        "bbox": [
+            304,
+            69.92236328125,
+            539,
+            791.9652709960938
+        ],
+        "page_size": [
+            595.2760009765625,
+            841.8900146484375
+        ]
+    },
+    {
+        "type": "text",
+        "text": "tors,  Proceedings of the Tenth International Conference on Language Resources and Evaluation (LREC 2016) , Paris, France, may. European Language Resources As- sociation (ELRA). Wiebe, J., Wilson, T., and Cardie, C. (2005). Annotating expressions of opinions and emotions in language.  Lan- guage Resources and Evaluation , 39(2):165\u2013210, May. Winata, G. I., Lin, Z., and Fung, P. (2019a). Learning mul- tilingual meta-embeddings for code-switching named entity recognition. In  Proceedings of the 4th Workshop on Representation Learning for NLP (RepL4NLP-2019) , pages 181\u2013186, Florence, Italy, August. Association for Computational Linguistics. Winata, G. I., Lin, Z., Shin, J., Liu, Z., and Fung, P. (2019b). Hierarchical meta-embeddings for code- switching named entity recognition. In  Proceedings of the 2019 Conference on Empirical Methods in Natural Language Processing and the 9th Interna- tional Joint Conference on Natural Language Process- ing (EMNLP-IJCNLP) , pages 3532\u20133538, Hong Kong, China, November. Association for Computational Lin- guistics. Yang, Y. and Eisenstein, J. (2017). Overcoming lan- guage variation in sentiment analysis with social atten- tion.  Transactions of the Association for Computational Linguistics , 5:295\u2013307. ",
+        "page_idx": 8,
+        "index": 92,
+        "bbox": [
+            52,
+            69.92254638671875,
+            287,
+            382.7796325683594
+        ],
+        "page_size": [
+            595.2760009765625,
+            841.8900146484375
+        ]
+    }
+]
